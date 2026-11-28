@@ -1,0 +1,615 @@
+row_in_file,track_id,track_name,artists,track_genre,reason
+65900,1kR4gIb7nGxHPI3D2ifs59,,,k-pop,1. нет обязательных полей
+2926,0jdfbvSdaWvxfAlD20TtNc,Sanki Yapamadım,Yaşlı Amca,alt-rock,2. технически некорректные значения
+4131,59gg6zQhSKGVnkT3hWAY3l,The Departure,Max Richter;Lang Lang,ambient,2. технически некорректные значения
+4379,4acmzQsAeMJa5sGFSog7fu,The End of Childhood (feat. Jack Liebeck),Dario Marianelli;Jack Liebeck;Benjamin Wallfisch,ambient,2. технически некорректные значения
+4664,1Kb2DqjHRvOcT5xeWtz3t5,Ferme Les Yeux,Sylvain Chauveau,ambient,2. технически некорректные значения
+26910,7HSc2wpHlXKIl8SCZK7zsP,Here Comes the Sun (Piano Instrumental),Benny Martin,disney,2. технически некорректные значения
+45670,6B9Mgf9smWqxDjA35VD6MK,Campomoro,Little Symphony,guitar,2. технически некорректные значения
+45720,7i5OoyPXtSrqz9jobJfG1F,Ritornello,Little Symphony,guitar,2. технически некорректные значения
+45729,0pTAEdockvKVSq1hhFqk7O,Amager,Little Symphony,guitar,2. технически некорректные значения
+45773,1keWmyG6qyBbMagPBdgUKr,Ionian,Little Symphony,guitar,2. технически некорректные значения
+59221,5BcyxCXrXuw4vsAqAiObWM,Yes! No! I Mean Yes! No I Don't!,Leila Bela,iranian,2. технически некорректные значения
+59310,6hsyfegVY5yklJneM40mWi,The Exorsism Begins...,Leila Bela,iranian,2. технически некорректные значения
+59473,48Nt8u7kYSTwE6axtE9hJO,Leaving Her Quantum Journey Behind...,Leila Bela,iranian,2. технически некорректные значения
+59812,38Ogh3rsHba83kXx13gbKs,V-4,Leila Bela,iranian,2. технически некорректные значения
+64826,63kd4m3VFxcJjPVVtbVNAu,"Hello, Dolly!",Louis Armstrong,jazz,2. технически некорректные значения
+76259,5s4sjLD7BUMrRvwFLSDUUC,Você Existe Em Mim,Josh Groban,opera,2. технически некорректные значения
+76716,7KHG8MHzxAv0YnLFBWY9Y1,"Le bourgeois gentilhomme: Chaconne des Scaramouches, Frivelins et Arlequins",Jean-Baptiste Lully;Mary Enid Haines;Sharla Nafziger;Aradia Ensemble;Kevin Mallon,opera,2. технически некорректные значения
+76736,0q0r8JVp4dPZBbmBUsqsgO,"Carmen (1997 - Remaster), Act I: Quels regardes! Quelle effronterie!",Georges Bizet;Maria Callas;Nicolai Gedda;Orchestre de l'Opéra National de Paris;Georges Prêtre;Orchestre du Théâtre National de l'Opéra Paris;Paris Opera Orchestra,opera,2. технически некорректные значения
+79999,4gHZlq1u5m89HP96BT3QHk,"""Farewell"" Jingle Bells",Dave Brubeck,piano,2. технически некорректные значения
+93111,1JihKsZjTyaqh0sPpOJqxW,Три товарища - Remastered,Maya Kristalinskaya,romance,2. технически некорректные значения
+98298,5Xc02eNu16HWnhEsyJKusZ,Secondary Characters,Heidi Blickenstaff;Susan Blackwell,show-tunes,2. технически некорректные значения
+98779,2ObXcpK0NlkbEpjLXHZJn4,Act One Finale,Daniel Radcliffe;Rose Hemingway;Christopher J. Hanke,show-tunes,2. технически некорректные значения
+101041,4TZh9HGsgaH3qzX40TPsF3,Wenn Baby nicht schläft,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101043,4xu38KnbRHbRHRwdg4KFul,Box Fan Long Loop For Sleep,Fan Sounds,sleep,2. технически некорректные значения
+101048,1ATNhuJASoNNIcGb1eoQGP,Weißes Rauschen: Tiefschlaf,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101057,5oeF42L73APoIognQDfqsS,Qualitätsschlaf,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101058,3hDMlXKXTUfGhsJ5OgLjcd,Ich muss jetzt schlafen,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101059,680gfmxE9oPj43uum5USyc,Soothing Brown Noise Waves,Sleep Baby Sleep;White Noise Babies;White Noise For Baby Sleep;Spa Relaxation;Spa Relaxation & Spa,sleep,2. технически некорректные значения
+101060,1ToQuJpkEt7Hw90jOBKnYM,Noise for Restless Kids,Water Sound Natural White Noise,sleep,2. технически некорректные значения
+101061,3rm2WrETcJxFjOawcfiG3h,Pouring Rain - Loopable with No Fade,Sleep Baby Sleep;Meditation Spa;White Noise Therapy;Rain Spa;Rain Shower,sleep,2. технически некорректные значения
+101065,3IVQzOYO8JG9Lj41pq98Pf,Neugeborene Schlafhilfe,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101083,3guM77UfyggID9e6epTkBL,Natur eigene Schlafmaschine,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101098,2wY3IEAH3ARw82py4NCXFo,"Water Fall White Noise: Environmental Sounds for Rem Sleep, Dreaming, Masking Tinnitus",Natural White Noise Relaxation,sleep,2. технически некорректные значения
+101100,5pGBDKBaR63vuJ4g8ialcU,Deep Sleep Recovery Noise,Water Sound Natural White Noise,sleep,2. технически некорректные значения
+101228,3hs7Lh777aKJugwl0Zq1QF,Sleep Rain,Rain Sounds,sleep,2. технически некорректные значения
+101230,45njeRvYMyB8vT6iIVKEdz,Pure Brown Noise,Deep Sleep Brown Noise;Deep Sleep White Noise;Deep Sleep Background Noise;Brown Noise Dreams;Pink Noise,sleep,2. технически некорректные значения
+101239,4lb7K2xZIydBTL4Sd3T0g3,Pure Brown Noise,Deep Sleep Brown Noise;Deep Sleep White Noise;Deep Sleep Background Noise;Brown Noise Dreams;Pink Noise,sleep,2. технически некорректные значения
+101240,4KjXDCg53Vd5AaGWL8Qnxt,White Noise - Loopable With No Fade,White Noise Sleep Sounds;Sleep Sound Library,sleep,2. технически некорректные значения
+101265,1xZrDvsngI3akwkw8Wt4md,Pure Brown Noise - Loopable with No Fade,Deep Sleep;Relaxation And Meditation;Relax;Ontspanning Sound;Relajacion Del Mar,sleep,2. технически некорректные значения
+101268,05ZPVWAZqUTPa4oJA01d45,Pure Brown Noise - Loopable with no fade,"Deep Sleep;Sleep Baby Sleep;Lullabies for Deep Meditation;Relax Meditate Sleep;Relaxation;Soothing White Noise for Infant Sleeping and Massage, Crying & Colic Relief",sleep,2. технически некорректные значения
+101269,2MetzfhUMANQ07Fu0liJzj,Pouring Rain - Loopable with No Fade,Loopable;Verter la lluvia,sleep,2. технически некорректные значения
+101270,40zj6W7wVqeNkfXjSmFQqx,Baby White Noise Series - Pure White Noise,Baby Sweet Dream,sleep,2. технически некорректные значения
+101275,2qOF8MklZW5dw1zzwO7Izx,Brown Noise For Sleep 3,Granular,sleep,2. технически некорректные значения
+101286,6qRzFfo5Cinvew7MNW7c78,Fan - Loopable with No Fade,White Noise Meditation,sleep,2. технически некорректные значения
+101287,3d5uEp5qFzZVxlfNAzVIvR,Relaxing Rain,Rain Sounds,sleep,2. технически некорректные значения
+101297,5LCe1aLRmkDknpeNpiva68,Weißes Rauschen: Schlafmittel,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101317,1CpLV85mVNUsE4kVH8oOty,Rain Sounds for Deep Sleep,Nature Sounds,sleep,2. технически некорректные значения
+101326,2PNxDVjqfTgm3tlibZ2c38,Brown Noise Waves and the Pouring Rain,Loopable;Verter la lluvia,sleep,2. технически некорректные значения
+101329,6P2lrbOqtKtAdJ30OXKiK3,Soothing Brown Noise Waves,Sleep Baby Sleep;White Noise Babies;White Noise For Baby Sleep;Spa Relaxation;Spa Relaxation & Spa,sleep,2. технически некорректные значения
+101330,0IkUTWDCxVIadHAl997Ueq,Pouring Rain - Loopable with no fade,Meditation Spa;Rain Sounds;Best Relaxing SPA Music;Rain Sounds & Nature Sounds;Rainfall,sleep,2. технически некорректные значения
+101335,3cJbNaXdqRuuEoksg0j7LC,Pure White Noise,Baby Sweet Dream,sleep,2. технически некорректные значения
+101340,2RkiA3TTXvrW1QsEyE6LSu,Brown Noise For Sleep 4,Granular,sleep,2. технически некорректные значения
+101341,0k1SfhHiZblCF11hgTyj0G,Pink Noise For Sleep 14,Granular,sleep,2. технически некорректные значения
+101342,0pVOHvFXPjfx94Io7n4SB9,Brown Noise For Sleep 2,Granular,sleep,2. технически некорректные значения
+101361,5luOyzGFVbgwOXpHiFxXUm,Sleeping Hoover,Silent Knights,sleep,2. технически некорректные значения
+101369,5biHe2MTbGvVErVHvFMU9U,Brown Noise Waves and the Pouring Rain,Loopable;Verter la lluvia,sleep,2. технически некорректные значения
+101370,1Nq9uiBzxv6NPnIoSOCQaM,Clean White Noise,"Spa;Spa, Relaxation and Dreams;Relax Meditate Sleep;Loopable;Lullaby Land",sleep,2. технически некорректные значения
+101374,04TUI0ut3JfAYpubKO4AHj,Fine Noise for Children,Water Sound Natural White Noise,sleep,2. технически некорректные значения
+101375,1tJf9tdBDvK130VCj1VAmt,Paradise Rain,Sound Sleeping,sleep,2. технически некорректные значения
+101376,2bRKxuH1o7pTmb1y4GfdEc,Clean White Noise - Loopable with no fade,White Noise Baby Sleep;White Noise for Babies,sleep,2. технически некорректные значения
+101377,6FF4ClqfWoA36QFLaTAkLj,Pure Brown Noise - Loopable with no fade,"Deep Sleep;Sleep Baby Sleep;Lullabies for Deep Meditation;Relax Meditate Sleep;Relaxation;Soothing White Noise for Infant Sleeping and Massage, Crying & Colic Relief",sleep,2. технически некорректные значения
+101378,3NCQ2kx9od0WsBRBY1EGDR,Beach Waves and Soothing Brown Noise,Sleep Baby Sleep;Ocean Sounds;Ocean Waves For Sleep;Fresh Water Sounds;Relajación,sleep,2. технически некорректные значения
+101381,3z36mkQEM5miCcDPnyj6x3,Deeper Sounding Vacuum Cleaner 2 - Stationary,Vacuum Cleaner White Noise;White Noise For Baby Sleep;White! Noise;White Noise for Absolute Sleep;White Noise for Babies,sleep,2. технически некорректные значения
+101384,1C0h4SvAveezqMSeAo86XA,The Early Morning Rain,White Noise Baby Sleep;White Noise for Babies;White Noise For Baby Sleep;Natural Sounds;Nature & Sounds Backgrounds,sleep,2. технически некорректные значения
+101392,3PYZ33xVLzeavp3DPCw6YX,White Noise - BP 228 hz,Granular,sleep,2. технически некорректные значения
+101394,2LwKRavO0P1ZM9bjq192mi,Pink Noise For Sleep 6,Granular,sleep,2. технически некорректные значения
+101396,5O9wvjgMiXWGzZg0b30PuZ,The Early Morning Rain,White Noise Baby Sleep;White Noise for Babies;White Noise For Baby Sleep;Natural Sounds;Nature & Sounds Backgrounds,sleep,2. технически некорректные значения
+101397,6BB2d2tQcyBfkxOmayHYXM,Clean White Noise - Loopable With No Fade - White Noise For Baby Sleep Remix,White Noise Babies;White Noise For Baby Sleep,sleep,2. технически некорректные значения
+101398,2jhzrWv6ut9eieePWaYRC8,Spa Rain,Rain Sounds,sleep,2. технически некорректные значения
+101412,3C32S8W8BBBKfHg3qyNX7E,Smooth Sailing,White Noise Therapy,sleep,2. технически некорректные значения
+101415,2gsRZ8eccuUBE4slJuSo5o,Rain Sleep: Deep Forest Rain,Rain for Deep Sleep,sleep,2. технически некорректные значения
+101416,28Wnwp5FDBU0vzlU2BbKR0,Loopable Pink Noise Flowing Waters,Pink Noise,sleep,2. технически некорректные значения
+101417,0XvG65b2KbCUT4NDvjTAXm,Continuous Rain,Rain for Deep Sleep;Yoga;The Rain Library,sleep,2. технически некорректные значения
+101437,6oXRqxWfdlRcHq9SpV4CmN,Hair Dryer on Low - Stationary with Slight Swell,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101440,3OTL612aTGvvGbzMuEcdbo,Hair Dryer Sound 20 - Loopable With No Fade,Deep Sleep Hair Dryers;Hair Dryer Collection;Hair Dryer Sounds,sleep,2. технически некорректные значения
+101443,2QNQCdk29G9JCPTB0uOvsg,Clean White Noise - Loopable Without Fade,White Noise Babies,sleep,2. технически некорректные значения
+101447,3FCjw9jRcPqw8A9k2ZkJ5p,Clean White Noise - Loopable With No Fade,White Noise Sleep Sounds;Sleep Sound Library,sleep,2. технически некорректные значения
+101448,6LYuiCjFumPNhXReNlTwPt,Weißes Rauschen: Rem-Schlaf,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101479,2yuPnt1UgSU3FlFuyCnNJI,Gentle Box Fan Breeze For Sleep,Fan Sounds,sleep,2. технически некорректные значения
+101483,0MgnRvmrRE0c9kqUcDRySj,Pure Brown Noise with Pouring Rain,White Noise Therapy;Rain Sounds;Natural White Noise for Babies;Nature and Rain;Natural Sounds,sleep,2. технически некорректные значения
+101490,3D8hmLjE4XnuDaHwEs1qdt,Hair Salon,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101492,3Myq90aABjKvdh2dKhJMiv,Hair Dryer on High - Stationary,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101513,3jpY2gUd3DOnDr4WPuMRHx,Pure Brown Noise - Loopable with No Fade,Deep Sleep;Relaxation And Meditation;Relax;Ontspanning Sound;Relajacion Del Mar,sleep,2. технически некорректные значения
+101515,7Fta9aJyI2O8lZ7OZ4qwmS,Calm Hoover Noise,Silent Knights,sleep,2. технически некорректные значения
+101517,5m00VnXlz8yRKmCXVgJCEa,Electric Fan (Sound Masking Fan),Electric Dreams,sleep,2. технически некорректные значения
+101522,33wp91bmIk1XYn7aKxMone,Clean White Noise,"Spa;Spa, Relaxation and Dreams;Relax Meditate Sleep;Loopable;Lullaby Land",sleep,2. технически некорректные значения
+101533,5ytXTFuW4KjkHw5siVJeA5,Plastic Hair Dryer - Stationary,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101534,423KoEUpycHLNi4vesOPpT,Rushing Cold Icelandic Waterfall,Deep Sleep Systems;Deep Sleep;Organic Sound;Water Sound Natural White Noise;Fresh Water Sounds For Inner Peace,sleep,2. технически некорректные значения
+101535,0bDFsdF1BdtWzjqE2Vfxvl,Clean White Noise - Loopable with No Fade,White Noise Meditation,sleep,2. технически некорректные значения
+101536,2mRc9bJZTUoMjWzbGwGBGy,Pink Noise For Sleep 1,Granular,sleep,2. технически некорректные значения
+101538,0jZmx4t0Fg4SJxJj0jnAdU,White Noise - Loopable With No Fade,White Noise Sleep Sounds,sleep,2. технически некорректные значения
+101540,4YukH0BeXhJmcCmz2BBRke,Box Fan - Loopable With No Fade,Baby Sleep White Noise,sleep,2. технически некорректные значения
+101563,3pcxWBIDqlJBmQmlzWjY9n,Pure Brown Noise,White Noise Relaxation;Outside Broadcast Recordings;White Noise For Baby Sleep;White Noise Research;Relajacion Del Mar;El Ruidio Blanco,sleep,2. технически некорректные значения
+101569,71JJl3lf8EqGs98hpd9k6B,Pink Noise Relaxation,Pink Noise,sleep,2. технически некорректные значения
+101573,7JiNqs52r97rOOjad76JhD,Heavier Rain Fall with Thunder,"Lightning, Thunder and Rain Storm;Thunderstorms;Spa Music;Thunder Storm;Thunderstorm Sleep;Sounds Of Nature : Thunderstorm, Rain",sleep,2. технически некорректные значения
+101577,3gIEb1mxGFTMlJAkaYaG2Q,Pure White Noise - Loopable with No Fade,Sleep Baby Sleep;Relaxation;White Noise Meditation;Spa Relaxation & Spa;Rest & Relax;Deep Sleep,sleep,2. технически некорректные значения
+101580,45J6Es4wJ5GpAjZgt9QXb8,Stronger Motor Vacuum Cleaner with high pitched motor tones - Non Stationary,Vacuum Cleaner White Noise;Lullaby Land;Lullabyes;White Noise for Deeper Sleep;White Noise for Newborns,sleep,2. технически некорректные значения
+101585,57HQqFBEYSIkM4zzbsF4TP,Brown Noise For Sleep 5,Granular,sleep,2. технически некорректные значения
+101589,4xGBr91n9vWRweKI0hd3u2,Spa Rain,Rain Sounds,sleep,2. технически некорректные значения
+101591,53z8ah9wlzvII7pnmmjBJX,Pink Noise For Sleep 5,Granular,sleep,2. технически некорректные значения
+101595,5V8TEDGMTyYx8nBFz94C0a,Weißes Rauschen: Löschen Sie Den Geist,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101597,4HulNbrL7VILLuHV9tsADy,Weißes Rauschen: Aufwachen Total Entspannt,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101598,7nOk0pfj4DqDglEjgaJ0EG,Weißes Rauschen: Entspannende Stimmungen,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101616,7LVTRCPF8OeR35VexfK1XO,Brown Noise Waves,Loopable,sleep,2. технически некорректные значения
+101617,7aqkiFyBFMmJPIT0hkY4MK,Pure Brown Noise - Loopable with no fade,Loopable,sleep,2. технически некорректные значения
+101619,63gkPI6zuRKPAfvfkZ2U1s,Home Air Filterer Unit,Sleep Baby Sleep;Soothing White Noise for Sleeping Babies;Soothing White Noise for Relaxation;Lullaby Land;Hush Little Baby,sleep,2. технически некорректные значения
+101621,5qVRWUq8ECJaWTx2rE2kUD,Soothing Brown Noise Waves,Sleep Baby Sleep;White Noise Babies;White Noise For Baby Sleep;Spa Relaxation;Spa Relaxation & Spa,sleep,2. технически некорректные значения
+101631,517zFFE01WR7zuNONic10C,Air Conditioner - Loopable With No Fade (feat. White Noise For Babies),White Noise Babies;White Noise for Babies,sleep,2. технически некорректные значения
+101632,6QOJC2iyu06ZVIh4iZT1oR,Deeper Sounding Vacuum Cleaner 2 - Stationary,Deep Sleep Vacuum Cleaners;White Noise Vacuum Cleaner;Relaxing Vacuum Cleaners,sleep,2. технически некорректные значения
+101633,33BhBduJ2m2FQ0cYpl0aQE,Pouring Rain with Pure Brown Noise - Loopable with no fade,Deep Sleep Systems;White Noise Meditation;Rain Sounds;Fade Away Sleep Sounds;Fresh Water Spa,sleep,2. технически некорректные значения
+101646,1vv0nOmOAXE8ZxKHwovfGp,"White Noise (Loopable, No Fade)",Rain Sounds;Sleep Sounds of Nature,sleep,2. технически некорректные значения
+101663,55wsymeCqNNMiS6i0isfJk,Outside Air Unit 2,Sleep Baby Sleep;Relax & Relax;Relax Meditate Sleep;Deep Sleep Lullabies;Deep Meditation Lullabies,sleep,2. технически некорректные значения
+101666,3DXFilykRL3IDMqYERMkSH,Pink Noise for Sleeping,Pink Noise,sleep,2. технически некорректные значения
+101667,0oZIxlpMddqBvTigKs2dLI,Buffered White Noise,Meditation Spa;Spa;Deep Sleep Relaxation;White Noise Nature Sounds Baby Sleep;Mute Button;Spa Relaxation & Spa,sleep,2. технически некорректные значения
+101672,56WrmyFZZhiYShdXV3pOWE,Air Conditioner - Loopable With No Fade - Baby Sleep,Vacuum Cleaner White Noise;Baby Sweet Dream,sleep,2. технически некорректные значения
+101681,1WCpq85hZdiov2DN39Sqfd,Hair Dryer Sound 19 - Loopable With No Fade,Deep Sleep Hair Dryers;Hair Dryer Collection;Hair Dryer Sounds,sleep,2. технически некорректные значения
+101682,5Yrsl8Y4882HA3vjcjIdkm,Pink Noise For Sleep 7,Granular,sleep,2. технически некорректные значения
+101688,07mVi0yV5t6ckS0A11VYxN,Air Conditioner - Loopable With No Fade,White Noise Sleep Sounds;Sleep Sound Library,sleep,2. технически некорректные значения
+101690,5yXpOUto49XyhZAVsbggNo,Spray Paint,White Noise Baby Sleep,sleep,2. технически некорректные значения
+101698,6eu7S3v7Py2gw3eukxiHbD,Weißes Rauschen: Hintergrund Lärm Für Schlaf,Weißes Rauschen HD,sleep,2. технически некорректные значения
+101729,0XsJEXpDjyrTR08Su32Vpy,Healing Noises for Insomniac,Water Sound Natural White Noise,sleep,2. технически некорректные значения
+101733,2bhLx29FJZ6aDUxPsKzpz3,Pouring Rain and Soothing Brown Noise,Sleep Baby Sleep;Rain Sounds;Calm Children Collection;Soothing Nature Sounds;Rain Sounds & Nature Sounds,sleep,2. технически некорректные значения
+101743,68bHNMOv11rVzVs6QJFvIv,Continuous Rain,"Rain Sounds;Sounds Of Nature : Thunderstorm, Rain;The Rain Library",sleep,2. технически некорректные значения
+101744,2WhCcPMlgs7ZpjtWZ1d17G,Box Fan Noise,White Noise Babies;Binaural Beats Sleep;Binaural Beats,sleep,2. технически некорректные значения
+101768,7zWjTNurzoewvg2puGRJPx,Sleepy Hoover,Silent Knights,sleep,2. технически некорректные значения
+101774,0j5Dyj6udsCYDDgkExIXGC,Calming Hoover,Silent Knights,sleep,2. технически некорректные значения
+101776,7aobMbEFBMR9BuQOHWLdMi,Brown Noise with Binaural Beats - Theta - Loopable with No Fade,Sleep Baby Sleep;White Noise Meditation;Delta Don and Theta Mind Cream;Soothing White Noise for Relaxation;Binaural Beats,sleep,2. технически некорректные значения
+101792,6jMzlM5eXPdjBxB1mya2qs,Pink Noise Sound,Tmsoft’s White Noise Sleep Sounds,sleep,2. технически некорректные значения
+101797,1U4qWTytgM8NPfJzax6Gqh,"White Noise - Loopable, No Fade",White Noise Sleep Sounds;Static White Noise Sounds;Real White Noise,sleep,2. технически некорректные значения
+101822,3EyvunG6quJJH2UxwkXGGf,Rain Sound : Loopable Rain,Rain Sounds Factory STHLM,sleep,2. технически некорректные значения
+101825,6X15g6tStyh5vmC9wfM4RP,Buffered White Noise,Meditation Spa;Spa;Deep Sleep Relaxation;White Noise Nature Sounds Baby Sleep;Mute Button;Spa Relaxation & Spa,sleep,2. технически некорректные значения
+101830,6kbS5Z8RVWDH9ieymklT2v,Pink Noise - BP 100 hz,Granular,sleep,2. технически некорректные значения
+101833,6ezXeofP0Vfj59TuNelDlP,White Noise for Babies,White Noise Therapy,sleep,2. технически некорректные значения
+101835,2j6c4aqDGK2HdkAGLbNGf9,Ankara Rain Skies,Sound Sleeping,sleep,2. технически некорректные значения
+101841,6Oi367MytaNMr5I0U0zf2v,Pink Noise For Sleep 9,Granular,sleep,2. технически некорректные значения
+101867,5aiHbzqqmnqowqyarJi8MU,Hair Dryer (Baby White Noise Series),Baby Sweet Dream,sleep,2. технически некорректные значения
+101870,7L2HJIqrlb3L3SpjH66uO5,White Noise: Kettles,Outside Broadcast Recordings,sleep,2. технически некорректные значения
+101875,4THWkFVhSnDQzhh0khcVbp,Hidden Waterfall,White Noise Therapy,sleep,2. технически некорректные значения
+101888,5utUKeJ2ZG9KCZbvdEzPfa,Soothing White Noise - Loopable With No Fade,White Noise Sleep Sounds,sleep,2. технически некорректные значения
+101890,6o7NS54MaKCb0jvlMNlYGy,Pink Noise For Sleep 2,Granular,sleep,2. технически некорректные значения
+101894,6EulzmjzMXbl9tMuTOnpfJ,The Early Morning Rain,White Noise Baby Sleep;White Noise for Babies;White Noise For Baby Sleep;Natural Sounds;Nature & Sounds Backgrounds,sleep,2. технически некорректные значения
+101898,6ZQwcKEFr41pdeHUXOy9d5,White Noise - BP 940 hz,Granular,sleep,2. технически некорректные значения
+101914,4O5xErTIU7SLQ6QJ6SUc0D,Ocean Sounds: Relaxing Wind - Loopable,The Ocean Waves Sounds,sleep,2. технически некорректные значения
+101919,7fKV63uloCWmzj3HMQWZOS,Hair Dryer,Baby Sweet Dream,sleep,2. технически некорректные значения
+101921,3oTdidJI8aabNqgSU1WjLE,Asmr: Sleepy Box Fan,ASMR HD,sleep,2. технически некорректные значения
+101933,2ZUSMbv6oiNLdcSg0RpQsz,One Start Trip,Granular,sleep,2. технически некорректные значения
+101935,7FUp5BALAs8wy0D3LjUyMj,Hair Dryer on High - Stationary,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101939,1gMuHUxFRYRDAmdfG3mmNM,Air Conditioner - Loopable Without Fade,White Noise Babies,sleep,2. технически некорректные значения
+101949,1VfdHjChKjH3cRgWVqDqyb,"White Noise Relaxation for Calming Down Fussy Infant Baby, Sleepy Toddler or Child",White Noise Baby Sleep,sleep,2. технически некорректные значения
+101954,01M0YRamUAhV0XMPZrUIky,Static Rainstorm,Binaural Beats Brain Waves Isochronic Tones Brain Wave Entrainment,sleep,2. технически некорректные значения
+101966,0mP9EwPHeiKQfhtKWW2vzG,Brown Waves - Loopable,Meditation Spa;Relax Meditate Sleep;Relaxation;Namaste;Relajante Marrón Ruido,sleep,2. технически некорректные значения
+101967,29onW5ZW7dAXETPIdCYwf8,Office Air Conditioners,Loopable,sleep,2. технически некорректные значения
+101971,0RdcTCLn8hIQvLVaqsZLPg,Pure Brown Noise - Loopable Background,Meditation Spa;Deep Sleep;White Noise Therapy;Relaxation;Deep Sleep Relaxation;Deep Sleep Meditation,sleep,2. технически некорректные значения
+101979,1BgBMNz7I7NEOiP1LNeKqh,Brown Noise - Waterfall,Granular,sleep,2. технически некорректные значения
+101980,4kbZ4InJwTJlITcyUXsP1y,Vacum Cleaner,Baby Sleep Lullaby Academy,sleep,2. технически некорректные значения
+101984,18uUw1Stb2demvWXH7ZwMN,Clean White Noise - Loopable With No Fade - Baby Sleep,Vacuum Cleaner White Noise;Baby Sweet Dream,sleep,2. технически некорректные значения
+101985,4bayyxzcVfy6yE8UDTamjU,Hotel Hair Dryer - Non-Stationary,Deep Sleep Hair Dryers;Hair Dryers for Background Noise;Hair Dryer Collection,sleep,2. технически некорректные значения
+101986,1TQHup7ICgn33yWMgnkUyw,Extreme Rain,Tmsoft’s White Noise Sleep Sounds,sleep,2. технически некорректные значения
+101988,5gEKRH0MCSegG8ZISUPaU2,Tin White Noise,Granular,sleep,2. технически некорректные значения
+101993,6H0kAiSAFB84jX7dgEDWd6,Rain: Natural Recording,Rain Sounds,sleep,2. технически некорректные значения
+112172,0jdfbvSdaWvxfAlD20TtNc,Sanki Yapamadım,Yaşlı Amca,turkish,2. технически некорректные значения
+113428,5EYzrykQ95uOmepteDi9KT,Aire de verano,El Ruido Blanco;Soñoliento Juan;Mantra para Dormir,world-music,2. технически некорректные значения
+113688,2EnZf7wbFv7ST4CJ3EvNzT,Ruido Rosa Puro - Una Hora Versión,El Ruido Blanco,world-music,2. технически некорректные значения
+113856,6XsYJ0dwT2hRzp0Qles78F,Пылесос (Белый шум),Колыбельная-земля,world-music,2. технически некорректные значения
+1925,0CDucx9lKxuCZplLXUz0iX,Song for Rollins,Buena Onda Reggae Club,afrobeat,3. полный дубликат строки
+2155,2aibwv5hGXSgw7Yru8IYTO,Snow (Hey Oh),Red Hot Chili Peppers,alt-rock,3. полный дубликат строки
+3738,7mULVp0DJrI2Nd6GesLvxn,Love Will Tear Us Apart,Joy Division,alternative,3. полный дубликат строки
+4648,6d3RIvHfVkoOtW1WHXmbX3,Margot,Little Symphony,ambient,3. полный дубликат строки
+5769,481beimUiUnMUzSbOAFcUT,突破口,SUPER BEAVER,anime,3. полный дубликат строки
+6134,57QCT8L3kFQiN4AXkBRJxW,The Blazing Monoliths of Defiance,Dimmu Borgir,black-metal,3. полный дубликат строки
+6557,3RIeNvIwO6ZRMLiwla7DdY,Gitt Til Odin,Whoredom Rife,black-metal,3. полный дубликат строки
+6856,6FmQMYlxRl56FIgOwvRBil,En Lenke Smidd I Blod,Whoredom Rife,black-metal,3. полный дубликат строки
+7347,6laLzRAweI0HEOYDMO4Kds,"Tiny Broken Heart - Live From The Louisville Palace, Kentucky / 2002",Alison Krauss & Union Station,bluegrass,3. полный дубликат строки
+7844,5Aq43Qi1j27J5KQkKYYKq0,Working On A Building,Old & In The Way,bluegrass,3. полный дубликат строки
+8057,72E3wMPI5tVY7VoEWLSuhf,Frosty The Snowman,Ella Fitzgerald,blues,3. полный дубликат строки
+8890,3FkzSXO9uZbQ4sgRgR8O0m,Let The Four Winds Blow - Remastered 2002,Fats Domino,blues,3. полный дубликат строки
+9407,1hB4340DP1nnBmfWn37uTN,Saudades Mil,509-E;Dexter;Afro-X,brazil,3. полный дубликат строки
+9894,469w8UmJYEGGMTNafmscjz,Espírito Santo Repousa / Faço Novas Todas as Coisas,Padre Fábio De Melo,brazil,3. полный дубликат строки
+10984,0LBIf9EFHuxmuNig4JHGZo,Crossing Wires 002 - Continuous DJ Mix,Timo Maas,breakbeat,3. полный дубликат строки
+12732,7bqnvindpmkim89M9yhRiU,"甜蜜蜜 - 電影""甜蜜蜜""主題曲",Leon Lai,cantopop,3. полный дубликат строки
+13407,7kao8wtgDELLkoMjGPhre7,Y All Stole Them Dances - Original Mix,Paul Johnson,chicago-house,3. полный дубликат строки
+13754,14vexXpojwu3mG1S9fqHmL,Dancin - Laidback Luke Remix,Aaron Smith;Luvli,chicago-house,3. полный дубликат строки
+14190,5GNH4c3DtYopcN3QcEzOxD,Feliz Navidad,VeggieTales,children,3. полный дубликат строки
+14985,5DVAtP5U4v22AUwjii0bvx,"Theme from ""The Addams Family""",The Countdown Kids,children,3. полный дубликат строки
+15094,4xxg28R4JsE5OSyDFlZEmZ,I Feel Good,Pink Sweat$,chill,3. полный дубликат строки
+16054,4gj2XS6vLhDBuiduScHjRX,Bach : The Well-Tempered Clavier Book I. Fugue No.2,Johann Sebastian Bach;RIMA,classical,3. полный дубликат строки
+16068,0MtRspmmNTRJa4Ebd2AMuN,"Christmas Oratorio, BWV 248: X. Sinfonia (Arr. Anna Saradjian)",Johann Sebastian Bach;Lang Lang,classical,3. полный дубликат строки
+16081,0o30XkI520zpdZIeSRaSXr,"Overture in the French Style, Op. 2, BWV 831 (Excerpts): XI. Echo",Johann Sebastian Bach;Orion Weiss,classical,3. полный дубликат строки
+16082,0HOrX3f1vhUpn5hknKAM9W,"Christmas Oratorio, BWV 248 / Pt. 5 - For the 1st Sunday in the New Year: No. 51 Terzetto: ""Ach, wann wird die Zeit erscheinen?""",Johann Sebastian Bach;Gundula Janowitz;Christa Ludwig;Fritz Wunderlich;Münchener Bach-Orchester;Karl Richter,classical,3. полный дубликат строки
+16087,1gHJ8Y9xdcOPfg5tyBIL40,"Christmas Oratorio, BWV 248: X. Sinfonia (Arr. Anna Saradjian)",Johann Sebastian Bach;Lang Lang,classical,3. полный дубликат строки
+16098,3hyLdoIjuv5JV0MyE4GQkg,"Herz und Mund und Tat und Leben, Cantata BWV 147 - Arr. Robert Bockholt: Jesu Joy of Men's Desiring",Johann Sebastian Bach;Boston Pops Orchestra;Arthur Fiedler,classical,3. полный дубликат строки
+16130,0KMayG55Y3QCYK2Yxq7qj7,"Piano Sonata No. 14 in C-Sharp Minor, Op. 27 No. 2 ""Moonlight"": I. Adagio sostenuto",Ludwig van Beethoven;Murray Perahia,classical,3. полный дубликат строки
+16131,5Wr9eVJ9Ccpx6uYTLETkbk,"Symphony No. 6 in F Major, Op. 68 ""Pastoral"": III. Lustiges Zusammensein der Landleute. Allegro",Ludwig van Beethoven;Wiener Philharmoniker;Andris Nelsons,classical,3. полный дубликат строки
+16191,1APMLD7JwHPdiWFObXKqXP,"The Nutcracker (Suite), Op. 71a, TH. 35: IIf. Dance of the Reed-Pipes (Mirlitons)",Pyotr Ilyich Tchaikovsky;Berliner Philharmoniker;Mstislav Rostropovich,classical,3. полный дубликат строки
+16203,4yp2yp607NbAqmpvtvk5Bp,Maybe Christmas - Orchestra Version,Yiruma,classical,3. полный дубликат строки
+16263,6XjBNMzl25wEBebNMdPMGg,"Lyric Pieces I, Op. 12 (Excerpts): No. 2, Vals",Edvard Grieg;Una Bourne,classical,3. полный дубликат строки
+16271,4oE62AqzUuiwV09HGxiMlu,"Lyric Pieces I, Op. 12 (Excerpts): No. 6, Norsk",Edvard Grieg;Una Bourne,classical,3. полный дубликат строки
+16276,5Ib5W64RwrPCN3bnRO4C2W,"Lyric Pieces I, Op. 12 (Excerpts): No. 5, Folkevise",Edvard Grieg;Una Bourne,classical,3. полный дубликат строки
+16286,6m3hSSDwLUUsXEf6aPtH1m,"Lyric Pieces VIII, Op. 65: No. 6, Bryllupsdag på Troldhaugen",Edvard Grieg;Una Bourne,classical,3. полный дубликат строки
+16290,2tF07mtTCrO5bmw1xv2vzG,"Holberg Suite, Op. 40: 1. Präludium (Allegro vivace)",Edvard Grieg;Academy of St. Martin in the Fields;Sir Neville Marriner,classical,3. полный дубликат строки
+16344,4k1gofu5MHXtsbqfikEzVq,"Piano Sonata No. 2 in B-Flat Minor, Op. 36: I. Allegro agitato",Sergei Rachmaninoff;Marko Stuparevic,classical,3. полный дубликат строки
+16345,26Dme5GkC1yX4P2QU9V6Sk,"Trio élégiaque No. 2 in D Minor, Op. 9: I. Moderato - Allegro vivace",Sergei Rachmaninoff;Talistrio,classical,3. полный дубликат строки
+16612,7vwrBZ68Puc9ZJaXRcnHRs,Aata Kothe Dhave Man,Bhimsen Joshi,classical,3. полный дубликат строки
+16900,0RPOy0HWyY3bLm40pm3T8s,"Mozart: Piano Concerto No. 20 in D Minor, K. 466: III. Allegro assai",Wolfgang Amadeus Mozart;Daniel Barenboim;Berliner Philharmoniker,classical,3. полный дубликат строки
+16901,3bURbpWSxXGl1R741ekg07,"Piano Sonata No. 3 in B-Flat Major, K. 281: II. Andante amoroso",Wolfgang Amadeus Mozart;Mao Fujita,classical,3. полный дубликат строки
+16902,04iTE6hn0yvbWHJXkIfLyy,"Piano Concerto No. 18 in B-Flat Major, K. 456: II. Andante un poco sostenuto",Wolfgang Amadeus Mozart;Ingrid Haebler;Wiener Symphoniker;Christoph von Dohnányi,classical,3. полный дубликат строки
+16903,5VOJiy4ZseTafrksLPCxim,"Piano Concerto No. 15 in B-Flat Major, K. 450: II. (Andante)",Wolfgang Amadeus Mozart;Ingrid Haebler;London Symphony Orchestra;Sir Colin Davis,classical,3. полный дубликат строки
+16904,6T1t7fOMfVuVpWSe2Z4Pp9,"Piano Concerto No. 26 in D Major, K. 537 ""Coronation"": II. (Larghetto)",Wolfgang Amadeus Mozart;Ingrid Haebler;London Symphony Orchestra;Sir Colin Davis,classical,3. полный дубликат строки
+16905,7mOGLFitvkIyK6xix2xo1m,"Sonata for Piano 4 Hands in C Major, K. 19d: III. Rondo (Allegretto)",Wolfgang Amadeus Mozart;Ingrid Haebler;Ludwig Hoffmann,classical,3. полный дубликат строки
+16906,4JvzS5bLyxDizlP1OTS8EV,"Sonata for Piano and Violin in E Minor, K. 304: II. Tempo di minuetto",Wolfgang Amadeus Mozart;Hilary Hahn;Natalie Zhu,classical,3. полный дубликат строки
+16907,3MpoUs3BBbuxwbnmHIxOJv,"Piano Concerto No. 27 in B-Flat Major, K. 595: 2. Larghetto - Live",Wolfgang Amadeus Mozart;Mitsuko Uchida;Cleveland Orchestra,classical,3. полный дубликат строки
+16908,5R02WO5PUrHxynXWfheAqN,"12 Variations on an Allegretto in B Flat, K.500: 6. Variation V",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16909,22mK3JHgM6ATUkfI7BHemg,"9 Variations on a Minuet by J.P. Duport in D, K.573: 3. Variation II",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16910,1lOhnZV1VVicEMHDEsUXVQ,"Minuet in F, K.1d",Wolfgang Amadeus Mozart;Erik Smith,classical,3. полный дубликат строки
+16911,0gBtRrMYlHoToeVB3cstKs,"12 Variations on an Allegretto in B Flat, K.500: 8. Variation VII",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16912,38znqxzVreO8WnoEkBIAJI,"Symphony No. 22 in C, K.162: 3. Presto assai",Wolfgang Amadeus Mozart;Academy of St. Martin in the Fields;Sir Neville Marriner,classical,3. полный дубликат строки
+16913,3vFLZOEIM1SxKWPvCCKqvg,"9 Variations on ‘Lison dormait’ from ‘Julie’ by N. Dezède in C, K.264: 7. Variation VI",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16914,4lvfOnCUxyT3aKKamZ3WXu,"12 Variations in C Major on ""Ah, vous dirai-je Maman"", K. 265: 11. Variation X",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16915,4gvMjEAFf64RJC2XH9j3Ls,"9 Variations on ‘Lison dormait’ from ‘Julie’ by N. Dezède in C, K.264: 2. Variation I",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16916,73tHDm0hBREbIJU4NrbGKy,"Sonata for Piano and Violin in E flat, K.481: 3f. Variation 5",Wolfgang Amadeus Mozart;Arthur Grumiaux;Walter Klien,classical,3. полный дубликат строки
+16917,1NoDZgAwhDmLXBdfxaFPVM,"Sonata for Piano and Violin in A, K.305: 2e. Variation 4",Wolfgang Amadeus Mozart;Arthur Grumiaux;Walter Klien,classical,3. полный дубликат строки
+16918,2vZkRvnwxCLsmzf8oGGBKK,6 Minuets K. 105 (attribution doubtful): No. 4 in G Major,Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,classical,3. полный дубликат строки
+16919,7zo05whm8LBnnt1dG979ov,"Six German Dances, K.571: No. 5 in B Flat Major",Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,classical,3. полный дубликат строки
+16920,4GdCiwOXIpmQGUWl5XBqyr,"6 Variations in G minor for Piano & Violin on ""Hélas, j'ai perdu mon amant"" K.360: Var. I",Wolfgang Amadeus Mozart;Arthur Grumiaux;Walter Klien,classical,3. полный дубликат строки
+16921,2bNeq7dW6z9umgGfHGLdcL,"Symphony No. 33 in B-Flat Major, K. 319: 2b. Andante moderato - Pt. 2",Wolfgang Amadeus Mozart;Gürzenich Orchestra Köln;Günter Wand,classical,3. полный дубликат строки
+16922,5SBm6jz3bNhnbgerw5sJ9g,"8 Variations on ‘Dieu d'amour’ from ‘Les mariages samnites’ by Grétry in F, K.352: 2. Variation I",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16923,040CvqW0wo3b77EBRfgC14,"Andante and allegretto for Piano and Violin in C, K.404: 2. Allegretto",Wolfgang Amadeus Mozart;Isabelle van Keulen;Ronald Brautigam,classical,3. полный дубликат строки
+16924,2WvKORgp0fzCJAAvG8cN3K,"Symphony No. 25 in G minor, K.183: 1. Allegro con brio",Wolfgang Amadeus Mozart;Academy of St. Martin in the Fields;Sir Neville Marriner,classical,3. полный дубликат строки
+16925,1ghv8smG2wTI2Rhs2eghih,"Piano Sonata No.14 in C Minor, K. 457: 2c. Adagio - Pt. 3",Wolfgang Amadeus Mozart;Claire-Marie Le Guay,classical,3. полный дубликат строки
+16926,1SZp7sIqzHHh1YMaMu8FL2,"12 Variations on an Allegretto in B Flat, K.500: 11. VariatiIon X",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16927,227o6yibgqhCnZ4i0w77CE,"Fantasia in C minor, K.475: Allegro",Wolfgang Amadeus Mozart;András Schiff,classical,3. полный дубликат строки
+16928,6hVF0vHExRU8hD7cU8hFqS,"Die Zauberflöte, K. 620 / Zweiter Aufzug: Marsch der Priester",Wolfgang Amadeus Mozart;Berliner Philharmoniker;Karl Böhm,classical,3. полный дубликат строки
+16929,2wBVQEElJpTgXi0Op2yt1P,"Piano Sonata No.14 in C Minor, K. 457: 2g. Adagio - Pt. 7",Wolfgang Amadeus Mozart;Claire-Marie Le Guay,classical,3. полный дубликат строки
+16930,7wvPoDq2sE2qvRE1Trramr,"Symphony No. 40 In G Minor, K.550: 1. Molto allegro",Wolfgang Amadeus Mozart;New Philharmonia Orchestra;Carlo Maria Giulini,classical,3. полный дубликат строки
+16931,48Z50XFPDJMdZaSlAX58JP,"Six German Dances, K.571: No. 4 in G",Wolfgang Amadeus Mozart;Concerto Köln;Werner Ehrhardt,classical,3. полный дубликат строки
+16932,2ZwjgC6JSTllAAY2lJFXQg,"String Quartet No. 9 in A, K.169: 4. Rondeaux (Allegro)",Wolfgang Amadeus Mozart;Hagen Quartett,classical,3. полный дубликат строки
+16933,5FwMLFEARYqd9faHGljjwM,"Andantino in C, K.15b",Wolfgang Amadeus Mozart;Erik Smith,classical,3. полный дубликат строки
+16934,1QBDI0pYOFgskhDI0C7tKh,"8 Variations on ‘Ein Weib ist das herrlichste Ding’ by B. Schack in F, K.613: 4. Variation III",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16935,2YF4qV9DzrcrSyddCkpTxV,"Overture and Three Contredanses, K.106: Contredanse No. 3 in B Flat Major",Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,classical,3. полный дубликат строки
+16936,2lTWvfqX8itVpHvQ8EMhS6,"The London Sketchbook, K. 15a-ss (arr. and/or orch. E. Smith) - Three Contredanses: in F, K.15h",Wolfgang Amadeus Mozart;Academy of St. Martin in the Fields;Sir Neville Marriner,classical,3. полный дубликат строки
+16937,2C9ZfqsCQ2bSI51q4uJHaU,"Modulating Prelude, K.284a/2",Wolfgang Amadeus Mozart;Florian Birsak,classical,3. полный дубликат строки
+16938,2nYrRZDwNr6PozbY68pTF8,"Sonata for Piano and Violin in E flat, K.481: 3f. Variation 5",Wolfgang Amadeus Mozart;Arthur Grumiaux;Walter Klien,classical,3. полный дубликат строки
+16939,1wUCk6Nh4c8XLAG0NdNIU5,"Overture and Three Contredanses, K.106: Overture in D, K.106",Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,classical,3. полный дубликат строки
+16940,1AypLOhAhLxEDCOy5XGxLM,"Nine Variations in D, K.573 on a minuet by J.P. Duport: 7a. Variation VI - Pt. 1",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16941,30Hm5tUVPVoJzGIEBchOT3,"8 Variations on ‘Come un agnello’ by Sarti in A, K.460: 1.Theme",Wolfgang Amadeus Mozart;Danielle Laval,classical,3. полный дубликат строки
+16942,3b4CT1QcTUXjxxhclNX5UT,"Divertimento No. 11 in D, K.251 ""Nannerl-Septett"": 4b. Menuetto (Tema con variazioni): Var. I",Wolfgang Amadeus Mozart;Heinz Holliger;Hermann Baumann;Michel Gasciarrino;Henk Guldemond;Orlando Quartet,classical,3. полный дубликат строки
+16943,2TocLZMOpI8t0fwIYiXRU5,"Ascanio in Alba, K.111 / Part 1: Andante grazioso",Wolfgang Amadeus Mozart;Mozarteum Orchestra Salzburg;Leopold Hager,classical,3. полный дубликат строки
+16944,7dtxV1gbo3kWHiBhFywD7v,"14 “Interval” Canons K. 508a/3-8 & K. Deest: Canons Nos. 11-14, K.508a/7-8 & K. Deest",Wolfgang Amadeus Mozart;Karl-Heinz Steffens;Werner Mittelbach;Reinhold Helbich,classical,3. полный дубликат строки
+16946,6nQanke7CG03HzTKpjXlhV,"Idomeneo, re di Creta, K.366 / Act 3: Marcia - Live",Wolfgang Amadeus Mozart;English Baroque Soloists;John Eliot Gardiner,classical,3. полный дубликат строки
+16947,03B8ZXUmuDpf59j5PIMFHq,"Ma che vi fece... Sperai vicino, K.368: 1. Andantino",Wolfgang Amadeus Mozart;Heinz Holliger;Academy of St. Martin in the Fields;Kenneth Sillito,classical,3. полный дубликат строки
+16948,7gK2q5m7SDSY4MDPvv3v9c,"Don Giovanni, ossia Il dissoluto punito, K.527 - Arr. for 8 wind instruments by Johann G. Triebensee (1746-1813) - Act 1: ""Madamina, il catalogo è questo""",Wolfgang Amadeus Mozart;Members of the Netherlands Wind Ensemble;Werner Herbers;Carlo Ravelli;Hans Mossel;Hens Otter;Joep Terwey;Kees Olthuis;Iman Soeteman;Jan Peeters;Hans Krul,classical,3. полный дубликат строки
+16949,32By63ejJIcJka9uDcO0A9,"7 Minuets, K.65a: No. 5 in C Major",Wolfgang Amadeus Mozart;Wiener Mozart Ensemble;Willi Boskovsky,classical,3. полный дубликат строки
+17852,6b6CdXY3wpG7OFtp6FOwLz,Golden Hour,Dustycloud,club,3. полный дубликат строки
+17864,5CIW5yZEzjsJHI6Nv340Fk,Can't Wait,DJ Tray,club,3. полный дубликат строки
+17898,6KQ0HYY0zSZVHIxFvommre,Like A Virgin (Glee Cast Version) (feat. Jonathan Groff),Glee Cast;Jonathan Groff,club,3. полный дубликат строки
+17901,5rOzcHIZaF038jMeHkUZR0,Reverie,Arca,club,3. полный дубликат строки
+17943,7ykxRuzU1KhQC2TZ2YDEyK,ID,Organ Tapes,club,3. полный дубликат строки
+18454,78LblAd8UBW9GUg9L0Xeld,Whole Foods vs. Costco,Tom Papa,comedy,3. полный дубликат строки
+18861,3JSltrBE2Pe4lSDOtH5rwO,Logic,Ryan Stout,comedy,3. полный дубликат строки
+18882,4sKqId5IFr8A4CjmdtG01f,More Of A Man,Rodney Carrington,comedy,3. полный дубликат строки
+18883,56KrcJePC8P582pi0P2agY,In Defense of Millenials,Gary Gulman,comedy,3. полный дубликат строки
+20082,0kdIImE10HocARiLPkJmQ1,Crazy What Love Can Do,David Guetta;Becky Hill;Ella Henderson,dance,3. полный дубликат строки
+20085,0uzruYGkFgeSevF5kaWq7Y,Crazy What Love Can Do,David Guetta;Becky Hill;Ella Henderson,dance,3. полный дубликат строки
+20099,1bBIW9ldf7Ehk0oLeNeTj7,Gettin' over You - Aviccii's Vocal Mix at Night,David Guetta;Chris Willis;Fergie;LMFAO,dance,3. полный дубликат строки
+20110,6IVJu4WfDBGvzTnutmc9Py,Love's Train,Bruno Mars;Anderson .Paak;Silk Sonic,dance,3. полный дубликат строки
+20111,4xCM9zy2m4MfsC8EP00rBz,Smokin out the Window,Bruno Mars;Anderson .Paak;Silk Sonic,dance,3. полный дубликат строки
+20117,4wvrMJx6Y1Vc5ZZ2KR518W,Skate,Bruno Mars;Anderson .Paak;Silk Sonic,dance,3. полный дубликат строки
+20139,04Rwlix3S6i0JeprqsC8Cx,Love's Train,Bruno Mars;Anderson .Paak;Silk Sonic,dance,3. полный дубликат строки
+20147,1COGvQEAtPxisowBQjZyZ1,It Will Rain,Bruno Mars,dance,3. полный дубликат строки
+20247,4FFtbSBa31aw38ld7zW73Z,Poker Face,Lady Gaga,dance,3. полный дубликат строки
+20263,3IPpVTudk50Hj4VThfdzBP,Snowman,Sia,dance,3. полный дубликат строки
+20277,0GDAt9fPbs9tPqg2n4ne5u,Left and Right,Charlie Puth;Jung Kook,dance,3. полный дубликат строки
+20286,40z4EMfyGwTp5Tk48mu7Os,One Call Away,Charlie Puth,dance,3. полный дубликат строки
+20369,0tkxzOtc2gvIueuXNFLyfZ,On the Go,Bebe Rexha;Pink Sweat$;Lunay,dance,3. полный дубликат строки
+20371,6X17fdWVg6fsBPafs32JJi,On the Go,Bebe Rexha;Pink Sweat$;Lunay,dance,3. полный дубликат строки
+20397,2xD97n8xCT3uAQ2Y9O7fcN,Last Hurrah - David Guetta Remix,Bebe Rexha;David Guetta,dance,3. полный дубликат строки
+20432,0EpO6LZgIlxTUHE2e1ckCa,The Motto,Tiësto;Ava Max,dance,3. полный дубликат строки
+20438,4e5s77PZaf4ulqs5bFeik9,Hot in It,Tiësto;Charli XCX,dance,3. полный дубликат строки
+20490,3TQmLgeTRbZfabmAEC4Mbe,There Will Be Blood,Kim Petras,dance,3. полный дубликат строки
+20504,2bIllkzKKCotWs0AuCsIoh,B. D’OR,Burna Boy;Wizkid,dance,3. полный дубликат строки
+20505,7BDQlgM0pemXy3b4AbpBEp,Last Last,Burna Boy,dance,3. полный дубликат строки
+20509,5gk0dcTvWZGg7Tlq8PEfNe,Real Life,Burna Boy;Stormzy,dance,3. полный дубликат строки
+20513,7lvUf1BLEZuuwhbc9xeR12,Last Last,Burna Boy,dance,3. полный дубликат строки
+20515,41cDKFuTigPfBWyLYQKMsO,Last Last,Burna Boy,dance,3. полный дубликат строки
+20516,2qSnqsLv7b9GbWFhyZJwMM,Solid,Burna Boy;Blxst;Kehlani,dance,3. полный дубликат строки
+20517,2cFjQQ33h8NiQAKqpJGhgd,Last Last,Burna Boy,dance,3. полный дубликат строки
+20518,0t1CW2tjQq45DEdo7thJo1,Last Last,Burna Boy,dance,3. полный дубликат строки
+20519,6WzN3h2OjVhmBwnkUNNiGz,For My Hand,Burna Boy;Ed Sheeran,dance,3. полный дубликат строки
+20533,61f7OTlfrjrZqZc8YZtNGd,Real Life (Mixed),Burna Boy;Stormzy,dance,3. полный дубликат строки
+20537,323uxL7lyIOJhkpzZMW5iD,Heaven's Gate,Burna Boy;Lily Allen,dance,3. полный дубликат строки
+20587,1JaKuvkBdcr6ym021X2Pq6,Tough Love,Avicii;Agnes;Vargas & Lagola,dance,3. полный дубликат строки
+20641,6KDNxqCFmCGu0yd27xvnSG,I Gotta Feeling,Black Eyed Peas,dance,3. полный дубликат строки
+20693,5fvESB5vBG8Rs3bYkNrbQX,Sun Will Shine,Robin Schulz;Tom Walker,dance,3. полный дубликат строки
+20735,0XDo1WmF8c70NuTZcMP2FH,On Repeat,Robin Schulz;David Guetta,dance,3. полный дубликат строки
+20950,7795WJLVKJoAyVoOtCWqXN,I'm Not The Only One,Sam Smith,dance,3. полный дубликат строки
+20980,5ECXNOI8OA9Or0JRogCqTK,Good Feeling,Flo Rida,dance,3. полный дубликат строки
+21686,65VYeetBIq8z0vdDeoTw2l,Squeeze Breast,Mavado,dancehall,3. полный дубликат строки
+22748,1tljL0wMsgPrmDz3KqpuDT,Kings of Domination,Nervosa,death-metal,3. полный дубликат строки
+23716,0RNdlFw9TaimQ6syL8rgCh,Oh Baby,Seizo,deep-house,3. полный дубликат строки
+23883,6WN6igAeshqOoQu0q2GoJG,Liberation - Re-Edit,Harold van Lennep,deep-house,3. полный дубликат строки
+24493,1rMc6JsBrfyLx2wgZGofcK,Radar Detector,Theo Parrish,detroit-techno,3. полный дубликат строки
+24872,18QDw3hCsKrkPDyTme2kEJ,Tundra - Original Mix,Aril Brikha,detroit-techno,3. полный дубликат строки
+26850,4CGNLY0PVsVGubWkee0lbO,Lovely - Piano & Cello,Benny Martin;The Wong Janice,disney,3. полный дубликат строки
+27156,1jJiM8kiIRSZ95xhLmoQZr,FEEL,Delta Heavy;Koven,drum-and-bass,3. полный дубликат строки
+27743,5fGYsQIipt0ZYwEtcedXDm,Tread Softly,High Contrast,drum-and-bass,3. полный дубликат строки
+27760,5NOds8na1gzgwXlAo1eGoh,I Need To Feel,Friction;Poppy Baskcomb,drum-and-bass,3. полный дубликат строки
+27784,3lClZfQVRdEHFDSA4LF34K,Squad Up,Netsky;Jimmy Jams,drum-and-bass,3. полный дубликат строки
+28676,76Vru4DRz1zPrr1lpdVYaR,Tritonia (Tritonia 399) - Round Up,Tritonal,dub,3. полный дубликат строки
+29893,1v4wTGL3HAAUDcLjJXiQWG,Cyberpunk,Extra Terra,dubstep,3. полный дубликат строки
+30173,6j1yDGV547WxP9NZQ44pUd,Wake Me Up - Radio Edit,Avicii,edm,3. полный дубликат строки
+30197,2MhZbxhjQf9WunW7Jc4kX4,Wake Me Up - Radio Edit,Avicii,edm,3. полный дубликат строки
+30249,5JDmVwlWTzbwpxm1Qx9oFh,On Repeat,Robin Schulz;David Guetta,edm,3. полный дубликат строки
+30760,3jbAzLVcHiI5hYSkcKe1Ty,Love Runs Out (feat. G-Eazy & Sasha Alex Sloan),Martin Garrix;G-Eazy;Sasha Alex Sloan,edm,3. полный дубликат строки
+30779,2SU8oUjV8T8BEKqJYbVFou,Come Over,Rudimental;Anne-Marie;Tion Wayne,edm,3. полный дубликат строки
+30883,6IBcJbetgmkM0tLna5rq1q,Bloodstream,twocolors,edm,3. полный дубликат строки
+30916,7y3c1oJMY1CwwtOZ84Qovu,Hallucination,Regard;Years & Years,edm,3. полный дубликат строки
+31141,3dJjsWCy6ZwMfw5NbD226G,Noche De Sexo,Wisin & Yandel;Anthony Santos,electro,3. полный дубликат строки
+31281,5y0nMZC5kF6uLYaLc97mSo,Loco Contigo,DJ Snake;J Balvin;Tyga,electro,3. полный дубликат строки
+34296,4bLCib4WnSGbkPTx6hln2x,Reelin' In The Years,Steely Dan,folk,3. полный дубликат строки
+35570,4DAR1lX8D0pFUWmjrlnMro,Fogo Sem Fuzil,Bonde do gato preto,forro,3. полный дубликат строки
+35813,6U3aPT60I5xFkVybFIMYrE,Cidade Inteira,Eric Land,forro,3. полный дубликат строки
+36773,5uuFQR6tOujYUK5LteeV0Q,Je reste,Amel Bent,french,3. полный дубликат строки
+39102,623TdbJc1yLr8dIepsFV2v,The Middle,Zedd;Maren Morris;Grey,german,3. полный дубликат строки
+39105,4HGq8ZzrPOtXxNEXN4XGFu,Stay,Zedd;Alessia Cara,german,3. полный дубликат строки
+39301,2k07yELPvHZEqwdRzROUpc,Losing Ice,Hans Zimmer;Adam Lukas;James Everingham;AURORA,german,3. полный дубликат строки
+39303,2XWUx6XUxQ8wssuwKzISgN,Fidgety Bedfellow,Hans Zimmer;Adam Lukas;James Everingham,german,3. полный дубликат строки
+39304,1SqYuY5S4sRHcccnjckhhm,Hunting Grounds,Hans Zimmer;Adam Lukas;James Everingham,german,3. полный дубликат строки
+39307,02KmEChUwcjxG3G29kbLFT,Shelter Mountain,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39312,04TwPJDhekbMYYKU5eiOsH,Main Theme [Rain Man] - Edit,Hans Zimmer,german,3. полный дубликат строки
+39315,6IzTjoU9t5DiBN4BmiWBB8,She Never Sleeps,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39324,3yHLLuFASZSOohpEaiU5V7,"Rome Is The Light - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39329,0jI5ex80hYYbLQsX3G5Ze7,The Well,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39334,6dRsdEZecjy9nbGPYxLaPL,"Honor Him - From ""Gladiator"" Soundtrack",Hans Zimmer;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39335,2W0U2k7mG3pjeavi6FK27N,"The General Who Became A Slave - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39339,2f89mnDIEGKgEwh3l94W7n,Ashes To Ashes,Hans Zimmer,german,3. полный дубликат строки
+39345,5sP7Jb0FBF2fatb1CZ3zpa,"The Gladiator Waltz - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39369,3TpjrKlVHnR6KdSPc0CUOn,Scars of the Earth,Hans Zimmer;Adam Lukas;James Everingham;AURORA,german,3. полный дубликат строки
+39370,5At4JXNbsbGcmPoH67fULT,"Secrets - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39375,6IzTjoU9t5DiBN4BmiWBB8,She Never Sleeps,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39377,0KF7oxjAZ2upNsW6m30iT5,Fructus Gravis,Hans Zimmer;Richard Harvey,german,3. полный дубликат строки
+39378,50XBRLPcMBn5vQFN1m6tLI,This Is Going To Hurt,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39379,6VLOveGOgEGUwtodsFcXP3,Mogadishu Blues,Hans Zimmer,german,3. полный дубликат строки
+39380,1IwUhWG4Cp5808qsErE7PU,"Busy Little Bee - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39382,0jI5ex80hYYbLQsX3G5Ze7,The Well,Hans Zimmer;Henning Lohner;Martin Tillman;Fiachra Trench,german,3. полный дубликат строки
+39385,3DKI4ZKPLQb1Pk2uTR1zR0,Rose Of Arimathea,Hans Zimmer;Richard Harvey,german,3. полный дубликат строки
+39386,78inOqr5FIoUQisujuI98j,Lea Halalela [The Lion King],Hans Zimmer;Lebo Morake;Lebo M.;Keswa,german,3. полный дубликат строки
+39388,7oWwsoYwHZhfAz54z99k9b,Suite [Nine Months],Hans Zimmer;Orchestra,german,3. полный дубликат строки
+39393,6yvP7U0E9awMyxTSSFo2at,Nyah And Ethan [Mission: Impossible 2],Hans Zimmer;Heitor Pereira,german,3. полный дубликат строки
+39397,5sP7Jb0FBF2fatb1CZ3zpa,"The Gladiator Waltz - From ""Gladiator"" Soundtrack",Hans Zimmer;Lisa Gerrard;Gavin Greenaway;The Lyndhurst Orchestra,german,3. полный дубликат строки
+39469,54oEOJSjmvxNN8NzgzDsJq,Christmas In My Heart,Sarah Connor,german,3. полный дубликат строки
+39531,359PHdNHrEdBeFXzLC7TJJ,Für Dich,Mickie Krause,german,3. полный дубликат строки
+39532,75WqM7UN2eS7Bu7qhJ2UmZ,Geh mal Bier hol'n - GmBh,Mickie Krause,german,3. полный дубликат строки
+39536,1Il91bqC3Foqjfdh1IunFU,Mich hat ein Engel geküsst,Mickie Krause,german,3. полный дубликат строки
+39537,2KqyN0BfxznJIeWxGxXHm5,"Biste braun, kriegste Fraun - Version 2015",Mickie Krause,german,3. полный дубликат строки
+39781,3KN8XPsoTfqgBROxNW6Gce,Ellenbogengesellschaft (Pogen),K.I.Z,german,3. полный дубликат строки
+39811,1YOjbom11usDpFDWNuX2dM,Pass,Nizi19;Karamel19,german,3. полный дубликат строки
+39841,6WZgvrMyl5WHchJ2YBcEwH,For Tonight - Vol2Cat Remix,Sean Finn;Amanda Wilson;Vol2Cat,german,3. полный дубликат строки
+39844,0uQDZlrvOS4ZuKhJulZUdO,Let You Go - Radio-Edit,Sean Finn;David Moore,german,3. полный дубликат строки
+39928,3D3B4x1xSCyZkFwxuTvCSr,Come Closer Girl - Retrolove Edit,Tube & Berger;Alegant,german,3. полный дубликат строки
+40589,07rWaFwTzLkyWg2zfQ30ni,Entre Nós Outra Vez,Sérgio Lopes,gospel,3. полный дубликат строки
+41421,46IooGCO1Djy8X4a5Rm7yG,Krokodiltårar,Roffe Ruff,goth,3. полный дубликат строки
+42440,6FBOCvFNx6C0f6tW6WrqoK,Mentally Murdered,Napalm Death,grindcore,3. полный дубликат строки
+42857,66NRh7qjqbU0GaIuuK8NyP,K.A.P.,Brutal Truth,grindcore,3. полный дубликат строки
+43497,6qrjTwGCB0fnixuaXi7JLQ,Escrevi - Ao Vivo,Novo Som;Catedral,groove,3. полный дубликат строки
+43760,7A9EaHBlR4gLqDzeJGumYa,Bubbles - Radio Mix,Mpirgkel,groove,3. полный дубликат строки
+44878,0dIipTYASaFwX1QxVrVFV7,Do the Evolution,Pearl Jam,grunge,3. полный дубликат строки
+45276,2269gvVfETAflSDZIlvqN6,Keyne,Little Symphony,guitar,3. полный дубликат строки
+46406,0gdt4Gs2hRmOm7kbKXhXVj,Go Insane (Original Radio Mix),DJ Isaac,happy,3. полный дубликат строки
+47526,17lu4tymfnhmcIDlzBbtAb,For Those About to Rock (We Salute You),AC/DC,hard-rock,3. полный дубликат строки
+47928,7b4yGtR0rujvLi5EBfKKJ2,Take Me Home Tonight,Eddie Money,hard-rock,3. полный дубликат строки
+48789,7vDaCNHW2KUUNZrxiYeRnD,Everyone I Know Has Fangs,He Is Legend,hardcore,3. полный дубликат строки
+49657,0aSdsoufzNzGKFkRTkBYzM,Bella Ciao,Gunz For Hire,hardstyle,3. полный дубликат строки
+49677,6ra25IjyymNXs7FIurUj5o,Dreamers Of Dreamz,D-Block & S-te-Fan,hardstyle,3. полный дубликат строки
+50826,204523f9MSgEfc0oDJycNS,Fast as a Shark,Accept,heavy-metal,3. полный дубликат строки
+50957,0zLv81RNFByXTZ3wu91y1R,Mujer Amante,Rata Blanca,heavy-metal,3. полный дубликат строки
+51212,1rhSz40cKH9mzrlJKhg0E4,Sábado Rebelde,Daddy Yankee;Plan B,hip-hop,3. полный дубликат строки
+51221,1dVZeuQFWzSI22d3hPEncI,BOMBÓN,Daddy Yankee;El Alfa;Lil Jon,hip-hop,3. полный дубликат строки
+51237,2T1SNgLERipx3n6iVTeHZA,Shaky Shaky - Remix,Daddy Yankee;Nicky Jam;Plan B;Rome & Urba,hip-hop,3. полный дубликат строки
+51641,5oibpY8nzNR2uCPKMzLeK0,Calling My Spirit,Kodak Black,hip-hop,3. полный дубликат строки
+51873,5Re7Mp8Bh2ldBx61DSxU0M,About Damn Time,Lizzo,hip-hop,3. полный дубликат строки
+51886,57gHJpELHEZjwbgnkAV90t,Special,Lizzo,hip-hop,3. полный дубликат строки
+51895,7AvznBJ8YXUMZ8rPTukUAJ,Truth Hurts,Lizzo,hip-hop,3. полный дубликат строки
+51896,6d9PUQV8z4XFFot8HVlrBY,2 Be Loved (Am I Ready),Lizzo,hip-hop,3. полный дубликат строки
+51899,3uRrymHwcED49Q4fAnJJgD,Truth Hurts - DaBaby Remix,Lizzo;DaBaby,hip-hop,3. полный дубликат строки
+52412,5K9SD8F6EysPm6tI7nX0pe,Can't Find You,Pete Bernhard,honky-tonk,3. полный дубликат строки
+52434,1Gq8yiUXhSwGeds7X7VyWW,Sometimes You Just Can't Win,George Jones,honky-tonk,3. полный дубликат строки
+52560,7o68KX6XyCS9lydBTH6TCP,White Lightning - Single Version,George Jones,honky-tonk,3. полный дубликат строки
+52570,7zBY3YjvcdkpbHIUx0fe5Q,Everything's Okay,Hank Williams,honky-tonk,3. полный дубликат строки
+52576,53oMTo3YvCRB4mDmqCck2p,A Lifetime to Regret,George Jones,honky-tonk,3. полный дубликат строки
+52727,1M63dvMiyRk0T4rPLfhHa1,The Race Is On,George Jones,honky-tonk,3. полный дубликат строки
+52753,66hVH7Tdw3RJ6X97QkTLkF,Party Pickin',George Jones,honky-tonk,3. полный дубликат строки
+52766,00JZ83w0Qm09f4PwWj06sM,A Good Year For The Roses,George Jones,honky-tonk,3. полный дубликат строки
+52771,5cA8x7k6EEHgCfg5bN9xK3,I Saw The Light,Hank Williams;Drifting Cowboys,honky-tonk,3. полный дубликат строки
+52781,4RRWdUBfKdN8SdPOIiu9by,New Patches,George Jones,honky-tonk,3. полный дубликат строки
+52785,2CzSTQKg7RNomVePzk2NN9,I Can't Get Used To Being Lonely,George Jones,honky-tonk,3. полный дубликат строки
+52790,3yTH2SF9KL6mQwVxezaBKN,Heartaches And Hangovers,George Jones,honky-tonk,3. полный дубликат строки
+52955,2zhL0n71GK0lhgDc83VT9A,Long Night,Pete Bernhard,honky-tonk,3. полный дубликат строки
+52958,4fVI8mVwMG6MtcoXvNPlME,Waiting for You,Pete Bernhard,honky-tonk,3. полный дубликат строки
+52964,3ot7yfRXpFYYmBBZ8XrM2f,I'm a Survivor,George Jones,honky-tonk,3. полный дубликат строки
+52965,2HyijvbsWtIgLt3nSxPYML,Please Make Up Your Mind - Single Version,Hank Williams,honky-tonk,3. полный дубликат строки
+52974,4TmHHLuww0oL4G0UyrMVEm,These Hands,George Jones,honky-tonk,3. полный дубликат строки
+52985,7p9gx9CPDuNJZqAsP9SVN7,My Love For You (Has Turned To Hate),Hank Williams,honky-tonk,3. полный дубликат строки
+52997,05CrXeNWBptDD2zLAOaf2A,Faded Love And Winter Roses,Hank Williams,honky-tonk,3. полный дубликат строки
+53718,5Ewv1Onq6GMnoWxyuChLIW,Better Days,NEIKED;Mae Muller;Polo G,house,3. полный дубликат строки
+54652,6bpQHub3JTcxtKUnJNbcnW,cat step,Daisuke Tanabe,idm,3. полный дубликат строки
+54906,1HgMMME0o7usgpIljGNiUS,Halley Wars,Seekae,idm,3. полный дубликат строки
+55176,3ksl6hn7Ya34q5K3cl7w9I,Let Me Down Slowly X Aaya Na Tu - Lofi Mix,It's DPK,indian,3. полный дубликат строки
+57261,7MLWLQSOUQc9sAghrNim6j,What Christmas Means To Me - Single Version / Mono,Stevie Wonder,indie,3. полный дубликат строки
+57816,5se0sLcaUymYKRUm0lCBgt,Tere Jaisa,Vaibhav Bundhoo;Kamakshi Khanna,indie,3. полный дубликат строки
+57921,0pH9ckmrcCM6O0MTart24w,Something Bout That Feeling,Devin Kennedy,indie,3. полный дубликат строки
+59602,7fTfvDlOUf0etaphlgUegi,Diverge,Farzad Golpayegani,iranian,3. полный дубликат строки
+59606,4LFlYEavfqhauvX6q2IcH4,Bring You Pain,Farzad Golpayegani,iranian,3. полный дубликат строки
+59716,1EXc4lSFTbktmqWksJLgke,The Curse of the White Demon,Nyctalllz,iranian,3. полный дубликат строки
+59751,1lQLxZODSaf2W1KBzH3hne,Resurrection,Kahtmayan,iranian,3. полный дубликат строки
+59767,2OxysySr6uOToqnrf0tlAq,Irreversible,Kahtmayan,iranian,3. полный дубликат строки
+59771,5NF0LZXnT008vwJiNbvwtr,Act 2 - Umbra of Mirth,Azooma,iranian,3. полный дубликат строки
+59778,6JU9PUGD025Yb2A9NbyNLZ,Masturbation,Out of Nowhere,iranian,3. полный дубликат строки
+59806,0xsbEfKgnxpXs1IRAbEnUY,Nowruz,DSM,iranian,3. полный дубликат строки
+59819,2pkaCaIs2ZiKTSzPfcOI5B,Journey to Fade,Shivered,iranian,3. полный дубликат строки
+59826,6392PdXvZN8BOjcRxvkKO6,Outlined,Spuntic,iranian,3. полный дубликат строки
+59842,0Xyy5ASa9iuqIgzH2mY9T6,Paradox Existence,Garhelenth,iranian,3. полный дубликат строки
+59846,5nxmwuDelvrQPTofGhF6nk,Kamarikan,From The Vastland,iranian,3. полный дубликат строки
+60381,7a6dKghXRh8XAiwJAdigfG,Never Say Goodbye,SWAY;EXILE SHOKICHI;SALU,j-dance,3. полный дубликат строки
+60426,0oR2mFp2QwxuHCuMHot6HQ,Roll Clean,Masicka;Dunw3ll,j-dance,3. полный дубликат строки
+60591,3NSKJ8RZVLbK5j187CNoC2,Dem Nuh Bad,Jahshii,j-dance,3. полный дубликат строки
+60656,10l4eK1EkaXCV5xHfx0jgd,Set Right,Pamputtae;Bounty Killer;Esco Da Shocker,j-dance,3. полный дубликат строки
+60787,4j0j42ap28XZZQr9SQz9nU,Real Bad Man - Radio Edit,Beenie Man;Blakk Man,j-dance,3. полный дубликат строки
+60902,1nh7P8enZRROQ5WA7HqTDp,Blackberry - Remastered,Vybz Kartel,j-dance,3. полный дубликат строки
+60932,6iNOsIMBxXGOZnFqCMkC6N,Round Corna,Vybz Kartel,j-dance,3. полный дубликат строки
+61947,2nAeK63zz8YGcufGW16Y58,絶唱!なにわで生まれた少女たち,TACOYAKI RAINBOW,j-idol,3. полный дубликат строки
+62054,5uNnGViAuZIkoUhVwmFWlr,Shoot The Moon,Norah Jones,j-pop,3. полный дубликат строки
+62094,7bdROC1GostP0gWqEP8P2h,It's Not Christmas 'Til You Come Home - Recorded At Spotify Studios NYC,Norah Jones,j-pop,3. полный дубликат строки
+64952,7AHF3V7qRPhZV7gzJLZ3CL,These Foolish Things - Remastered 1995,Lester Young,jazz,3. полный дубликат строки
+65786,6EfGUQtLk3xVc64tk8ihTL,Hey Kiliyirukku,Ilaiyaraaja,k-pop,3. полный дубликат строки
+66279,1BSqyq83kxnA3oDf4eXLVX,The Paper Mario Origami King Song,Poop Emoji,kids,3. полный дубликат строки
+66514,19Y7tHKAr0wvBXrTgOYNrs,Old MacDonald Had a Farm,Hip Hop Harry,kids,3. полный дубликат строки
+66593,4OJXEwWF5CKqWmCRx8vuks,Theme From The Addams Family,The Party Cats,kids,3. полный дубликат строки
+66754,7qVBYfgJLi0itgP6afvrf8,Everybody Have a Seat,Christopher Zondaflex Tyler,kids,3. полный дубликат строки
+66759,5n1KwNkJXixrG3HK0tq5Cy,Turkey in the Straw,Ray Remesch,kids,3. полный дубликат строки
+66767,5bwnexvD5cm2E7Wl75mQ1x,Breakfast Time,Blake Rules;Netherfriends,kids,3. полный дубликат строки
+66783,1VAnb6RrxA6eJiywZYyTWG,Snow Cone Truck,Blake Rules;Netherfriends,kids,3. полный дубликат строки
+66786,08SFfnXcmjDgOSi2tnmdM7,Better Now,Mini Pop Kids,kids,3. полный дубликат строки
+66789,3o0vFcZI1ejWCLOqnFWEwE,Higher Love,Mini Pop Kids,kids,3. полный дубликат строки
+67061,7af1WixhIA44jYgzXU19da,Vuelve,Daddy Yankee;Bad Bunny,latin,3. полный дубликат строки
+67156,38cCzX3jpZhctBx6CHA9PG,LA CANCIÓN,J Balvin;Bad Bunny,latin,3. полный дубликат строки
+67157,3LaQzvfIetBWdtIV0JoBwF,COMO UN BEBÉ,J Balvin;Bad Bunny;Mr Eazi,latin,3. полный дубликат строки
+67162,20JTNRnNUJL75tSJmtg2ZY,In Da Getto,J Balvin;Skrillex,latin,3. полный дубликат строки
+67193,7lTWdUAtKRdaRS0UbQD9y7,Morado,J Balvin,latin,3. полный дубликат строки
+67578,5K5PsYGecXpFRoSNYHvhll,La Llevo Al Cielo,Chris Jedi;Anuel AA;Chencho Corleone;Ñengo Flow,latin,3. полный дубликат строки
+67718,4rlYrov7VH5lsLQklkdoFt,Miénteme,Mariah Angeliq,latin,3. полный дубликат строки
+67722,3X1d3Krb95sCtZ8ydVDFDY,Lo Prohibido,Mariah Angeliq;Casper Magico,latin,3. полный дубликат строки
+67735,1u7MXGKrK4hBxkn67pyjJX,La Tóxica,Mariah Angeliq,latin,3. полный дубликат строки
+67757,1I86H4C4Vqm0INF99IGq0r,Problemón,Alvaro Diaz;Rauw Alejandro,latin,3. полный дубликат строки
+68156,2ldVpRwLjfUWCDqrjNQYWt,X ÚLTIMA VEZ,Daddy Yankee;Bad Bunny,latino,3. полный дубликат строки
+68169,0w6KXQRbURk23AtKn3q5Wr,RUMBATÓN,Daddy Yankee,latino,3. полный дубликат строки
+68173,62ppSZlSrkdflEZWXM34gG,RUMBATÓN,Daddy Yankee,latino,3. полный дубликат строки
+68179,3ufMt1JWzgGeJ1rvGjeGbX,RUMBATÓN,Daddy Yankee,latino,3. полный дубликат строки
+68312,7q2b7oG0UIDtl0rxQSeVwq,Hooka,Don Omar;Plan B,latino,3. полный дубликат строки
+68348,4B8RTAHSPfYpV222GsmEjq,Zumba,Don Omar,latino,3. полный дубликат строки
+68439,3lOFofBlwZF66FMjH2AcuC,Por Fin Te Encontré,Cali Y El Dandee;Juan Magán;Sebastian Yatra,latino,3. полный дубликат строки
+69710,5nxoZa9rMVL5HO1G5lN3FJ,Jai Ho Ganesh Ji,Saleem,malay,3. полный дубликат строки
+71710,5m9uiFH9sK5wxRZdfN62n9,The Diary Of Jane,Breaking Benjamin,metal,3. полный дубликат строки
+71866,4Y2bR875LdPq9JILrY2FSw,Zombie (Acoustic),Bad Wolves,metal,3. полный дубликат строки
+73352,5SB73InpxuEQ20qEWhOQFV,Chunky,Format:B,minimal-techno,3. полный дубликат строки
+73997,4DK9SUOnVliHTl0kVjROv0,Surf Slide Minimal - Club Edit,Berlin Minimal,minimal-techno,3. полный дубликат строки
+75520,3m4MvVUvY06ZuCLXxWYY2m,Tenderness,Brian Crain,new-age,3. полный дубликат строки
+75583,5uRJ0oirdTBD7jjG7VhEhh,Pool of Mirrors,Dan Gibson's Solitudes,new-age,3. полный дубликат строки
+75594,3UPxTUgfoxubx8fC3wOJ0P,Angels of the Reef,Dan Gibson's Solitudes,new-age,3. полный дубликат строки
+75704,24ncWBgfsWHODJwzuc2p1l,Vishnu,Karunesh,new-age,3. полный дубликат строки
+75743,2KsD4oe5Dj7EPPwkVfiaL3,Crói Cróga - Remastered in 2004,Clannad,new-age,3. полный дубликат строки
+75890,6YFYYxoLH9Aoasz0unIXiK,Your Love,Jim Brickman,new-age,3. полный дубликат строки
+76302,10zfQIoFPJJLTz97BTCivL,"Couldn't Leave (電視劇《親愛的, 熱愛的》插曲)",Dimash Qudaibergen,opera,3. полный дубликат строки
+76317,1GU90z6vuJ8XtQu0XLzyDH,Let It Be Me,Michael Ball;Alfie Boe,opera,3. полный дубликат строки
+76709,3xF6OYQ4Da4JhPGsmubG9M,Mille Lune Mille Onde - Live,Andrea Bocelli,opera,3. полный дубликат строки
+76722,5wOLmQDML8Po0Qoc7N1uLk,Celtica,Emma Shapplin,opera,3. полный дубликат строки
+76921,3pkoey7hNfAGNG2X0yp99C,"Ailein Duinn (Theme From The Movie ""Rob Roy"")",Méav,opera,3. полный дубликат строки
+76924,1p5CA3hRZ1B4GcbgTX4oPo,You're The Voice,Michael Ball;Alfie Boe,opera,3. полный дубликат строки
+76928,6AL3WfvaUJi5nA8XqPDoy9,"Bring Me Sunshine - From ""Morecambe & Wise""",Michael Ball;Alfie Boe,opera,3. полный дубликат строки
+76997,10ohUdSA7ZKCSeulKs1ciP,"Carmen, Act 1 Scene 5: L'Amour est un oiseau rebelle (Arr. for Countertenor & String Quartet by Eric Mouret)",Georges Bizet;Théophile Alexandre;Quatuor Zaïde,opera,3. полный дубликат строки
+78089,2B7ztTw0XuywnZK6W3tTG7,Hulapalu,Andreas Gabalier,party,3. полный дубликат строки
+78199,0gbTWyqIQXC93BTXxmAveK,Irgendwann irgendwo irgendwie - seh'n wir uns wieder - Remastered 2017,Jürgen Drews,party,3. полный дубликат строки
+78246,6Cd5urxZ5t5RyxNX7O3pyb,"Viva Colonia (Da simmer dabei, dat is prima!)",Höhner,party,3. полный дубликат строки
+78668,2IHTPzWvCxfYdLzdWofJYp,Nina,Michael Wendler,party,3. полный дубликат строки
+78883,2JjmTbiaj8Zin3ePd6hfdB,Maschinen,FiNCH,party,3. полный дубликат строки
+78928,44ZjtiuwW9fA4SHrvEggL2,Verdammt Ich lieb' dich,Matthias Reim,party,3. полный дубликат строки
+79764,5A6E9cVlxYAmEvdbEE4w9Y,drivers license - Piano Arrangement,Karim Kamar,piano,3. полный дубликат строки
+79959,3VBPPIu4MGBnMj4SF8sJBJ,Fragment,Ever So Blue,piano,3. полный дубликат строки
+80427,6YYVzVapUF3UnZQ0igasl3,Allah Waariyan,Shafqat Amanat Ali,pop-film,3. полный дубликат строки
+81125,4g7118rCobKcU4XQXSFlBS,The Hills,The Weeknd,pop,3. полный дубликат строки
+81344,6SKTHwAjQ2sEJSEcSm2N3v,Santa Claus Is Coming To Town,Justin Bieber,pop,3. полный дубликат строки
+81480,6arE1lr4B2jsrWP1GBIkYH,If You Really Love Me (How Will I Know),David Guetta;MistaJam;John Newman,pop,3. полный дубликат строки
+81492,4F9mATfUA9J8t7oQ9COCcQ,I'm Good (Blue),David Guetta;Bebe Rexha,pop,3. полный дубликат строки
+81494,1fkKTSAmrguXmlZ1we0BQp,Crazy What Love Can Do,David Guetta;Becky Hill;Ella Henderson,pop,3. полный дубликат строки
+81637,5hsExtdcPmoDQTc9rhK6ui,Si Te La Encuentras Por Ahí,Feid,pop,3. полный дубликат строки
+81799,4Rt5ie6v0adFZmbTPoo3qZ,A Sky Full of Stars - Hardwell Remix,Coldplay;Geoff Swan;Hardwell;Mark 'Spike' Stent,pop,3. полный дубликат строки
+82686,6ULTShYs7hdQsmzlzFMjFb,Was I Supposed To Care?,Hoodoo Gurus,power-pop,3. полный дубликат строки
+82854,5pBaIDEQbrXKpplRE9sU5B,I'm Not A Sissy,The Manges,power-pop,3. полный дубликат строки
+82868,7tyxIzfJI6uoc7t9kwwGmf,Wherever the Creeps Go,F.Y.P,power-pop,3. полный дубликат строки
+82966,28jj3KEdWz0yKpVsCGVydC,Another Day,White Reaper,power-pop,3. полный дубликат строки
+83843,1xnsrpuHsb9cwGtMsfqzBc,When The Sun Is Gone (feat. RYVM),Mike Williams;RYVM,progressive-house,3. полный дубликат строки
+84060,3JiRG3zjef1biea1lH8MJ3,Frosty The Snowman - 1991 Remix,The Beach Boys,psych-rock,3. полный дубликат строки
+84079,7weuZfLzuEUsHq5jvpP3im,Little Saint Nick - 1991 Remix,The Beach Boys,psych-rock,3. полный дубликат строки
+84081,5FUXLd5vcwtR36lGLtKsWb,Little Saint Nick - 1991 Remix,The Beach Boys,psych-rock,3. полный дубликат строки
+84780,4YgUcH7aKBmP5EeysIjvKD,Leaf And Stream,Wishbone Ash,psych-rock,3. полный дубликат строки
+86917,7tdvNIkzAYUcCWxRi7NvhY,Alkoholka 2015,Štěpán Soukup,punk,3. полный дубликат строки
+92437,6AuY8LkI0USenNbHzX1AVh,Honey Bee,Toini & The Tomcats,rockabilly,3. полный дубликат строки
+93084,2jqBkZ3VhBeuTLwXZtfSGe,Соловьи,Georgi Vinogradov;The Red Army Choir,romance,3. полный дубликат строки
+93300,3J4hiQsMvNGbgx9TndlQcU,Two Women,Tatiana and Sergey Nikitin,romance,3. полный дубликат строки
+93301,6sSFydXXbEIaqR4n3XUQuz,"О, день",Nikolai Erdenko,romance,3. полный дубликат строки
+93304,1RTNUU0YYocc0YwoLkEMq6,"Марш высотников - Из к/ф ""Высота""",Николай Рыбников,romance,3. полный дубликат строки
+93305,0wgC0qJgCGHdA5H8bauIK7,Jablochko,Mikhail Vavich,romance,3. полный дубликат строки
+93307,5mplGTxbzVHglczrA1l9qG,Выхожу один я на дорогу,Sergei Lemeshev,romance,3. полный дубликат строки
+93311,3yavilApCRUIKYkIuX8DDk,Глядя на луч пурпурного заката,Валерий Агафонов,romance,3. полный дубликат строки
+93312,6hb6tZMwumbYoXVxwEsWRk,Ja segodnja smejus' nad soboy,Alexander Vertinsky,romance,3. полный дубликат строки
+93313,2jQbiFdf25wYRHcq0JiWRR,Люблю (Вдыхая розы аромат),"Группа ""Загадка""",romance,3. полный дубликат строки
+93314,2QJmvhnhah2pOFvzJGg7Ro,Я любовь не сберегла,Alla Bayanova;Давид Ашкенази;Геннадий Разуваев,romance,3. полный дубликат строки
+93317,5ugEAELzfwf3k07D3e1WNN,"Шумит волна, звенит струна",Владимир Бунчиков,romance,3. полный дубликат строки
+93318,2nVL8B8ad5rJZGBRuVIKtR,Ехали цыгане,"Nikolai Erdenko;Ансамбль ""Джанг""",romance,3. полный дубликат строки
+93328,7zkgAyL3DS6PE5FWzk3QKM,"Ты рядом со мной - Из к/ф ""Наши соседи""",Vladimir Nechaev,romance,3. полный дубликат строки
+93332,6xOrcNSwc9pnCcMYJjc4rn,Хотел бы в единое слово,Sergei Lemeshev,romance,3. полный дубликат строки
+93336,3wty3BBEsbk8zj92IPQ9NO,На траве туман,Nikolai Erdenko,romance,3. полный дубликат строки
+93337,1zN6E83l8cwgDlxNhxPAUz,Побудь со мной,Oleg Pogudin,romance,3. полный дубликат строки
+93341,0gmV4mbtJsmveGlVAdLGho,"Oj, rucheek, rucheek (A Brook): Rucheek (A Brook)",Nikolai Erdenko;Nikolai Erdenko Gypsy Band,romance,3. полный дубликат строки
+93347,0egeqq8xpExQHfPNuXfNfD,Ogonyok,Vladimir Nechaev,romance,3. полный дубликат строки
+93352,5MNxzyo5mrSoy3UkL9wbvT,Brich-Mulla,Tatiana and Sergey Nikitin,romance,3. полный дубликат строки
+93355,31V8fcY1mQGjqDIrFSNy2w,Тебя здесь нет,Александр Цфасман;Павел Михайлов,romance,3. полный дубликат строки
+93356,51QhZPWIe5gD5PgSV7luyl,Мечты,Александр Цфасман;Вокальное Трио,romance,3. полный дубликат строки
+93360,52VSOpFbg4GBpPNNv4ulbP,В больнице больная лежала,"Группа ""Загадка""",romance,3. полный дубликат строки
+93362,1aW7Cno3iDf1jIraOXLOKJ,В лунном сияньи,Irina Karatcheva,romance,3. полный дубликат строки
+93365,4V1CEf4NktNY6CfHKBqSKy,Kovyl',Vadim Kozin,romance,3. полный дубликат строки
+93369,0UswNGtK684rqSxXFP18Uw,"Давно, давно я с Вами не был вместе",Vadim Kozin,romance,3. полный дубликат строки
+93370,7dwSsdCOY36upP3jChvTIJ,Chudo-chudesa,Vadim Kozin,romance,3. полный дубликат строки
+93372,7GMYzt2h1jUs3PNefSool2,Laskovo vzgljani,Izabella Jur'eva,romance,3. полный дубликат строки
+93373,6x5sUSnjTj5pqOMEMbIhj8,Я милого узнаю по походочке,Алёша Димитриевич,romance,3. полный дубликат строки
+93375,3Q4cgQC7JgtXqDcwZJ29Pp,В Крови Горит Огонь Желанья,Nikolay Kopylov,romance,3. полный дубликат строки
+93376,02MRylJ1WAgxzdqfNfdIsR,"Город пышный, город бедный",Oleg Pogudin,romance,3. полный дубликат строки
+93377,5ybfqo1EiDwIhOvzBfJwx4,Vsegda i vezde za toboju,Vadim Kozin,romance,3. полный дубликат строки
+93379,3Z86aT11fOYi5fNiUxwjgm,Две женщины,"Nikolai Erdenko;Ансамбль ""Джанг""",romance,3. полный дубликат строки
+93380,4HC6cDv1j6fpbQ6FOPGm7O,The Cat that Walked by Himself: First Witchcraft. Dog,Valentina Ponomaryova;Ансамбль ударных инструментов Марка Пекарского;Сергей Скрипка;Государственный Симфонический оркестр кинематографии,romance,3. полный дубликат строки
+93382,2r6Jay01kQTR0ztlXQbxf3,Ja vnov' pred toboju,Nadezhda Obukhova,romance,3. полный дубликат строки
+93383,2sWCKLm6qrQ4Hu6Lkrh2Xb,Солнышко,Nikolai Erdenko,romance,3. полный дубликат строки
+93386,5saBHi3sDRRcrtLUC4zwuZ,Я Вас любил,Nikolai Erdenko,romance,3. полный дубликат строки
+93387,1OZtXGoPN2deUyjKLbl6CW,"Okh, neprijatnost'",Vladimir Nechaev,romance,3. полный дубликат строки
+93388,6FkTSDv17BIUGGAQkS6CJX,"Song - From ""Spring Flow""",Nadezhda Kazantseva;Viktor Smirnov;Bolshoi Theatre Orchestra,romance,3. полный дубликат строки
+93389,6R0TQQtu4guq2l4p4LIuuC,Svidanie,Sergei Lemeshev,romance,3. полный дубликат строки
+93393,7x8eeMIQ7TRCa7p6HgkgNS,"Funiculì, funiculà (Live)",Oleg Pogudin,romance,3. полный дубликат строки
+93396,7gtO54x88Y7GhY0jHgiV6P,До завтра - 2022 Remastered,Gelena Velikanova,romance,3. полный дубликат строки
+93398,2CiemyCTNfoTqKHxzZIk0w,Ты не все сказал - 2022 Remastered,Gelena Velikanova,romance,3. полный дубликат строки
+93400,41wRhP83bDYvNx0l1n2JWk,Перелётные птицы,Александр Цфасман;Леонид Кострица,romance,3. полный дубликат строки
+93402,4v16scAVhylOWvkkcmd4DX,"Саша, ты помнишь наши встречи?",Izabella Yurieva,romance,3. полный дубликат строки
+93403,4f7ScGcFtjjBLs35q4vfTH,No one will be in the house,Tatiana and Sergey Nikitin,romance,3. полный дубликат строки
+93406,5X7UA8fbdiFr9BgxhDeClb,Ангел ЗЗЗ,Александр Добронравов,romance,3. полный дубликат строки
+93407,6oUDN88DZ8XKIVDfJEyzkN,"Уйди, совсем уйди",Галина Карева,romance,3. полный дубликат строки
+93408,7485lzxQ1okfLNPNe8rpXV,Над рекой,Vadim Kozin,romance,3. полный дубликат строки
+93411,4HlCz7PGRfUNZHgvTWI7th,Шарманщик,Валерий Агафонов,romance,3. полный дубликат строки
+93413,05WLq8RH59gRD3gMnmxUKb,В последний раз,Vadim Kozin,romance,3. полный дубликат строки
+93415,52VSOpFbg4GBpPNNv4ulbP,В больнице больная лежала,"Группа ""Загадка""",romance,3. полный дубликат строки
+93417,1vNamT7fPcHPQdYCFMiXoI,Дремлют плакучие ивы,Oleg Pogudin,romance,3. полный дубликат строки
+93418,4worcVBM2RyWpQIyE7hJj5,Ещё один романс,Oleg Pogudin,romance,3. полный дубликат строки
+93419,56ZB19eqTsiuSkAz5aQIuc,Одевэс - Колечки бирюзовые,Vadim Kozin,romance,3. полный дубликат строки
+93420,3IMEE1Goc1XeMlWUlVMqWA,Дорогой длинною,Yuri Morfessi,romance,3. полный дубликат строки
+93421,2abeQBWSIzjO8J1KrPFZHy,Забыли вы…,Oleg Pogudin,romance,3. полный дубликат строки
+93423,22lPvFQRM48nDvv0ozgsMI,Затихнет шрапнель,Oleg Pogudin,romance,3. полный дубликат строки
+93426,4EJPDUuKsCArRCvhDx2YW9,"Благословляю Вас, Леса",Nikolay Kopylov,romance,3. полный дубликат строки
+93428,3R073bM874OdRBZvEPzY7N,Андрюша (Andryusha),Konstantin Pluzhnikov;Mr.Gr.Ig.Al.,romance,3. полный дубликат строки
+93429,1gXqg06Sc5301iRoKNhRRL,У реки,"Nikolai Erdenko;Ансамбль ""Джанг""",romance,3. полный дубликат строки
+93432,2xRdvPX2IrKELYj9WvshTp,"No ja znaju, ty ljubish' drugogo",Vadim Kozin,romance,3. полный дубликат строки
+93433,2Pgc97g0nMT8zTtumxVrXv,Tombe la neige,Oleg Pogudin,romance,3. полный дубликат строки
+93437,1JjlEP76VzsKKBRa2JdvIy,Только раз бывают в жизни…,Nikolai Erdenko,romance,3. полный дубликат строки
+93439,115R7u3I6ICJNKI6ErESlp,Я не могу любить,Nikolai Erdenko,romance,3. полный дубликат строки
+93440,3KKk48f33mlB56F5L5nbJk,"""Don Carlos"" Roderigo'S Death Aria",Nikolay Kopylov,romance,3. полный дубликат строки
+93443,0CzptLVu8meMD9m5jKpueg,"Smeysja, smeysja gromche vsekh",Vadim Kozin,romance,3. полный дубликат строки
+93444,2rv9vjsnacgOKvZd2jBD66,Я помню вальса звук прелестный,Nikolai Erdenko,romance,3. полный дубликат строки
+93445,2Lvca9B2AQKTNx2yNxnWbr,"Eugene Onegin, Op. 24, Act I Scene 1: No. 5b, Quartet ""Skazhi, kotoraya Tatyana""",Sergei Lemeshev;Евгений Белоусов;Валентина Петрова;Лариса Авдеева;Galina Vishnevskaya;Boris Khaikin;Оркестр Большого театра,romance,3. полный дубликат строки
+93448,6P2z6tZi1K8pyHXV1i0DnK,Твои глаза зеленые ( Green Eyes),Nikolay Kopylov,romance,3. полный дубликат строки
+93451,4RLEptaOiYYtnZ07Nq87k2,Осенние листья,Надежда Обухова;Матвей Сахаров,romance,3. полный дубликат строки
+93453,35fXLEkCzyQJg0DET8wvhh,Вечерний звон,Boris Shtokolov;Оркестр народных инструментов имени Василия Андреева,romance,3. полный дубликат строки
+93454,4w0kFToo4KieF43IMDb9ED,Солнышко,Татьяна Комова;Георгий Квик,romance,3. полный дубликат строки
+93455,3ENn9ahP78mdUTHXDhnyFu,Belaja noch',Izabella Jur'eva,romance,3. полный дубликат строки
+93457,5FWXZQDgu0A4hS39eYrzBF,Pesenka o zhene,Alexander Vertinsky,romance,3. полный дубликат строки
+93458,5MzcMEsNgOEyd5D1E7FYMu,Соловушка,"Группа ""Загадка""",romance,3. полный дубликат строки
+93460,5ffAjEtQBzn7d7I9pl2kB0,На крейсере Молотов,Владимир Бунчиков,romance,3. полный дубликат строки
+93463,6FwmTj0KzcljTlBd0VqBcA,Мой костер,Vadim Kozin,romance,3. полный дубликат строки
+93470,6MGlS9t68GIFkcbWIzHcsM,Bugi-vugi - ne sekret,Nikolay Nikitskiy,romance,3. полный дубликат строки
+93472,2abeQBWSIzjO8J1KrPFZHy,Забыли вы…,Oleg Pogudin,romance,3. полный дубликат строки
+93474,41BFw6SQKtl4FOCgaClWHC,Парижские фантазии,Oleg Pogudin,romance,3. полный дубликат строки
+93475,396SEUYrf8EGBUbMUvpaAU,Rossija,Nadezhda Kazantseva,romance,3. полный дубликат строки
+93477,77WDNemIn6ZHUHeLMK5LWI,Estrellita,Nadezhda Kazantseva,romance,3. полный дубликат строки
+93480,3ZfhmhDh8IYWtUrjmf3hbk,Песня о песне,Sergei Lemeshev,romance,3. полный дубликат строки
+93481,0bWAjywvZX6qiyy6R0ocWz,Ночь светла (feat. Оркестр штаба Ленинградского военного округа),Boris Shtokolov;Оркестр штаба Ленинградского Военного округа,romance,3. полный дубликат строки
+93483,3NlzdeBPtuSj89pf6Z1TvG,Песня Пали Рача Из Оперетты «Цыган-Премьер»,Nikolay Kopylov,romance,3. полный дубликат строки
+93484,3ZNOzd4hnbbjTfMvebFt9D,"Goodbye, My Friend, Goodbye",Nikolay Erdenko,romance,3. полный дубликат строки
+93486,399J96pvyrrDAHDXBY1qnf,Дремлют плакучие ивы,Oleg Pogudin,romance,3. полный дубликат строки
+93487,1cgM0c7AhnbJSZKgaXLNgF,Что делать,"Nikolai Erdenko;Ансамбль ""Джанг""",romance,3. полный дубликат строки
+93488,5eufSf7Ss9wFKGoEuqfNAv,Я Вас люблю - Live,Oleg Pogudin,romance,3. полный дубликат строки
+93492,2FgBbPzQtH6WcimQuh6yOi,Ja vlubilsya,Vladimir Nechaev,romance,3. полный дубликат строки
+93493,79Y0mhlybfVcoXJvi6A3aQ,The Old Husband,Maria Maksakova;Makhov Russian Folk Instruments Orchestra,romance,3. полный дубликат строки
+93495,6P2z6tZi1K8pyHXV1i0DnK,Твои глаза зеленые ( Green Eyes),Nikolay Kopylov,romance,3. полный дубликат строки
+93496,3gZdKSc7nIRAj1MgGcGDQP,"Tchaikovsky: Eugene Onegin: Dyevitsi, krasavitsi - Act One",Ivan Petrov;Chorus of the Bolshoi Theatre,romance,3. полный дубликат строки
+93499,6sfr06qqBzJNSRLBMLMewi,Тебя любить (Loving You),Nikolay Kopylov,romance,3. полный дубликат строки
+93504,78MaTag4E7UiNjI6d7KCeT,Сладка ягода,"Группа ""Загадка""",romance,3. полный дубликат строки
+93540,62svtfRdzCBy5qHInT7lYv,Ехал на ярмарку ухарь-купец,Nikolai Erdenko,romance,3. полный дубликат строки
+95686,60GPk3Q9dYRAvj3z4w3uvt,Alguien Como Tú,Paolo Plaza,salsa,3. полный дубликат строки
+95723,2Y2GcNox0vZ6YOERe0s2fy,Morir de Amor,Daiquiri,salsa,3. полный дубликат строки
+98999,0Ar3Yw2YygQrxNOSRf8Wlc,You and I - Reprise,Chess In Concert,show-tunes,3. полный дубликат строки
+103383,6EIvczZqM3aW9OsLv9DgBP,Santa Claus Is Coming To Town,The Jackson 5,soul,3. полный дубликат строки
+105830,7qXOU6cphWamDZg2vYm3iw,Echinacea,"Sarah, the Illstrumentalist",study,3. полный дубликат строки
+105866,0xchuOuU0MqjKaUrzIPrCv,Subway Signs,Pepper and Po,study,3. полный дубликат строки
+110920,63vjnB6EeQuVf64zLxIo90,I Won't Let You Fall - Space Motion Extended Remix,Aly & Fila;JES;Space Motion,trance,3. полный дубликат строки
+111246,0sSjIvTvd6fUSZZ5rnTPDW,Another Bridge - 2012 Remaster,Everything But The Girl,trip-hop,3. полный дубликат строки
+111362,2zg3iJW4fK7KZgHOvJU67z,Tarantula,Faithless,trip-hop,3. полный дубликат строки
+111980,46FPub2Fewe7XrgM0smTYI,Undress Me Now,Morcheeba,trip-hop,3. полный дубликат строки
+112968,6qVA1MqDrDKfk9144bhoKp,Bebek,Acil Servis,turkish,3. полный дубликат строки
+113345,5WaioelSGekDk3UNQy8zaw,Our God - New Recording,Matt Redman,world-music,3. полный дубликат строки
