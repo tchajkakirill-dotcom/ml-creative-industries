@@ -1,0 +1,68 @@
+{
+  "data_version": "1.1",
+  "train_split": "train",
+  "eval_split": "validation",
+  "target_classification": "hit = popularity >= 50",
+  "target_regression": "popularity (0–100)",
+  "audio_features": [
+    "danceability",
+    "energy",
+    "key",
+    "loudness",
+    "mode",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "time_signature",
+    "explicit"
+  ],
+  "genre_feature": "track_genre",
+  "logistic_regression": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000
+  },
+  "ridge": {
+    "alpha": 1.0
+  },
+  "regression_clip": [
+    0,
+    100
+  ],
+  "scaling": "StandardScaler внутри пайплайна, обучается только на train",
+  "threshold_rule": "порог по train: доля предсказанных хитов на train = доле хитов на train",
+  "genre_rule": "жанр включается в основной baseline, если ROC-AUC логистической регрессии с жанром выше, чем без жанра, не меньше чем на 0.02 на validation",
+  "genre_rule_min_gain": 0.02,
+  "random_seed": "модели детерминированы (lbfgs, Ridge, частоты); seed 42 нужен только бутстрепу",
+  "bootstrap": {
+    "resamples": 500,
+    "seed": 42,
+    "unit": "основной исполнитель (группа целиком)"
+  },
+  "cases_per_group": 5,
+  "threshold_zone": [
+    45,
+    54
+  ],
+  "params_hash": "256601d4ad31",
+  "data_sha256": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50",
+  "train_rows": 61015,
+  "validation_rows": 14049,
+  "train_hit_share": 0.2355,
+  "thresholds": {
+    "C0 частотный класс (всегда «не хит»)": null,
+    "C1 доля хитов в жанре": 0.3847,
+    "C2 логистическая регрессия: аудио": 0.2894,
+    "C3 логистическая регрессия: аудио + жанр": 0.3915
+  },
+  "genre_auc_gain": 0.1671,
+  "genre_included": true,
+  "main_baseline": [
+    "C3 логистическая регрессия: аудио + жанр",
+    "R3 гребневая регрессия: аудио + жанр"
+  ]
+}
