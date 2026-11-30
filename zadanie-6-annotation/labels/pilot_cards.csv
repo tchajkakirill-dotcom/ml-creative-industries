@@ -1,0 +1,101 @@
+card,track_id,artists,track_name,album_name,track_genre,duration_min,speechiness,instrumentalness,liveness,stratum
+P001,7g258zuHOqScDh7Z8SMlGu,Chronic Law,Wedding Cake,Wedding Cake,j-dance,2.4,0.364,0.0,0.127,случайная
+P002,4wjO2nLDK5uJiYcDV752zU,Anibal Troilo y su orquesta,Grisel,"Anibal Troilo ""Pichuco"" - Bs.As Tango -",tango,3.4,0.0326,0.00444,0.355,случайная
+P003,7KraVMJEnuGllJqzUpruID,Yogi B;Charan Raj;Sharath;Sanjith Hegde,"Salaga (Title Track) - From ""Salaga""","Salaga (Title Track) [From ""Salaga""]",malay,4.6,0.237,9.92e-05,0.0978,случайная
+P004,1voNki3zm1VcvtLeAJtkGK,Boris Brejcha;Deniz Bul;Ann Clue,R U FCKNG SERIOUS - Ann Clue Remix,R U FCKIN SERIOUS,minimal-techno,7.0,0.0761,0.839,0.107,кандидат
+P005,6JygrgxtMOiBWG4QJrDiTB,PianoDeuss,Kioku (Yosuga No Sora Original Soundtrack),Kioku (Yosuga No Sora Original Soundtrack),anime,3.3,0.0517,0.864,0.175,кандидат
+P006,3RuX68XvRUa4Rg3u8IlyMW,Scooter,I'm Raving,24 Carat Gold,happy,3.2,0.0658,0.000713,0.517,случайная
+P007,7g6FmZygP9Hiv33Nn1sOOz,Dither;Nolz,Shockwave,Defqon.1 2022,idm,4.3,0.504,0.000199,0.871,кандидат
+P008,7p8K24Ah8YGyZmYIZtwySm,A.Skillz;Krafty Kuts;Cathy Burton,On Your Own (feat. Cathy Burton),Tricka Technology,breakbeat,5.8,0.0593,0.761,0.0991,кандидат
+P009,2eZnuULywhhLeWaYPFrJqC,TNT;Tuneboy;Technoboy,Canzoncina - Extended Version,Canzoncina,hardstyle,4.3,0.0319,0.0332,0.316,случайная
+P010,5lXX4SAV6HBaVnZ6sUQPNE,George Jones,The Grand Tour,George Jones - 16 Biggest Hits,honky-tonk,3.1,0.0261,0.0194,0.271,случайная
+P011,3AM6AoxPgPyXKCiCjKe1BM,Ben Platt,Ease My Mind,Sing To Me Instead,show-tunes,4.6,0.0322,0.0,0.117,кандидат
+P012,7JqpAE1F38v9wbpLFaMoqf,Hotelo,Continuo a Te Esperar,Continuo a Te Esperar,mpb,3.6,0.0465,2.19e-06,0.0917,случайная
+P013,53oArBMgf0aHsAwhtC8h6E,Mayu Watanabe,大人ジェリービーンズ,Best Regards!,j-idol,3.6,0.042,0.000264,0.316,случайная
+P014,4rjA5kJJWbwU1prXCvg6Fk,Kölsch,Grey,1989,minimal-techno,4.8,0.493,0.535,0.0854,кандидат
+P015,3uliGwmB52ZA7brgpZMzyH,Amy Winehouse,Love Is A Losing Game,Back To Black (Deluxe Edition),british,2.6,0.0311,0.00627,0.146,случайная
+P016,5esOXdFE06M85EPjSFXBxa,Popcaan,Can Believe,When Mi Party,j-dance,2.6,0.284,0.0,0.288,случайная
+P017,5sPQZv8GaaGrRFLa5dDzRK,Christian Löffler;Mohna,Haul (feat. Mohna),Mare,ambient,5.3,0.0354,0.881,0.105,кандидат
+P018,0zmrF4iO4zaaJKQ06Yb6GO,Vou Zuar;Ferrugem,Não Mando Em Mim - Ao Vivo,Nosso Salseiro (Ao Vivo / Vol. 1),pagode,2.9,0.0414,0.0,0.793,случайная
+P019,5dCXXvJg4sJBPErwZiWhCW,Paul Elstak,Forever Young - Paul Says MERRY XMESS Bootleg,b2s Presents Paul Elstak,happy,4.8,0.152,2.96e-06,0.299,случайная
+P020,7HuER5q1a5dJ0uKrfGrMCj,Jlyricz,Searching,Searching,afrobeat,3.2,0.0722,0.0,0.0849,случайная
+P021,2zLYdZWCfmVLUO2A3JrtB9,Radical Redemption,Smack Bitches - Radio Edit,Smack Bitches EP,hardstyle,3.5,0.384,0.0,0.371,кандидат
+P022,1sdz3nsrkX4Yo42KLPrmYV,Bryan Adams,Cloud Number Nine,On A Day Like Today,singer-songwriter,3.8,0.0263,0.0,0.183,случайная
+P023,007NMTR9MQrqwCmbjNSjKj,Sweet Little Band,Somebody To Love,Queen For Babies,children,3.6,0.0373,0.0305,0.123,кандидат
+P024,0CVqHDuz3FXN45aTLzcpq8,Malladi Brothers,Tillana - Kamas - Adi,Vaggeya Vaibhavam,classical,3.7,0.141,0.000272,0.387,кандидат
+P025,3JstflFpsQDOjdZaLbevz2,Sound Rush,Rhythm Of The Night,Hardstyle Top 100 - 2019,hardstyle,3.2,0.307,0.000372,0.38,случайная
+P026,1D5NGDRg9CFCIm6WXgjtd8,Beat Oven,"Why, Yes My Good Sir",GROOVE!,study,1.7,0.0569,0.918,0.101,случайная
+P027,5j5pCikiSYe36LRGDcPMgk,Stephen Lynch,Tennessee,Lion (Stephen Lynch),comedy,5.2,0.0399,0.00246,0.152,кандидат
+P028,1tKE8I7fnY9IOcnVxj9LmT,Gregorian,Moment of Peace,The Masterpieces,new-age,5.3,0.0341,0.00409,0.184,кандидат
+P029,3Xh4kaQAumTW993ETAdACB,Ray Remesch,English Spanish Color Song,"EFlashApps Nursery Rhymes, Vol. 3",kids,1.1,0.033,0.0,0.177,кандидат
+P030,6Rlb2AtUWFoEBTptUGnYgc,Neophyte;Mc Ruffian,Muil Houwe,RechToe RechTaan,happy,6.8,0.368,0.000188,0.197,кандидат
+P031,06YQULjJuHlACCU2LYL055,Enigma,Silence Must Be Heard,Love Sensuality Devotion: The Greatest Hits,new-age,4.8,0.0414,0.564,0.221,кандидат
+P032,63ZBSZ8zBvfGNK24BLMPAi,Whitesnake,The Deeper the Love - 2019 Remaster,Slip of the Tongue (2019 Remaster),british,4.3,0.0286,1.43e-06,0.0863,случайная
+P033,6T4V7p7PtNKRpQTDRbscrs,YUKI,ランデヴー,うれしくって抱きあうよ,j-pop,4.1,0.0344,1.77e-05,0.195,случайная
+P034,33NVGT7agcN1ems0OLUlCX,Manu Dibango,Dikalo - Remix 97,Best Afrodance Tunes,afrobeat,4.1,0.0369,0.83,0.0422,случайная
+P035,5eRnzDRxAbWxIRQnhF1pTj,Queen Latifah,Princess of the Possee,All Hail the Queen,new-age,3.9,0.35,0.0,0.0737,случайная
+P036,1KfhNtcONaYPUKpwePw8h5,Traditional;London Philharmonic Orchestra;The London Philharmonic Chorus,For Unto Us a Child Is Born (Remastered 2014),"Classical Christmas, Vol. 1",sleep,3.7,0.0506,0.000971,0.628,кандидат
+P037,4pXG8Q82L8WvypAm5Wo86y,Seven Lions;Jason Ross;Fiora,See You Again,See You Again EP,dubstep,4.4,0.0459,3.27e-05,0.123,случайная
+P038,7ITZgfG40753v3U0lTtAuP,Laura Osnes;Geoff Packard;Corey Cott;Alex Bender;Brandon J. Ellis;Joe Carroll;James Nathan Hopkins,Breathe,Bandstand (Original Broadway Cast Recording),show-tunes,2.3,0.115,0.0,0.207,случайная
+P039,58PsK1TTZn9zZXp4Z1oy49,New Order;Shep Pettibone,True Faith - Shep Pettibone Remix,The Rest of New Order,synth-pop,9.0,0.0408,0.555,0.178,кандидат
+P040,0dUbhFM18NyBDDpiktEQLk,Alka Yagnik;Udit Narayan,Ae Mere Humsafar,Qayamat Se Qayamat Tak,k-pop,5.9,0.0356,5.01e-05,0.308,случайная
+P041,4HlVUapocBDBqkPtET2knz,Dark Tranquillity,Atoma,Atoma,death-metal,4.3,0.0822,0.344,0.18,случайная
+P042,1ozdRCYFVt8Ui0dba1520D,The Notorious B.I.G.;Bone Thugs-N-Harmony,Notorious Thugs (feat. Bone Thugs-n-Harmony) - 2007 Remaster,Greatest Hits,hardcore,6.1,0.169,6.4e-06,0.176,кандидат
+P043,13wxPGiXd70Ai2uGsf5EWe,Grupo Revelação,Do Jeito Que a Vida Quer,Ao Vivo No Olimpo,pagode,2.7,0.0357,4.95e-06,0.884,кандидат
+P044,2P43WROXRRBFqSKd2aSc0o,µ-Ziq,"Goodbye, Goodbye",Royal Astronomy,idm,4.1,0.0368,0.886,0.167,случайная
+P045,3mlMpmY8oZIBFc39D9zLbh,The Beatles,The Long And Winding Road - Remastered 2009,Let It Be (Remastered),british,3.6,0.0279,0.0105,0.0559,кандидат
+P046,5qeIxEG7ugqXcddblbARHV,Andrew Gold,It Must Be Halloween,Halloween y diversión para peques,power-pop,2.9,0.0763,0.0,0.401,случайная
+P047,0SAfziCT0lBo13Q7Rb4kqQ,Jeito Moleque,Não Tem pra Ninguém - Ao Vivo,5 Elementos (Ao Vivo),pagode,3.6,0.0621,0.0,0.658,кандидат
+P048,1zfL8uS09HrK91GSIsmUYx,Marco Wagner;Dave Brown;DJ MNS;Harlie & Charper,House by the Sea (DJ MNS vs Harlie & Charper Remix),House by the Sea (DJ MNS vs Harlie & Charper Remix),party,4.7,0.0413,0.00166,0.057,кандидат
+P049,5VvrGaTMaysRLVbkcUfel3,Joe Smooth;Cosmic Gate,Promised Land (ASOT 976) - Cosmic Gate's No Gravity Remix,ASOT 976 - A State Of Trance Episode 976 (A State Of Trance Showcase - Mix 009: Rodg),chicago-house,5.9,0.0331,0.203,0.103,случайная
+P050,1uS6ihB7UdIL7ojm1yZv3Z,Summersongs,Down At the Station Early in the Morning,Traditional English Nursery Rhymes (Volume 1),children,1.7,0.071,0.0,0.097,кандидат
+P051,1f7rOxHBGgpRZFvWptFZCz,Carlos Gardel,Yira-Yira,"Mano a Mano, 1927",tango,2.8,0.115,0.63,0.116,случайная
+P052,5xejoazUbBGIzgzwkxZIe8,The Kinks,Lola (Remastered),The Anthology 1964 - 1971,british,4.1,0.0376,0.067,0.27,кандидат
+P053,5lLdtaNGsE7fVe3YdJvmF3,Simple Minds,Life In A Day - Remastered 2002,Life In A Day,synth-pop,4.1,0.0375,0.00198,0.0955,кандидат
+P054,6n4GPNskH2O3n8vm3NbxaT,Renato Russo;14 Bis,Mais Uma Vez - Remastered 2003,Presente,brazil,4.5,0.031,0.0,0.122,случайная
+P055,6DSnc88NhmqGI1wsqf4DPu,Royal & the Serpent,PHUCKBOI REJECTS,Rock - Best of 2022,alternative,2.1,0.258,0.000135,0.816,кандидат
+P056,5ardBAnHzOgVgwbC7lUeoj,Lugnet före stormen,Norrbotten,Norrbotten,sleep,2.6,0.043,0.833,0.106,кандидат
+P057,5BOGGfhRkPzaHIoXKzD4Bb,Ilaiyaraaja;K. J. Yesudas,Surmayee Ankhiyon Mein - Happy Version,Sadma (Original Motion Picture Soundtrack),k-pop,4.6,0.0254,0.0,0.0636,кандидат
+P058,4WPWoCfL1Mr55AB9QoedCT,Pithukuli Murugadas;Sikkil Vadivel;T.S. Vasudeva Rao,Vel Muruga,Gajamukha Songs By Pithukuli Murugadas,classical,2.8,0.0557,0.00375,0.323,случайная
+P059,62tYkoB4YVEWiWMkMfhbxL,Slank,Terlalu Manis - Jualan Version,Kampungan,blues,4.2,0.0309,0.0,0.107,кандидат
+P060,6VnNCf7lFTaEnjcxHOu4dS,Grupo Sem Abuso,Pra Ser Feliz / Joguei a Toalha - Ao Vivo,Pra Ser Feliz / Joguei a Toalha (Ao Vivo),pagode,3.9,0.0359,0.0,0.387,кандидат
+P061,26gNaGqxzjmIrHsk4ugIc8,Patricio Rey y sus Redonditos de Ricota,¡Lobo ¿Estás?!,Cordero Atado,punk,3.0,0.0542,0.000276,0.362,случайная
+P062,3NrMppEmrfhrz9OXaUejp7,Emmit Fenn,Control,The Last Dance,soul,2.8,0.0755,0.00109,0.101,случайная
+P063,1ezumDyWIdzGw4CMIU33dh,Fernando Corona,En Peligro de Extincion,En Peligro de Extincion,idm,3.2,0.0354,0.0,0.0889,случайная
+P064,434s5Dl0MmJuwu16VemO50,Ikke Hüftgold;KYANU;Abrissgebeat,Ich schwanke noch - Kyanu & Abrissgebeat Remix,Ich schwanke noch (Kyanu & Abrissgebeat Remix),disco,3.1,0.118,0.0,0.342,кандидат
+P065,7u2iDwX4tFm4Rzmq8CeAD1,Gekkenhuys;Fleur,Confetti in m'n sokken - Hardstyle Remix,Confetti in m'n sokken (Hardstyle Remix),hardstyle,3.2,0.0419,0.754,0.125,кандидат
+P066,4R4YcDD0tFXRfxmvd4jdbX,Recue;Jamie Lidell,Hold You - Full Version,Hold You,idm,4.5,0.102,0.801,0.417,кандидат
+P067,0CVfovmUv7BnemOyTtOcbL,Mithoon;Arijit Singh,Sanam Re,Sanam Re,pop-film,5.1,0.0374,0.0,0.137,случайная
+P068,2Ppd3OUNdrQ4nwBBh3LqKR,Mike Dunn;Ruff N'Stuff;Honey Dijon,Strike It - Honey Dijon Re-Edit,Strike It,chicago-house,6.7,0.0733,0.0635,0.0952,кандидат
+P069,0084XCqFNqZ5K8DliXVSXh,Iliza Shlesinger,It's a Prison Workout,War Paint,comedy,4.2,0.95,0.0,0.848,случайная
+P070,00C0DktT4pif6k7pVghYuI,Alan Menken,"The Warriors Arrive - From ""Pocahontas""/Score",Pocahontas,show-tunes,1.4,0.05,0.956,0.109,случайная
+P071,1AX9rAmnTTqzzaHNjka2u4,DJ Sneak;Riva Starr;Emanuel Satie,In Da House Tonight - Emanuel Satie Remix,In Da House Tonight (Remixes),chicago-house,6.8,0.0936,0.746,0.0647,кандидат
+P072,6uGDB28Q5oyYCgP6RigmIj,Nelsinho Corrêa;Ana Lúcia,Sacramento da Comunhão (Ao Vivo),Nelsinho Corrêa ao Vivo,brazil,5.7,0.0319,0.0,0.797,кандидат
+P073,6eN1f9KNmiWEhpE2RhQqB5,Guns N' Roses,Paradise City,Appetite For Destruction,hard-rock,6.8,0.103,0.00709,0.182,случайная
+P074,4aiBJw2AUIIbBzgrhh4uOI,Yiruma,Reminiscent of Days - Orchestra Version,The Rewritten Memories,new-age,4.8,0.0321,0.867,0.0984,случайная
+P075,2VDNCRF4ZyiCMMfQmWdogd,Il Volo,La nave del olvido,10 Years - The Best Of,opera,3.7,0.0371,0.0,0.109,случайная
+P076,4VwPsMcRt1HPVKIdcwY9Uj,Soundgarden,Outshined - Remastered,Badmotorfinger (25th Anniversary Remaster),grunge,5.2,0.0307,0.00686,0.125,кандидат
+P077,7KBotkRcWIrSUZvs55WU1S,Ben Mazué,Divin exil,Paradis (réédition),french,3.3,0.0403,0.000619,0.113,случайная
+P078,1YMBg7rOjxzbya0fPOYfNX,DJ Snake;Lauv,A Different Way (with Lauv),A Different Way (with Lauv),edm,3.3,0.0384,1.18e-06,0.142,случайная
+P079,2RgDiVVZrBDL81IV2AOxPe,Los Fabulosos Cadillacs,Carmela - Remasterizado 2008,Rey Azúcar,alt-rock,3.0,0.0501,0.000351,0.0713,кандидат
+P080,4kPlQKwtPrnqLgrmmKFSlA,Yuuri,ドライフラワー,壱,j-pop,4.8,0.0276,0.0,0.167,случайная
+P081,6XhnnT18lPYepY7pRdOkKo,Transmetal,Muerte Violenta,El Llamado de la Hembra,death-metal,3.2,0.0436,0.0676,0.0545,случайная
+P082,5NkpsRKvSBukdYQtl3WLZW,K.Will,Descendants Of The Sun (Original Television Soundtrack) Pt.6 - Talk Love,Descendants Of The Sun (Original Television Soundtrack) Pt.6 - Talk Love,k-pop,3.6,0.0287,0.0,0.0989,случайная
+P083,2Iq6Tyb3llyf5bXYMotApc,Jean-Michel Blais,igloo,Dans ma main,ambient,4.6,0.0403,0.885,0.106,кандидат
+P084,3RlySx1cM6J90ObivGvzFg,Danie Green,Zankyou Sanka,Zankyou Sanka,anime,3.1,0.0949,0.0,0.0535,случайная
+P085,54UrIc5qQRjX128jcvMKIT,Mr Eazi;Burna Boy,Miss You Bad,"Life is Eazi, Vol. 2 - Lagos to London",dancehall,2.9,0.141,1.55e-06,0.113,случайная
+P086,3McI42RdYASgS0jigyagId,Grateful Dead,"Goin' down the Road Feeling Bad - Live at Jahrhundert Halle, Frankfurt, Germany, April 26, 1972",Hundred Year Hall (Live),psych-rock,7.5,0.0384,0.544,0.244,кандидат
+P087,076sWQZiNFZq605udzIw8N,Martha Reeves & The Vandellas,(Love Is Like A) Heat Wave - Single Version,60s Christmas Party,disco,2.7,0.0661,0.0487,0.472,кандидат
+P088,091NiGWv2nTM8pnOEXZR6T,Sullivan King;Calcium,Sleep (with Calcium),Sleep (with Calcium),dub,3.6,0.0703,0.0,0.134,кандидат
+P089,1iJmr8jaTgrFThewtwrLoF,Tove Lo;Nora En Pure,Cool Girl - Nora En Pure Remix,Cool Girl (Nora En Pure Remix),synth-pop,3.1,0.0455,0.00182,0.484,кандидат
+P090,1YEqm34aveo0byKXwgcUMx,Guachupé,Cuando quieras,La triste realidad,ska,3.9,0.0374,0.0,0.0906,случайная
+P091,1zbV7ppGVtMLy5fNxYg1Zf,Heidi Blickenstaff,I Am Playing Me,[title of show] (Soundtrack From The Musical),show-tunes,1.7,0.201,0.0,0.144,случайная
+P092,0hgX8dWS0cm2YUVrhecyg6,El Shaaki,Nada Nos Frena,Romantikabron,dancehall,2.6,0.413,0.0,0.0885,кандидат
+P093,2uMtYXoKNHBQBimk5qFhXV,Joe Vasconcellos,"Preemergencia - Live From Santiago,Chile/1999",Vivo,ska,3.1,0.14,0.0,0.978,случайная
+P094,0XnOw74cs2EEHDyuaMZl25,Juan Atkins,Session 1,The Berlin Sessions,detroit-techno,11.7,0.0551,0.916,0.0944,кандидат
+P095,64p6ua7zpf66s62StC2QLv,Raaban;Tungevaag;Luana Kiara,Bad Boy (feat. Luana Kiara),Bad Boy (feat. Luana Kiara),edm,3.2,0.0567,0.000113,0.0893,кандидат
+P096,2YlKMEZSOD7PNktq9HGlvt,Murdock;Doctrine,On A Rampage - Rampage Anthem 2018,Rampage Sampler 01,drum-and-bass,4.0,0.178,0.523,0.415,кандидат
+P097,70ks0cpMRoHNJshUWB8hxJ,Justnormal,Moonrise City,"If you're with me, you're with me.",study,2.3,0.0529,0.323,0.107,кандидат
+P098,7ftmaPSD0igSn4xdRz58v6,Eli Soares;Carlinhos Félix,Palácios - Ao Vivo,Memórias 2 (Ao Vivo),gospel,6.5,0.0361,9.97e-06,0.707,кандидат
+P099,0WTN7om3lHG3yYMigwzBxl,Lauv;Julia Michaels,There's No Way (feat. Julia Michaels),There's No Way,electro,2.9,0.0896,0.0,0.157,случайная
+P100,3w7oa1Jx7IXrII3B5pB3CK,100 Blaze;Lacrim,Phenomenal,RAP MUSCULATION RENTRÉE 2022,french,3.9,0.346,0.0,0.111,кандидат

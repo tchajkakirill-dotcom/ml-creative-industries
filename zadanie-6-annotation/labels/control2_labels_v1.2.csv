@@ -1,0 +1,61 @@
+card,track_id,label,confidence,comment
+K001,2nzcCTMFltVxHz0LU4A3HH,песня,высокая,"фанк, speechiness 0,55"
+K002,71au85QKTQzR2Rc4SH5R63,песня,высокая,
+K003,2WpEHlXuYViB3tFGGwm8rr,песня,высокая,
+K004,0woXw7yRascjnmsjvwfgGn,песня,высокая,указание языка в альбоме (правило 4)
+K005,4l0672Xtog84LeSriHmgnp,песня,высокая,
+K006,74CKdGAQNhQeZroiHebZhx,не музыка,высокая,стендап
+K007,1iBrVoxg50OqC7kSd4Na83,песня,средняя,"liveness 0,92 без пометки (правило 6)"
+K008,0vwh0gJI3ovQwuMdSl1C8S,песня,высокая,
+K009,38OlqR3l4TRhIRYMvojLdE,версия,высокая,Remix
+K010,7dH53Egj3FVEcAZqD9f481,не музыка,высокая,Brown Noise
+K011,59dMMxNmcPXPKa4S0vYi1j,версия,средняя,Lofi-переработка темы Pokémon: переработка видна из названия (правило 7)
+K012,4LuPujVeJXzRX7WyGLMbeY,версия,высокая,Ao Vivo
+K013,58FbltxPQWgokYBPsXz6Qs,версия,средняя,"Radio Edit ремикса: альбом Higher Place (Bassjackers Remix), трек не помечен как оригинал (правило 2)"
+K014,7LdD3hNsLa8e08knIPGUGJ,версия,высокая,Super Sped Up
+K015,59vZs9bJrEpBQHuK1M3tmS,песня,высокая,
+K016,0BwlKd6hBcKpcErG5G8K9w,не музыка,высокая,стендап
+K017,3uiYfNX1i6HEAguckOOdxV,песня,высокая,"детская песня, speechiness 0,37"
+K018,5KbhvaeqKIB2bZcJMyfezl,версия,высокая,Remix
+K019,4O0LwyuV3U18Hg5AxILDlI,версия,высокая,Boris Musical Mix
+K020,7JAgqDDJQfTS047uzAO0zH,не музыка,высокая,стендап
+K021,3OwZ8e7lb5Assv14ZRW1rU,не музыка,высокая,Rain Sounds
+K022,5sUEELDkPsTKniGd5itg6k,песня,высокая,
+K023,6ed5sLQN5qlfB9jW8jPz89,версия,высокая,Ao Vivo
+K024,4OGhqENXneIdSfMPHRb1Og,песня,высокая,"дэнсхолл, speechiness 0,38"
+K025,6YS9gh6dxp4rYKWk5jjBDC,песня,высокая,
+K026,0OMLOChNVAGT6UlzgzLxnb,версия,высокая,Remix
+K027,7qpPZcSLlr1jJKpSeHzwB6,не музыка,высокая,стендап
+K028,6jiMmxKqeXsnrqxJhYJd4G,версия,высокая,Ao Vivo
+K029,5u9Ba9GpbdFcU3HLhAzUkX,не музыка,высокая,стендап
+K030,4wWtnRpttsyMaJBVV9ZsR7,не музыка,высокая,стендап
+K031,5b87m5IILakknzxi0kuWHg,не музыка,высокая,Brown Noise
+K032,4xqay5NL9jPHSCP2mo3U67,песня,высокая,фортепианная музыка в жанре ambient (правило 11)
+K033,5NDVx9nNrF1Ytu8gSo1PZE,не музыка,высокая,стендап
+K034,5ljkFWKVckDSU8iS3XPETr,не музыка,высокая,стендап; пометка Live для речи значения не имеет
+K035,6PC4FyTCCkOz6HvJnJlBKb,песня,высокая,
+K036,7vHshinTU8161w69EPbabY,версия,высокая,Remix
+K037,4YTBEbDjLlrqwmErETYTRS,версия,высокая,Ao Vivo
+K038,6gUOguTCHeUR40A3XXrDfB,не музыка,высокая,стендап
+K039,4STo4ttup8ytnhD4HLqqkJ,версия,высокая,Ao Vivo
+K040,2Vs8sz6bl3M8tmczyaVjrs,версия,высокая,Club Mix
+K041,2xU5GpL58CD8rNXzqUvyNf,не музыка,высокая,стендап
+K042,4gc2dxciFjfZCSAb46UQo3,не музыка,высокая,стендап
+K043,0rgGOdF5tyezywQhUvcy8G,не музыка,высокая,Brown Noise
+K044,09RLvlLzXFpdxZnMbedZL6,не музыка,высокая,шум дождя
+K045,3lvyFNbNIYhCePUQ8BYnE0,версия,высокая,Remix
+K046,2zdOCexrUQTi2kEmTwOJfJ,не музыка,высокая,стендап
+K047,6zfyJTgFvo54oLVJjS3jNa,версия,высокая,Remix
+K048,0Vm5hwMC5CvWioJBlgfmOh,песня,высокая,
+K049,6IIOcnq93QAaKeRX1cs16v,песня,высокая,
+K050,0dFIczNyOyj6Nxaw62Z7Ix,версия,средняя,пометка Instrumental (правило 3)
+K051,6XiZvljaX3Aky59o6vBfDZ,песня,высокая,
+K052,409Sa75kH0hR48onC5x7KC,не музыка,высокая,стендап
+K053,1Pg7pX24fz55TgRcnDi9YE,версия,высокая,Ao Vivo
+K054,2r6SssBYtX3BUaFHf3pGA5,версия,высокая,En Vivo
+K055,7FUYnd7l379jFnwFYTvR4b,не музыка,высокая,стендап
+K056,3i6xeml3q8eD0LT3dOy3VQ,версия,высокая,En Vivo
+K057,7weuZfLzuEUsHq5jvpP3im,версия,высокая,1991 Remix
+K058,15Fp9Tll3vmaimwaIPgdQi,песня,высокая,
+K059,01ugCDMaqFgnjKtXl0O2CE,песня,высокая,
+K060,0VF2zAZcAC7ulU7OmygmE2,не музыка,высокая,стендап

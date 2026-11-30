@@ -1,0 +1,51 @@
+card,track_id,label,confidence,comment
+A001,2D8RTkLjzhCisKhy9z3Apb,не музыка,высокая,
+A002,1t3p66VlFQpJzK7Sx497uU,не музыка,высокая,
+A003,0AFdSFGAm3ELYUJUxDVNbC,не музыка,высокая,
+A004,1h4K8ijEaWX9Z2KGXrfz8T,не музыка,высокая,
+A005,6Q7D79dXVIywSVJqmP8GMq,не музыка,высокая,
+A006,232JYqcGAakh5zqaMGzSoR,не музыка,высокая,
+A007,6kD6phIifemWdUZmmsFP6Q,песня,высокая,"исполнение религиозного гимна (пение), высокий speechiness — только подсказка (правило 8)"
+A008,1G2trxNchRnwwcMdsN1Lg8,песня,высокая,французская песня-шансон с речитативом (правило 8)
+A009,6lecdCQHdy5QzqBAQogAV4,песня,высокая,"техно; «Sound Signature Sounds» — название лейбла, «nature sounds» найдено внутри слова signature"
+A010,7iP5BtFcofsOFnkJVelKtH,не музыка,высокая,
+A011,7tyNbkpB4b2oGjbv3gEbaP,не музыка,высокая,
+A012,7nHXb0ce9MuoZg3uUGTGqA,не музыка,высокая,
+A013,5smj1wS1zgUgdQoBJDlmw1,не музыка,высокая,
+A014,1oKRCWklnOb1BT9LQpqZ4i,не музыка,высокая,"звук ручья, в названии No Music"
+A015,7ywdgAnrmLch04ifDirOI9,не музыка,высокая,
+A016,6AdI9jkf98fzwVVx2Y7Th6,не музыка,высокая,
+A017,7Ltbq7TM7kIH8cWWAtXyqD,песня,высокая,"то же, что A009"
+A018,4UYRevoqxKFugtqrgEN3ed,не музыка,высокая,
+A019,1wzsBoKZ37gHPw7LMQaegZ,песня,средняя,"номер из мюзикла, speechiness 0,68 (правило 8)"
+A020,5EVDHVJTvfCTqYemafJw2K,не музыка,высокая,
+A021,3GuwehAIsoBFsYmp6qggO2,не музыка,высокая,
+A022,6xQD3FwSPXyWgmCwSEGMkh,не музыка,высокая,
+A023,2zC9YxLVlzlpY6vclTsHgk,не музыка,высокая,
+A024,0ltAzeqsd9rcKC8xRbX4jk,не музыка,высокая,
+A025,2PwG0O0sM2Ps7C2FNVAgYq,не музыка,высокая,
+A026,3NhNQTl7zBjhGd3ZNnXQak,не музыка,высокая,
+A027,6vO89FHNWz9jDxm6tSNrUl,не музыка,высокая,
+A028,5d3cvqpjyat3XEbE7iN1S2,не музыка,высокая,
+A029,05dOwXEMiQSQyBdVi4WrCB,не музыка,высокая,
+A030,4CsnX3J6KHAotUc34du56V,не музыка,высокая,
+A031,3gUP59wRbWXwsevYiNPYhB,не музыка,высокая,
+A032,78Cbmdn65XaKaKnZ67OQqp,не музыка,высокая,
+A033,1O57BWzomyqoNAaoZ8wIn1,не музыка,высокая,
+A034,1rRFlAl3zK7V2AesyQZekW,не музыка,высокая,
+A035,0JdUloeK9xqiorsQPsvugp,песня,высокая,"фортепианная пьеса в жанре anime; The Sound of Rain — название, а не шум"
+A036,7qXqt0NEitDLilLTHzz5Zl,не музыка,высокая,
+A037,0zt0f3Lrkbl4dLIgeTXXAO,не музыка,высокая,
+A038,6s7ix21AKHksitmLQNhgUL,не музыка,высокая,
+A039,5d0E028QDORq2Qm7JdwU0Q,не музыка,высокая,
+A040,62ae1uJPsQIm59fa9MpFnK,не музыка,высокая,
+A041,0Rn0zbpITIL7S77CaSNw6C,не музыка,высокая,
+A042,1vgybxNdBbmFyJE9fIh9bk,не музыка,высокая,
+A043,5S7n2N2GmTCx7Arc4GvSAY,не музыка,высокая,
+A044,52bLd4UewbjeGCfNULYwcr,песня,высокая,"фанк-трек, speechiness 0,70 (правило 8)"
+A045,1OdXCHo8WZF1ZTGeliyYRT,не музыка,высокая,
+A046,3qocIndboos2THBl7JXiDJ,не музыка,высокая,
+A047,5TQgTIBLbpvmK5lVFrRpyT,не музыка,высокая,
+A048,6Hf2tnXowdcOLh5Drk6kYb,песня,высокая,"хардстайл; Pink Noise — название сборника, а не шум"
+A049,4Xh9F5OQyJjN9Gx7IUiL0n,не музыка,высокая,
+A050,3eha4sH06ANKhNiLZr0SSc,не музыка,высокая,

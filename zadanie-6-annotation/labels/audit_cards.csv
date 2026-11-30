@@ -1,0 +1,51 @@
+card,track_id,artists,track_name,album_name,track_genre,duration_min,speechiness,instrumentalness,liveness,stratum
+A001,2D8RTkLjzhCisKhy9z3Apb,Mike Birbiglia,My Girlfriend's Boyfriend,My Girlfriend's Boyfriend,comedy,6.5,0.953,0.0,0.256,исключено правилом 1.1
+A002,1t3p66VlFQpJzK7Sx497uU,Rain Sounds,Ocean,Rain Noise,sleep,1.5,0.33,0.462,0.39,исключено правилом 1.1
+A003,0AFdSFGAm3ELYUJUxDVNbC,White Noise Sleep Sounds;Ambiente;Deep Sleep Meditation,Aeroplane White Noise,Plane Cabin,sleep,2.3,0.0506,0.225,0.11,исключено правилом 1.1
+A004,1h4K8ijEaWX9Z2KGXrfz8T,Mike Epps,Snap Back,Under Rated... Never Faded & X-Rated,comedy,2.1,0.91,0.0,0.288,исключено правилом 1.1
+A005,6Q7D79dXVIywSVJqmP8GMq,Nature Sounds;Nature Sounds Nature Music;BodyHI,Loud Rain,Stress Relief,sleep,1.4,0.0443,0.466,0.959,исключено правилом 1.1
+A006,232JYqcGAakh5zqaMGzSoR,Kyle Kinane,Sodium Erythortbate,Loose in Chicago,comedy,2.9,0.937,0.0,0.816,исключено правилом 1.1
+A007,6kD6phIifemWdUZmmsFP6Q,M. S. Subbulakshmi;T. K. Murthy;V.V.Subramaniam,Sri Venkatesa Suprabhatam,Sri Venkatesa Suprabhatham,classical,20.5,0.766,0.0,0.28,исключено правилом 1.1
+A008,1G2trxNchRnwwcMdsN1Lg8,Lynda Lemay,Les Maudits français,Du coq à lâme,french,3.2,0.826,0.0,0.971,исключено правилом 1.1
+A009,6lecdCQHdy5QzqBAQogAV4,Theo Parrish;Jerrald James,Dan Ryan,Sound Signature Sounds,detroit-techno,8.3,0.0665,0.91,0.125,исключено правилом 1.1
+A010,7iP5BtFcofsOFnkJVelKtH,Joe Zimmerman,Jeff Bezos,Jeff Bezos,comedy,1.4,0.926,2.24e-06,0.698,исключено правилом 1.1
+A011,7tyNbkpB4b2oGjbv3gEbaP,Jay Mohr,Similar Hates,Happy. And A Lot.,comedy,3.7,0.948,0.0,0.375,исключено правилом 1.1
+A012,7nHXb0ce9MuoZg3uUGTGqA,Nature Sounds;Rain Sounds Lab;Rain,Rain Roof,Night Rain,sleep,0.5,0.0443,0.985,0.893,исключено правилом 1.1
+A013,5smj1wS1zgUgdQoBJDlmw1,Ali Siddiq,Kayaking,Damaged Goods,comedy,1.8,0.894,0.0,0.708,исключено правилом 1.1
+A014,1oKRCWklnOb1BT9LQpqZ4i,Robbins Island Music Group,Babbling Creek Sound (No Music),"Naturescapes: Tropical Ocean Surf, Night Time Crickets, Forest Ambience, Water & Rain Sounds & More",sleep,5.4,0.164,0.945,0.794,исключено правилом 1.1
+A015,7ywdgAnrmLch04ifDirOI9,Ocean Waves For Sleep,Waves: Night,Ocean Waves Sounds,sleep,3.3,0.2,0.0,0.607,исключено правилом 1.1
+A016,6AdI9jkf98fzwVVx2Y7Th6,Bert Kreischer,Mexicans in an Elevator,Bert Bert Bert,comedy,10.2,0.931,0.0,0.723,исключено правилом 1.1
+A017,7Ltbq7TM7kIH8cWWAtXyqD,Theo Parrish,Lake Shore Drive,Sound Signature Sounds,detroit-techno,5.2,0.138,0.934,0.209,исключено правилом 1.1
+A018,4UYRevoqxKFugtqrgEN3ed,Andrew Norelli,Youngest Kid (Live),One and a Half Wit,comedy,1.9,0.947,0.0,0.726,исключено правилом 1.1
+A019,1wzsBoKZ37gHPw7LMQaegZ,Andrew Lloyd Webber;Laura Baldwin;Georgina Castle;Victoria Hamilton-Barritt,Unfair,Andrew Lloyd Webber’s “Cinderella”,show-tunes,4.2,0.675,0.0,0.127,исключено правилом 1.1
+A020,5EVDHVJTvfCTqYemafJw2K,Jay Mohr,Tracy Morgan at the Improv,American Treasure,comedy,2.8,0.96,0.0,0.682,исключено правилом 1.1
+A021,3GuwehAIsoBFsYmp6qggO2,Rain Sounds;Natural Rain Sounds for Sleeping;Rain Storm Sample Library,All Night Long Rain,Tuneful Fine Drops of Light Mellow Rainfall,sleep,1.5,0.058,0.987,0.353,исключено правилом 1.1
+A022,6xQD3FwSPXyWgmCwSEGMkh,Mike Birbiglia,I'm Crazy and Gay Cats,Two Drink Mike,comedy,7.3,0.941,0.0,0.918,исключено правилом 1.1
+A023,2zC9YxLVlzlpY6vclTsHgk,Patton Oswalt,Movies and Men and Women and Birth,Talking for Clapping,comedy,3.9,0.94,0.0,0.821,исключено правилом 1.1
+A024,0ltAzeqsd9rcKC8xRbX4jk,Outside Broadcast Recordings,Rain at Breakfast,Rain Sound Recouperation,sleep,3.3,0.0875,0.0682,0.73,исключено правилом 1.1
+A025,2PwG0O0sM2Ps7C2FNVAgYq,Kyle Kinane,Mustard,Loose in Chicago,comedy,2.6,0.95,0.0,0.704,исключено правилом 1.1
+A026,3NhNQTl7zBjhGd3ZNnXQak,Ben Bailey,Something to Fall Back On,Road Rage...and Accidental Ornithology,comedy,2.7,0.921,0.0,0.533,исключено правилом 1.1
+A027,6vO89FHNWz9jDxm6tSNrUl,Stuart Thompson,Xmas Card Photo,Dandy Man,comedy,2.7,0.848,1.59e-05,0.674,исключено правилом 1.1
+A028,5d3cvqpjyat3XEbE7iN1S2,Ocean Waves For Sleep,Fast Water Background,! ! ! ! 300 Sounds of the Ocean ! ! ! !,sleep,1.7,0.0673,0.995,0.121,исключено правилом 1.1
+A029,05dOwXEMiQSQyBdVi4WrCB,Rain Sounds,Coastal Rain,Soft Rain Sleep,sleep,1.3,0.362,0.461,0.349,исключено правилом 1.1
+A030,4CsnX3J6KHAotUc34du56V,Dara O Briain,Irish and Italians (Jfl 2002),"Just for Laughs: The Archives, 46",comedy,2.1,0.945,0.0,0.95,исключено правилом 1.1
+A031,3gUP59wRbWXwsevYiNPYhB,Rain Sounds,Autumn Rain,Rain for Sleep,sleep,1.5,0.156,0.78,0.349,исключено правилом 1.1
+A032,78Cbmdn65XaKaKnZ67OQqp,Chad Daniels,We Got Icees!,Busy Being Awesome,comedy,1.4,0.912,0.0,0.77,исключено правилом 1.1
+A033,1O57BWzomyqoNAaoZ8wIn1,Mike Epps,The New Ike Turner,Under Rated... Never Faded & X-Rated,comedy,1.8,0.913,0.0,0.394,исключено правилом 1.1
+A034,1rRFlAl3zK7V2AesyQZekW,Ocean Waves For Sleep,Waves: Sleepy Babies,Ocean Waves Sounds,sleep,3.2,0.214,0.0,0.701,исключено правилом 1.1
+A035,0JdUloeK9xqiorsQPsvugp,BigRicePiano,The Sound of Rain,The Sound of Rain,anime,4.2,0.083,0.197,0.345,исключено правилом 1.1
+A036,7qXqt0NEitDLilLTHzz5Zl,Chris Hardwick,Dick Poems,Funcomfortable (Deluxe Edition),comedy,1.7,0.924,0.0,0.461,исключено правилом 1.1
+A037,0zt0f3Lrkbl4dLIgeTXXAO,Sleep Sound Library;White Noise Babies;Baby Sleep Sounds,Calming Wave Sounds - ASMR - Loopable With No Fade,Sleep Sound Library,sleep,1.0,0.0743,0.927,0.424,исключено правилом 1.1
+A038,6s7ix21AKHksitmLQNhgUL,Kyle Kinane,Sheep Casing,Loose in Chicago,comedy,13.6,0.944,0.0,0.682,исключено правилом 1.1
+A039,5d0E028QDORq2Qm7JdwU0Q,Weißes Rauschen HD,Baby Schlafhilfe mit Meeresrauschen,Weißer Lärm Baby Schlaf (Meeresrauschen),sleep,3.0,0.0535,0.988,0.861,исключено правилом 1.1
+A040,62ae1uJPsQIm59fa9MpFnK,Meeresrauschen,Meeresrauschen zur Entspannung,"Meeresrauschen zur Entspannung, für Meditation, Yoga und Wellness",sleep,2.1,0.0503,0.993,0.957,исключено правилом 1.1
+A041,0Rn0zbpITIL7S77CaSNw6C,Rachel Feinstein,Only Whores Wear Purple,Only Whores Wear Purple,comedy,4.7,0.875,0.0,0.917,исключено правилом 1.1
+A042,1vgybxNdBbmFyJE9fIh9bk,Mike Epps,Cougar Sex,Under Rated... Never Faded & X-Rated,comedy,2.5,0.904,0.0,0.852,исключено правилом 1.1
+A043,5S7n2N2GmTCx7Arc4GvSAY,Brian Regan,Presidential Stuff,Live from Radio City Music Hall,comedy,0.8,0.929,0.0,0.872,исключено правилом 1.1
+A044,52bLd4UewbjeGCfNULYwcr,Mc Kadu;Dj Victor;MC GP;Mc Paiva ZS;Mc Lekão;Danielzinho Grau,Role Na Sul,Role Na Sul,funk,5.7,0.701,0.0,0.076,исключено правилом 1.1
+A045,1OdXCHo8WZF1ZTGeliyYRT,Greg Warren,Vay-Kay-Shun,Running Out of Time,comedy,2.0,0.933,0.0,0.861,исключено правилом 1.1
+A046,3qocIndboos2THBl7JXiDJ,Kyle Kinane,This Track Is Not Called Something 2 Dance 2,"""I Liked His Old Stuff Better""",comedy,9.7,0.937,0.0,0.873,исключено правилом 1.1
+A047,5TQgTIBLbpvmK5lVFrRpyT,Sleep Baby Sleep;Vacuum Cleaner White Noise;Lullaby Land;Background Appliances;White Noise Appliances,Vacuum with Pure Brown Noise - Loopable with no fade,"Vacuums, Dryers and Washing Machines (Loopable Audio for Insomnia, Meditation, and Restless Children)",sleep,1.1,0.161,0.993,0.424,исключено правилом 1.1
+A048,6Hf2tnXowdcOLh5Drk6kYb,Korsakoff,Daydream,Korsakoff Pres. Pink Noise,happy,5.3,0.0672,0.159,0.14,исключено правилом 1.1
+A049,4Xh9F5OQyJjN9Gx7IUiL0n,Outside Broadcast Recordings,Soggy Afternoon,Rain Sound Recouperation,sleep,3.7,0.0535,0.98,0.898,исключено правилом 1.1
+A050,3eha4sH06ANKhNiLZr0SSc,Katt Williams,Hollywood,Pimp Chronicles Pt.1,comedy,3.3,0.935,0.0,0.89,исключено правилом 1.1

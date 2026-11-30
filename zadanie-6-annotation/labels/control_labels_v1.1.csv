@@ -1,0 +1,61 @@
+card,track_id,label,confidence,comment
+C001,0h467C8iLWdgfW58aj0X0o,версия,средняя,"пометки у трека нет, но альбом Boavista Remixes и в названии имя другого продюсера (правило 2)"
+C002,15SsZje3RFp6tsO6H7TxFd,песня,высокая,
+C003,73CbJykoV6WapWGfTeRzTl,песня,высокая,
+C004,2ufmiGf9zDBGQduFiZxmPs,песня,высокая,
+C005,1uJ2czshFLqimctgvsxfv2,песня,высокая,"From ""фильм"" и указание языка (правило 4)"
+C006,6Xve7pWqzW6CQV8mlXzpBe,песня,высокая,
+C007,2UPlUI44smnD96QsWefqRb,песня,высокая,
+C008,6ho0GyrWZN3mhi9zVRW7xi,песня,высокая,
+C009,2M8edxIZh9RFSdi6d2o8iE,песня,высокая,
+C010,1YuUPfLPOyvB1QYDKam0tc,версия,высокая,Acoustic
+C011,0wOx3pICvsNIwobd0XnUxb,песня,средняя,"speechiness 0,69, но это электронный трек с вокальными сэмплами (правило 8)"
+C012,7u9QRyQahQvFbB7cxziaZy,песня,высокая,"dancehall, speechiness 0,41 (правило 8)"
+C013,17HHXZfRcjs3FTPrt6OlNa,песня,высокая,
+C014,4YIhJmihoXwjtbY4vsV9Nh,песня,высокая,
+C015,6AuY8LkI0USenNbHzX1AVh,песня,высокая,
+C016,1oh2tEnDufWrUSawyywVbI,песня,высокая,ремастер
+C017,22Es2T429VHj7sBNDyd0Ta,песня,средняя,"« - a Canção» — часть названия песни, не пометка переработки"
+C018,1RTNUU0YYocc0YwoLkEMq6,песня,высокая,песня из фильма (правило 4)
+C019,7aKokTj18vNI3FyasytThE,песня,средняя,пометок кавера в карточке нет (правило 7)
+C020,3w4oWqtr5I9TAoArD44YjL,версия,высокая,2021 Mix (правило 2)
+C021,3UE0SXiu1l9IhZrZtCCSDS,песня,средняя,пометок кавера в карточке нет (правило 7)
+C022,5QYnAUA5esDf99x7oYN6tY,песня,высокая,
+C023,6g7ODGl2hox0wNCPA2NB1C,песня,высокая,
+C024,6Y4DU3d27Tt9BuM963xPK9,песня,высокая,
+C025,454hC8Mxtszf6cDlGpIR9A,версия,высокая,Instrumental Re-Edit
+C026,3Tzn8QTNgbCmjd427hxrOy,песня,средняя,"Theme Song, speechiness 0,48 — музыкальная заставка с речитативом (правило 8)"
+C027,7nvzIA270KiNDRWFbDFYtg,песня,высокая,"детская песня, speechiness 0,33"
+C028,4m5oQkl97FW74iVOMFgzHX,песня,высокая,церковная хоровая музыка в жанре sleep (правило 11)
+C029,1lg5FyqnfWZlQbRxmTr7Yb,версия,высокая,Ao Vivo
+C030,1H1T6YC7ZE3cS2J1sAGMlG,песня,высокая,Original Mix (правило 1)
+C031,5IVqIRad9HF0f41fjpZBKa,версия,высокая,Remix
+C032,3qJo0sD5ssJaeHIKAGVObz,не музыка,высокая,"стендап, speechiness 0,95"
+C033,2HSBNb1WTy2mshVgbhCof8,песня,высокая,
+C034,6aWBfxdhhbWGmNf5CHyWsq,песня,средняя,"« - Kızlar» — подзаголовок номера из мюзикла, не пометка переработки"
+C035,5FEXdo7VfzLoXbvMkxPJI9,не музыка,высокая,Baby White Noise Series (правило 10)
+C036,5V6fpVkmbPWppNtq2rqPVe,песня,высокая,"альбом с бонус-треками, не пометка переработки"
+C037,5teAcN3Pznv5ioR61vDyBF,песня,высокая,
+C038,6GPsgyp9Xyqifmu8Sr44ME,песня,высокая,
+C039,5ZnOG96081GKWdYzICCzIu,версия,высокая,Remix
+C040,6IZIvFwOGpJgI3xEdBNjCB,песня,высокая,
+C041,0Ux2fAE65FDoKtjSOwSKia,версия,высокая,En Vivo
+C042,3LP5YM7IMwmffWXPE1VBf1,песня,высокая,колыбельная (правило 11)
+C043,4RVtBlHFKj51Ipvpfv5ER4,песня,высокая,
+C044,5MSz35aYcvSZxUeBHiTCiI,не музыка,высокая,"стендап, speechiness 0,92"
+C045,3ypog0PLdnOEZ4j3NdvFj2,песня,высокая,"рэп, speechiness 0,40"
+C046,4xAxDT9WjA9JXNna6eebuw,песня,высокая,
+C047,4BYYCp48UbtbrOcHpQLg3f,версия,средняя,"セルフカバー — self cover, перезапись своей песни (правило 7); ремастер на это не влияет"
+C048,0EVlhi2DePy8Qfc3suq0to,песня,высокая,
+C049,2mZ7SXzf5mZkohPfDFIUET,песня,высокая,
+C050,3yueohHxyvXlaPQ5tWAUsV,версия,высокая,Vivo en el Palacio; альбом En Vivo
+C051,0JwhT2vTrFK4eFlX5ecTdf,песня,высокая,
+C052,4fn9KNxfaHhvZ8QPImU6q7,версия,высокая,Ao vivo
+C053,5By7Pzgl6TMuVJG168VWzS,песня,высокая,ремастер
+C054,1uIcjyJQCKMaMI6CuFH0ja,песня,высокая,
+C055,38qIDDupYe8XIvMrRynpEt,спорный,низкая,"альбом называется Acoustic, жанр acoustic: по карточке нельзя понять, акустические это версии песен или просто название альбома"
+C056,6lsK7EZVkde4YFRvMp9vJh,песня,высокая,"фанк, speechiness 0,45"
+C057,3jekqoEPFf0Oy5uNHyeTXd,не музыка,высокая,"стендап, speechiness 0,94"
+C058,6ZoPj6DeUFHUyL42c3HjDc,песня,высокая,"народная мелодия, инструментальная"
+C059,03lhvE93Wg4eFhhngIOyH7,песня,высокая,
+C060,1nufXiTCTTAeJfO9hLHvO8,песня,высокая,

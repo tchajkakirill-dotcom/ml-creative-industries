@@ -11,6 +11,7 @@
 | Задание 3. Анализ данных по методологии CRISP-DM | [`zadanie-3-crispdm-wine`](zadanie-3-crispdm-wine/) | Классификация качества вина (Wine Quality) по шести этапам CRISP-DM |
 | Задание 4. Реестр данных и Data Card | [`zadanie-4-data-card`](zadanie-4-data-card/) | Реестр источников, Data Card, схема данных, групповой split и план B для набора Spotify Tracks |
 | Задание 5. Разведочный анализ и проверка качества данных | [`zadanie-5-eda`](zadanie-5-eda/) | EDA набора Spotify Tracks: 8 графиков, проверки качества, proxy-признаки и утечки, Data Card v1.1 |
+| Задание 6. Разметка и подготовка данных | [`zadanie-6-annotation`](zadanie-6-annotation/) | Инструкция разметчика, пилот и контроль согласия, версия набора 1.1 и воспроизводимая предобработка с тестами |
 
 ## Как запустить
 

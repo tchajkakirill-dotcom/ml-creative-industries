@@ -1,0 +1,109 @@
+{
+  "dataset": "Spotify Tracks Dataset (maharshipandya), подготовленная версия",
+  "version": "1.1",
+  "source_url": "https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv",
+  "raw_sha256": "b202fa49909b2d5cef71a04b1d21243cfeb36414535f2ca9272aa646721177bd",
+  "raw_rows": 114000,
+  "steps": [
+    {
+      "step": "нет обязательных полей",
+      "rows": 1
+    },
+    {
+      "step": "технически некорректные значения",
+      "rows": 163
+    },
+    {
+      "step": "полный дубликат строки",
+      "rows": 450
+    },
+    {
+      "step": "повтор track_id в другом жанре (объединён)",
+      "rows": 23808
+    },
+    {
+      "step": "тип записи «не музыка» (правило 1.2)",
+      "rows": 1265
+    }
+  ],
+  "rows": 88313,
+  "record_type_rule": "1.2",
+  "split": {
+    "method": "sha256(соль|основной исполнитель) mod 100",
+    "salt": "spotify-v1",
+    "bounds": "train < 70 <= validation < 85 <= test"
+  },
+  "splits": {
+    "train": {
+      "tracks": 61015,
+      "share": 0.6909,
+      "primary_artists": 12244,
+      "hit_share": 0.2355,
+      "popularity_zero_share": 0.108,
+      "record_type": {
+        "песня": 55493,
+        "версия": 5522
+      }
+    },
+    "validation": {
+      "tracks": 14049,
+      "share": 0.1591,
+      "primary_artists": 2551,
+      "hit_share": 0.2451,
+      "popularity_zero_share": 0.0994,
+      "record_type": {
+        "песня": 12846,
+        "версия": 1203
+      }
+    },
+    "test": {
+      "tracks": 13249,
+      "share": 0.15,
+      "primary_artists": 2607,
+      "hit_share": 0.2525,
+      "popularity_zero_share": 0.1005,
+      "record_type": {
+        "песня": 12019,
+        "версия": 1230
+      }
+    }
+  },
+  "overlaps": {
+    "track_id": {
+      "train-validation": 0,
+      "train-test": 0,
+      "validation-test": 0
+    },
+    "primary_artist": {
+      "train-validation": 0,
+      "train-test": 0,
+      "validation-test": 0
+    },
+    "song": {
+      "train-validation": 0,
+      "train-test": 0,
+      "validation-test": 0
+    }
+  },
+  "co_artists_train_and_test": 1578,
+  "target": "hit = popularity >= 50",
+  "features": [
+    "danceability",
+    "energy",
+    "key",
+    "loudness",
+    "mode",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "time_signature",
+    "explicit",
+    "track_genre"
+  ],
+  "output_file": "spotify_tracks_v1.1.csv",
+  "output_sha256": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50"
+}

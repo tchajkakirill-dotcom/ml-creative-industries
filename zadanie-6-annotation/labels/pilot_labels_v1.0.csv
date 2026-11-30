@@ -1,0 +1,101 @@
+card,track_id,label,confidence,comment
+P001,7g258zuHOqScDh7Z8SMlGu,песня,высокая,
+P002,4wjO2nLDK5uJiYcDV752zU,песня,высокая,
+P003,7KraVMJEnuGllJqzUpruID,песня,высокая,
+P004,1voNki3zm1VcvtLeAJtkGK,версия,высокая,ремикс
+P005,6JygrgxtMOiBWG4QJrDiTB,песня,высокая,
+P006,3RuX68XvRUa4Rg3u8IlyMW,песня,высокая,
+P007,7g6FmZygP9Hiv33Nn1sOOz,песня,средняя,"liveness 0,87 без пометки, альбом — сборник фестиваля (правило 4)"
+P008,7p8K24Ah8YGyZmYIZtwySm,песня,высокая,
+P009,2eZnuULywhhLeWaYPFrJqC,песня,средняя,"Extended Version: в инструкции 1.0 правила нет, решено по аналогии с Radio Edit (та же запись другой длины)"
+P010,5lXX4SAV6HBaVnZ6sUQPNE,песня,высокая,
+P011,3AM6AoxPgPyXKCiCjKe1BM,песня,высокая,
+P012,7JqpAE1F38v9wbpLFaMoqf,песня,высокая,
+P013,53oArBMgf0aHsAwhtC8h6E,песня,высокая,
+P014,4rjA5kJJWbwU1prXCvg6Fk,песня,высокая,
+P015,3uliGwmB52ZA7brgpZMzyH,песня,высокая,
+P016,5esOXdFE06M85EPjSFXBxa,песня,высокая,
+P017,5sPQZv8GaaGrRFLa5dDzRK,песня,высокая,
+P018,0zmrF4iO4zaaJKQ06Yb6GO,версия,высокая,Ao Vivo
+P019,5dCXXvJg4sJBPErwZiWhCW,версия,высокая,bootleg — ремикс
+P020,7HuER5q1a5dJ0uKrfGrMCj,песня,высокая,
+P021,2zLYdZWCfmVLUO2A3JrtB9,песня,высокая,Radio Edit — правило 1
+P022,1sdz3nsrkX4Yo42KLPrmYV,песня,высокая,
+P023,007NMTR9MQrqwCmbjNSjKj,версия,средняя,альбом-трибьют Queen For Babies: кавер (правило 5)
+P024,0CVqHDuz3FXN45aTLzcpq8,песня,средняя,"« - » разделяет название раги и талы, это не пометка версии"
+P025,3JstflFpsQDOjdZaLbevz2,песня,средняя,"пометок нет; возможно, переработка известной песни, но по карточке это не видно (правило 5)"
+P026,1D5NGDRg9CFCIm6WXgjtd8,песня,высокая,
+P027,5j5pCikiSYe36LRGDcPMgk,песня,средняя,"жанр comedy, но speechiness 0,04: юмористическая песня, а не речь"
+P028,1tKE8I7fnY9IOcnVxj9LmT,песня,высокая,
+P029,3Xh4kaQAumTW993ETAdACB,песня,высокая,детская песня
+P030,6Rlb2AtUWFoEBTptUGnYgc,песня,высокая,
+P031,06YQULjJuHlACCU2LYL055,песня,высокая,
+P032,63ZBSZ8zBvfGNK24BLMPAi,песня,высокая,ремастер
+P033,6T4V7p7PtNKRpQTDRbscrs,песня,высокая,
+P034,33NVGT7agcN1ems0OLUlCX,версия,высокая,Remix 97
+P035,5eRnzDRxAbWxIRQnhF1pTj,песня,высокая,"рэп, speechiness 0,35 (правило 6)"
+P036,1KfhNtcONaYPUKpwePw8h5,песня,средняя,"классическое произведение в жанре sleep; ремастер (правила 1, 7)"
+P037,4pXG8Q82L8WvypAm5Wo86y,песня,высокая,
+P038,7ITZgfG40753v3U0lTtAuP,песня,высокая,
+P039,58PsK1TTZn9zZXp4Z1oy49,версия,высокая,ремикс
+P040,0dUbhFM18NyBDDpiktEQLk,песня,высокая,
+P041,4HlVUapocBDBqkPtET2knz,песня,высокая,
+P042,1ozdRCYFVt8Ui0dba1520D,песня,высокая,feat. + ремастер
+P043,13wxPGiXd70Ai2uGsf5EWe,версия,средняя,"пометки в названии нет, но альбом Ao Vivo No Olimpo и liveness 0,88"
+P044,2P43WROXRRBFqSKd2aSc0o,песня,высокая,
+P045,3mlMpmY8oZIBFc39D9zLbh,песня,высокая,ремастер
+P046,5qeIxEG7ugqXcddblbARHV,песня,высокая,
+P047,0SAfziCT0lBo13Q7Rb4kqQ,версия,высокая,Ao Vivo
+P048,1zfL8uS09HrK91GSIsmUYx,версия,высокая,ремикс
+P049,5VvrGaTMaysRLVbkcUfel3,версия,высокая,ремикс
+P050,1uS6ihB7UdIL7ojm1yZv3Z,песня,высокая,детская народная песня
+P051,1f7rOxHBGgpRZFvWptFZCz,песня,высокая,
+P052,5xejoazUbBGIzgzwkxZIe8,песня,высокая,ремастер
+P053,5lLdtaNGsE7fVe3YdJvmF3,песня,высокая,ремастер
+P054,6n4GPNskH2O3n8vm3NbxaT,песня,высокая,ремастер
+P055,6DSnc88NhmqGI1wsqf4DPu,песня,средняя,"liveness 0,82 без пометки — правило 4"
+P056,5ardBAnHzOgVgwbC7lUeoj,спорный,низкая,"sleep, инструментальная, название — топоним; по карточке нельзя понять, эмбиент это или звуки природы; нужно прослушивание"
+P057,5BOGGfhRkPzaHIoXKzD4Bb,версия,низкая,"Happy Version в саундтреке фильма: возможно, равноправный вариант песни из фильма, а не переработка"
+P058,4WPWoCfL1Mr55AB9QoedCT,песня,высокая,
+P059,62tYkoB4YVEWiWMkMfhbxL,спорный,низкая,непонятная пометка Jualan Version
+P060,6VnNCf7lFTaEnjcxHOu4dS,версия,высокая,Ao Vivo
+P061,26gNaGqxzjmIrHsk4ugIc8,песня,высокая,
+P062,3NrMppEmrfhrz9OXaUejp7,песня,высокая,
+P063,1ezumDyWIdzGw4CMIU33dh,песня,высокая,
+P064,434s5Dl0MmJuwu16VemO50,версия,высокая,ремикс
+P065,7u2iDwX4tFm4Rzmq8CeAD1,версия,высокая,ремикс
+P066,4R4YcDD0tFXRfxmvd4jdbX,песня,средняя,"Full Version: правила нет, по аналогии с Radio Edit"
+P067,0CVfovmUv7BnemOyTtOcbL,песня,высокая,
+P068,2Ppd3OUNdrQ4nwBBh3LqKR,версия,средняя,"Re-Edit другого диджея: в инструкции 1.0 нет такой пометки, по смыслу ремикс"
+P069,0084XCqFNqZ5K8DliXVSXh,не музыка,высокая,"стендап, speechiness 0,95"
+P070,00C0DktT4pif6k7pVghYuI,песня,высокая,музыка к фильму (правило 2)
+P071,1AX9rAmnTTqzzaHNjka2u4,версия,высокая,ремикс
+P072,6uGDB28Q5oyYCgP6RigmIj,версия,высокая,Ao Vivo
+P073,6eN1f9KNmiWEhpE2RhQqB5,песня,высокая,
+P074,4aiBJw2AUIIbBzgrhh4uOI,версия,высокая,Orchestra Version — новая аранжировка
+P075,2VDNCRF4ZyiCMMfQmWdogd,песня,высокая,
+P076,4VwPsMcRt1HPVKIdcwY9Uj,песня,высокая,ремастер
+P077,7KBotkRcWIrSUZvs55WU1S,песня,высокая,
+P078,1YMBg7rOjxzbya0fPOYfNX,песня,высокая,
+P079,2RgDiVVZrBDL81IV2AOxPe,песня,высокая,Remasterizado — ремастер
+P080,4kPlQKwtPrnqLgrmmKFSlA,песня,высокая,
+P081,6XhnnT18lPYepY7pRdOkKo,песня,высокая,
+P082,5NkpsRKvSBukdYQtl3WLZW,песня,высокая,
+P083,2Iq6Tyb3llyf5bXYMotApc,песня,высокая,
+P084,3RlySx1cM6J90ObivGvzFg,песня,высокая,
+P085,54UrIc5qQRjX128jcvMKIT,песня,высокая,
+P086,3McI42RdYASgS0jigyagId,версия,высокая,Live at
+P087,076sWQZiNFZq605udzIw8N,песня,средняя,"Single Version: правила нет, по аналогии с Radio Edit"
+P088,091NiGWv2nTM8pnOEXZR6T,песня,высокая,"Sleep — название песни, не шум"
+P089,1iJmr8jaTgrFThewtwrLoF,версия,высокая,ремикс
+P090,1YEqm34aveo0byKXwgcUMx,песня,высокая,
+P091,1zbV7ppGVtMLy5fNxYg1Zf,песня,высокая,
+P092,0hgX8dWS0cm2YUVrhecyg6,песня,высокая,
+P093,2uMtYXoKNHBQBimk5qFhXV,версия,высокая,Live From Santiago
+P094,0XnOw74cs2EEHDyuaMZl25,песня,средняя,длинная инструментальная техно-композиция; пометок нет
+P095,64p6ua7zpf66s62StC2QLv,песня,высокая,
+P096,2YlKMEZSOD7PNktq9HGlvt,песня,средняя,"Rampage Anthem 2018 — подзаголовок трека, не пометка переработки"
+P097,70ks0cpMRoHNJshUWB8hxJ,песня,высокая,
+P098,7ftmaPSD0igSn4xdRz58v6,версия,высокая,Ao Vivo
+P099,0WTN7om3lHG3yYMigwzBxl,песня,высокая,
+P100,3w7oa1Jx7IXrII3B5pB3CK,песня,высокая,
