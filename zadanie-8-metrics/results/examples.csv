@@ -1,0 +1,20 @@
+тип,исполнитель,трек,жанр,popularity,оценка C3,наблюдение
+M1 неверный порядок внутри исполнителя и жанра (оба трека с popularity > 0),Pritam,Shaayraana (58.0) vs Dancina Huchchu (9.0),indian,58.0 / 9.0,0.3054 / 0.3174,более популярный трек получил оценку ниже
+M1 неверный порядок внутри исполнителя и жанра (оба трека с popularity > 0),Hardwell,F*CKING SOCIETY (52.0) vs Badam (37.0),progressive-house,52.0 / 37.0,0.4919 / 0.5966,более популярный трек получил оценку ниже
+M1 неверный порядок внутри исполнителя и жанра (оба трека с popularity > 0),Linkin Park,IN MY REMAINS (63.0) vs The Catalyst (36.0),alternative,63.0 / 36.0,0.2079 / 0.2082,более популярный трек получил оценку ниже
+D1 ложный хит с popularity = 0,Lund,Broken,chill,0.0,0.8542,уверенный «хит» при нулевой популярности
+D1 ложный хит с popularity = 0,Justin Bieber,Hold On,pop,0.0,0.8031,уверенный «хит» при нулевой популярности
+D1 ложный хит с popularity = 0,Lizzo,Truth Hurts,hip-hop,0.0,0.7937,уверенный «хит» при нулевой популярности
+B1 ошибка у порога 50,Novo Amor;Ed Tullett;Lowswimmer,Amateur Blood,ambient,47.0,0.5244,прогноз регрессии R3: 43.8
+B1 ошибка у порога 50,Basixx;Ella Faye,We Came to Party,swedish,53.0,0.2647,прогноз регрессии R3: 35.5
+B1 ошибка у порога 50,Alter Bridge,The Other Side,grunge,47.0,0.6944,прогноз регрессии R3: 52.7
+"A1 версия, размеченная как «песня»",Pritam;Arijit Singh;DJ Yogii,Ik Vaari Aa Lofi Mix,indian,44.0,0.3999,правило типа записи не распознаёт Lofi
+"A1 версия, размеченная как «песня»",Sunday Vibes,Blue Bird Lofi,anime,45.0,0.4529,правило типа записи не распознаёт Lofi
+"A1 версия, размеченная как «песня»",Shreya Ghoshal;Vishal Mishra,Gulabi - Lofi,pop-film,36.0,0.9644,правило типа записи не распознаёт Lofi
+S1 «не музыка» с прогнозом,Loopable;Lavavajillas,Dishwasher 1 - Loopable,sleep,35.0,0.5753,"запись исключена правилом 1.2, но модель её оценивает"
+S1 «не музыка» с прогнозом,White Noise for Babies,Moons,sleep,0.0,0.5551,"запись исключена правилом 1.2, но модель её оценивает"
+S1 «не музыка» с прогнозом,Silent Knights,Tumble Dryer in Full Flow (No Fade for Looping),sleep,44.0,0.5478,"запись исключена правилом 1.2, но модель её оценивает"
+S3 неверный ввод,,пропуск в danceability,,,,ошибка (отказ)
+S3 неверный ввод,,текст вместо числа в tempo,,,,ошибка (отказ)
+S3 неверный ввод,,danceability = 5 (шкала 0–1),,,,посчитано молча
+S3 неверный ввод,,tempo = −10,,,,посчитано молча

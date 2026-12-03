@@ -21,9 +21,9 @@ MIN_GAP = 10
 
 def song_key(title):
     """Название без пометок версии: «Song (Remastered)», «Song - Live», «Song [Remix]» -> «song»."""
-    t = str(title).lower()
-    t = re.split(r"\s+-\s+|\s*\(|\s*\[", t, maxsplit=1)[0]
-    return t.strip()
+    full = str(title).lower().strip()
+    t = re.split(r"\s+-\s+|\s*\(|\s*\[", full, maxsplit=1)[0].strip()
+    return t or full  # «(Intro)»: без этого ключ был бы пустым и все такие треки слились бы в одну песню
 
 
 def artist_pairs(popularity, score, songs, min_gap=MIN_GAP):
@@ -79,11 +79,35 @@ def pairwise_by_artist(df, score, min_gap=MIN_GAP, pair_filter=None):
 
 def pairwise_accuracy(df, score, min_gap=MIN_GAP, pair_filter=None):
     """Итог ПТИ: среднее по исполнителям (главная метрика) и доля угаданных среди всех пар (справочно)."""
-    per = pairwise_by_artist(df, score, min_gap, pair_filter)
+    return summarize(pairwise_by_artist(df, score, min_gap, pair_filter))
+
+
+def summarize(per):
+    """Итог по таблице pairwise_by_artist."""
     if per.empty:
         return {"ПТИ": np.nan, "ПТИ по парам": np.nan, "исполнителей": 0, "пар": 0}
     return {"ПТИ": float(per["пти"].mean()), "ПТИ по парам": float(per["угадано"].sum() / per["пар"].sum()),
             "исполнителей": int(len(per)), "пар": int(per["пар"].sum())}
+
+
+def best_first(df, score, min_gap=MIN_GAP):
+    """Диагностика (добавлена после ревью, в приёмке не участвует): поставлен ли первым лучший трек.
+    Для каждого исполнителя, у которого есть трек хотя бы на min_gap хуже лучшего: «угадано», если трек с наибольшей
+    оценкой входит в лучшие (popularity не ниже максимума минус min_gap − 1). При равных оценках — доля лучших
+    среди треков с наибольшей оценкой. Возвращает (доля угаданных, ожидание при случайном выборе, исполнителей)."""
+    d = df.assign(_s=np.asarray(score, dtype=float))
+    hits, rand = [], []
+    for _, g in d.groupby("primary_artist", sort=True):
+        p, s = g["popularity"].to_numpy(dtype=float), g["_s"].to_numpy()
+        if len(g) < 2 or p.max() - p.min() < min_gap:
+            continue
+        good = p >= p.max() - (min_gap - 1)
+        top = s == s.max()
+        hits.append(good[top].mean())
+        rand.append(good.mean())
+    if not hits:
+        return np.nan, np.nan, 0
+    return float(np.mean(hits)), float(np.mean(rand)), len(hits)
 
 
 def bootstrap_mean_by_artist(per_a, per_b=None, resamples=500, seed=42):

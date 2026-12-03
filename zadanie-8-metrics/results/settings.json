@@ -1,0 +1,42 @@
+{
+  "spec": "metric_spec.md (закоммичена до расчёта)",
+  "main_metric": "ПТИ — попарная точность внутри исполнителя, среднее по исполнителям",
+  "min_gap": 10,
+  "alpha_threshold_pti": 0.6,
+  "guard_same_genre_pti": 0.55,
+  "guard_roc_auc_max_drop": 0.01,
+  "baseline_settings_hash": "256601d4ad31",
+  "main_models": [
+    "C3 логистическая регрессия: аудио + жанр",
+    "R3 гребневая регрессия: аудио + жанр"
+  ],
+  "bootstrap": {
+    "resamples": 500,
+    "seed": 42,
+    "unit": "основной исполнитель"
+  },
+  "genre_groups_by_train_hit_share": {
+    "редкие хиты": [
+      0,
+      0.1
+    ],
+    "средние": [
+      0.1,
+      0.5
+    ],
+    "частые хиты": [
+      0.5,
+      1.01
+    ]
+  },
+  "small_segment": "треков < 300, или хитов < 30, или исполнителей < 30",
+  "within_genre_auc_min_class": 10,
+  "genre_signs_min_tracks": 200,
+  "genre_signs_min_abs_rho": 0.1,
+  "examples_per_type": 3,
+  "data_sha256": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50",
+  "train_rows": 61015,
+  "validation_rows": 14049,
+  "threshold_c3": 0.3915,
+  "params_hash": "3466b59ad0d7"
+}

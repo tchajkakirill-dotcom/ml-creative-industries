@@ -38,6 +38,21 @@ class ManualExample(unittest.TestCase):
         self.assertEqual(m.song_key("Song (Remastered 2011)"), "song")
         self.assertEqual(m.song_key("Song [Remix]"), "song")
         self.assertEqual(m.song_key("Song-Bird"), "song-bird")  # дефис внутри названия — не пометка версии
+        self.assertEqual(m.song_key("(Intro)"), "(intro)")       # ключ не бывает пустым
+
+    def test_gap_exactly_10_counts_and_9_does_not(self):
+        df = pd.DataFrame({"primary_artist": ["x"] * 3, "track_name": ["a", "b", "c"], "popularity": [50, 40, 41]})
+        res = m.pairwise_accuracy(df, np.array([0.9, 0.1, 0.2]))
+        self.assertEqual(res["пар"], 1)  # a–b: разница 10 — считается; a–c: 9 и b–c: 1 — нет
+
+    def test_best_first(self):
+        df = pd.DataFrame({"primary_artist": ["x"] * 3 + ["y"] * 2, "track_name": list("abcde"),
+                           "popularity": [70, 65, 20, 30, 31]})
+        # x: лучшие a и b (≥ 61), модель первым ставит b — угадано; y: разница 1, исполнитель не считается
+        hit, rand, n = m.best_first(df, np.array([0.1, 0.9, 0.5, 0.3, 0.2]))
+        self.assertEqual((hit, n), (1.0, 1))
+        self.assertAlmostEqual(rand, 2 / 3)
+
 
     def test_artist_1(self):
         per = m.pairwise_by_artist(self.df, self.score).set_index("исполнитель")
