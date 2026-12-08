@@ -1,0 +1,56 @@
+{
+  "experiment": "E01",
+  "hypothesis": "H1 из zadanie-8-metrics/hypothesis.md",
+  "baseline": "C3: LogisticRegression на 14 аудиопризнаках (StandardScaler) + one-hot жанра",
+  "candidate": "C3 + произведения 10 стандартизованных непрерывных аудиопризнаков на one-hot жанра",
+  "changed_factor": "признаки: блок взаимодействий «аудио × жанр»",
+  "interaction_features": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms"
+  ],
+  "not_interacted": [
+    "key",
+    "mode",
+    "time_signature",
+    "explicit"
+  ],
+  "data_version": "1.1",
+  "selection_split": "validation",
+  "final_split": "test — в E01 не открывается",
+  "logistic_regression": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000
+  },
+  "threshold_rule": "порог по train: доля предсказанных хитов на train = доле хитов на train",
+  "main_metric": "ПТИ на парах одного жанра (metric_spec.md задания 8)",
+  "min_gap": 10,
+  "min_gain": 0.03,
+  "guards": {
+    "ПТИ на всех парах": 0.541,
+    "ROC-AUC": 0.782,
+    "precision": 0.518
+  },
+  "bootstrap": {
+    "resamples": 500,
+    "seed": 42,
+    "unit": "основной исполнитель"
+  },
+  "decision_rule": "не сошлась за max_iter -> проверить дополнительно; H1 подтверждена -> включить; иначе -> не включать",
+  "small_genre_train_tracks": 300,
+  "examples_per_group": 3,
+  "data_sha256": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50",
+  "baseline_settings_hash": "256601d4ad31",
+  "train_rows": 61015,
+  "validation_rows": 14049,
+  "train_genres": 113,
+  "params_hash": "011bda959ede"
+}

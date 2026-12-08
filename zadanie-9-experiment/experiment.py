@@ -79,7 +79,7 @@ class GenreInteractions(BaseEstimator, TransformerMixin):
 
     def fit(self, X, y=None):
         self.scaler_ = StandardScaler().fit(X[self.features])
-        self.genres_ = np.array(sorted(X[self.genre].unique()), dtype=object)  # тот же порядок, что у OneHotEncoder
+        self.genres_ = np.array(sorted(X[self.genre].unique()), dtype=object)  # отсортированы для searchsorted
         return self
 
     def transform(self, X):
@@ -120,8 +120,10 @@ def fit(pipe, train):
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter("always", ConvergenceWarning)
         pipe.fit(train[model_columns()], train["hit"])
-    converged = not any(issubclass(w.category, ConvergenceWarning) for w in caught)
-    return pipe, {"сошлась": converged, "итераций": int(pipe[-1].n_iter_[0]),
+    n_iter = int(pipe[-1].n_iter_[0])
+    converged = (not any(issubclass(w.category, ConvergenceWarning) for w in caught)
+                 and n_iter < b.SETTINGS["logistic_regression"]["max_iter"])
+    return pipe, {"сошлась": converged, "итераций": n_iter,
                   "признаков": int(pipe[-1].coef_.shape[1])}
 
 
@@ -269,8 +271,8 @@ def same_genre_pairs(valid, s_b, s_c):
             "популярнее: трек": top["track_name"], "популярнее: track_id": top["track_id"],
             "популярнее: popularity": top["popularity"], "менее популярный: трек": low["track_name"],
             "менее популярный: popularity": low["popularity"],
-            "оценки baseline (популярнее / менее)": [f"{x:.4f} / {y:.4f}" for x, y in zip(top["_b"], low["_b"])],
-            "оценки кандидата (популярнее / менее)": [f"{x:.4f} / {y:.4f}" for x, y in zip(top["_c"], low["_c"])],
+            "оценки baseline (популярнее / менее)": [f"{x:.5f} / {y:.5f}" for x, y in zip(top["_b"], low["_b"])],
+            "оценки кандидата (популярнее / менее)": [f"{x:.5f} / {y:.5f}" for x, y in zip(top["_c"], low["_c"])],
             "baseline угадал": res("_b"), "кандидат угадал": res("_c")}))
     return pd.concat(parts, ignore_index=True)
 
@@ -283,9 +285,50 @@ def pair_changes(pairs):
               ("ничья хотя бы у одной модели", (pairs["baseline угадал"] == 0.5) | (pairs["кандидат угадал"] == 0.5))]
     counts = pd.DataFrame([(name, int(mask.sum())) for name, mask in groups], columns=["группа пар", "пар"])
     n = SETTINGS["examples_per_group"]
-    examples = pd.concat([pairs[mask].sort_values(["популярнее: track_id", "менее популярный: трек"]).head(n).assign(
-        **{"группа": name}) for name, mask in groups[:4]], ignore_index=True)
+    # первые по track_id, не больше одной пары на исполнителя (иначе все примеры — пары одного и того же трека;
+    # ограничение добавлено после первого запуска, см. experiment_log.md)
+    examples = pd.concat([pairs[mask].sort_values(["популярнее: track_id", "менее популярный: трек"])
+                          .drop_duplicates("исполнитель").head(n).assign(**{"группа": name})
+                          for name, mask in groups[:4]], ignore_index=True)
     return counts, examples
+
+
+# ---------------- Диагностика после запуска (не было в плане, на решение не влияет) ----------------
+def cross_artist_same_genre(df, score, min_gap=m.MIN_GAP):
+    """Доля угаданных пар треков разных основных исполнителей одного жанра (разница popularity ≥ min_gap).
+    Ничья — 0,5. Считается по всем парам сразу. Возвращает (доля, число пар)."""
+    correct, total = 0.0, 0
+    for _, g in df.assign(_s=np.asarray(score, dtype=float)).groupby("track_genre", sort=True):
+        p, s = g["popularity"].to_numpy(dtype=float), g["_s"].to_numpy()
+        art = g["primary_artist"].to_numpy(dtype=object)
+        i, j = np.triu_indices(len(g), 1)
+        keep = (np.abs(p[i] - p[j]) >= min_gap) & (art[i] != art[j])
+        i, j = i[keep], j[keep]
+        hi, lo = np.where(p[i] > p[j], i, j), np.where(p[i] > p[j], j, i)
+        correct += float((s[hi] > s[lo]).sum() + 0.5 * (s[hi] == s[lo]).sum())
+        total += len(i)
+    return correct / total, total
+
+
+def posthoc_table(train, valid, scores):
+    """Где у кандидата прирост: внутри исполнителя или между исполнителями, на train и на validation.
+    На train оценки получены на тех же данных, на которых модель обучалась, поэтому там они завышены."""
+    rows = []
+    for split, df in (("train", train), ("validation", valid)):
+        s_b, s_c = scores[split]
+        rb = m.summarize(m.pairwise_by_artist(df, s_b, pair_filter="same_genre"))
+        rc = m.summarize(m.pairwise_by_artist(df, s_c, pair_filter="same_genre"))
+        xb, n = cross_artist_same_genre(df, s_b)
+        xc, _ = cross_artist_same_genre(df, s_c)
+        rows += [
+            {"выборка": split, "пары одного жанра": "один исполнитель, ПТИ (среднее по исполнителям)",
+             BASE: rb["ПТИ"], CAND: rc["ПТИ"], "разница": rc["ПТИ"] - rb["ПТИ"], "пар": rb["пар"]},
+            {"выборка": split, "пары одного жанра": "один исполнитель, доля по всем парам",
+             BASE: rb["ПТИ по парам"], CAND: rc["ПТИ по парам"], "разница": rc["ПТИ по парам"] - rb["ПТИ по парам"],
+             "пар": rb["пар"]},
+            {"выборка": split, "пары одного жанра": "разные исполнители, доля по всем парам",
+             BASE: xb, CAND: xc, "разница": xc - xb, "пар": n}]
+    return pd.DataFrame(rows)
 
 
 def error_types(train, valid, pairs, pred_b, pred_c, nm_scores, thr_b, thr_c):
@@ -350,6 +393,10 @@ def run(results_dir=RESULTS):
     nm_scores = (scores_of(pipe_b, nm), scores_of(pipe_c, nm))
     save(error_types(train, valid, pairs, pred_b, pred_c, nm_scores, thr_b, thr_c), "error_types.csv")
 
+    posthoc = posthoc_table(train, valid, {"train": (scores_of(pipe_b, train), scores_of(pipe_c, train)),
+                                           "validation": (s_b, s_c)})
+    save(posthoc.round(4), "posthoc_diagnostics.csv")
+
     cols = ["track_id", "artists", "track_name", "track_genre", "popularity", "hit"]
     save(valid[cols].assign(score=np.round(s_b, 4), pred=pred_b), "validation_baseline.csv")
     save(valid[cols].assign(score=np.round(s_c, 4), pred=pred_c), "validation_candidate.csv")
@@ -367,13 +414,13 @@ def run(results_dir=RESULTS):
             "ПТИ выросла": int((g_ok["разница ПТИ"] > 0).sum()),
             "ПТИ упала": int((g_ok["разница ПТИ"] < 0).sum()),
             "без изменений": int((g_ok["разница ПТИ"] == 0).sum()),
-            "медиана разницы": float(g_ok["разница ПТИ"].median()),
+            "медиана разницы": round(float(g_ok["разница ПТИ"].median()), 4),
             f"медиана разницы в жанрах, где в train < {SETTINGS['small_genre_train_tracks']} треков":
-                float(g_ok.loc[small, "разница ПТИ"].median()) if small.any() else None,
+                round(float(g_ok.loc[small, "разница ПТИ"].median()), 4) if small.any() else None,
             "жанров с ROC-AUC внутри жанра < 0,5": {
                 BASE: int((genres[f"ROC-AUC {BASE}"] < 0.5).sum()), CAND: int((genres[f"ROC-AUC {CAND}"] < 0.5).sum())},
             "медиана ROC-AUC внутри жанра": {
-                BASE: float(genres[f"ROC-AUC {BASE}"].median()), CAND: float(genres[f"ROC-AUC {CAND}"].median())},
+                BASE: round(float(genres[f"ROC-AUC {BASE}"].median()), 4), CAND: round(float(genres[f"ROC-AUC {CAND}"].median()), 4)},
         },
         "контрольные хеши оценок validation": {BASE: array_hash(s_b), CAND: array_hash(s_c)},
     }
@@ -409,6 +456,8 @@ def run(results_dir=RESULTS):
     print()
     print(json.dumps(summary["по жанрам (ПТИ на парах внутри жанра)"], ensure_ascii=False, indent=1,
                      default=lambda x: round(float(x), 4)))
+    print("\nДиагностика после запуска (на решение не влияет):")
+    print(posthoc.round(4).to_string(index=False))
     print("\nХеш настроек:", settings["params_hash"])
     return summary
 

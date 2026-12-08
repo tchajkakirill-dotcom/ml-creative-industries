@@ -1,0 +1,13 @@
+исполнитель,жанр,популярнее: трек,популярнее: track_id,популярнее: popularity,менее популярный: трек,менее популярный: popularity,оценки baseline (популярнее / менее),оценки кандидата (популярнее / менее),baseline угадал,кандидат угадал,группа
+Pritam,indian,Shaayraana,0072MKNpMeJNx8aRfTNfQW,58.0,9XM Smashup #888 by DJ Aqeel Ali,43.0,0.30543 / 0.32265,0.39329 / 0.28800,0.0,1.0,"исправлено: baseline ошибся, кандидат угадал"
+Hardwell,progressive-house,F*CKING SOCIETY,00CsDW3I9XueUvaXnAvGMm,52.0,Summer Air,41.0,0.49191 / 0.55044,0.59015 / 0.39479,0.0,1.0,"исправлено: baseline ошибся, кандидат угадал"
+Linkin Park,alternative,IN MY REMAINS,00KfIFi2TpAaQGPbRbFbKJ,63.0,Iridescent,42.0,0.20785 / 0.20787,0.34197 / 0.29147,0.0,1.0,"исправлено: baseline ошибся, кандидат угадал"
+Pritam,indian,Shaayraana,0072MKNpMeJNx8aRfTNfQW,58.0,Fikar Not,47.0,0.30543 / 0.29426,0.39329 / 0.52779,1.0,0.0,"испорчено: baseline угадал, кандидат ошибся"
+Hans Zimmer,german,Final Ascent - Single Edit / From ''No Time To Die'' Soundtrack,00NXXGqY8X8nkHZgxGEEJP,35.0,Ashes To Ashes,16.0,0.17013 / 0.14003,0.44942 / 0.49989,1.0,0.0,"испорчено: baseline угадал, кандидат ошибся"
+Dua Lipa,dance,Break My Heart,017PF4Q3l4DBUiWoXk4OWT,78.0,Kiss and Make Up,59.0,0.23610 / 0.23044,0.23486 / 0.25436,1.0,0.0,"испорчено: baseline угадал, кандидат ошибся"
+Pritam,indian,Shaayraana,0072MKNpMeJNx8aRfTNfQW,58.0,Afghan Jalebi (Ya Baba),48.0,0.30543 / 0.30172,0.39329 / 0.34386,1.0,1.0,не изменилось: оба угадали
+Linkin Park,alternative,IN MY REMAINS,00KfIFi2TpAaQGPbRbFbKJ,63.0,Waiting for the End,42.0,0.20785 / 0.15950,0.34197 / 0.24874,1.0,1.0,не изменилось: оба угадали
+Hans Zimmer,german,Final Ascent - Single Edit / From ''No Time To Die'' Soundtrack,00NXXGqY8X8nkHZgxGEEJP,35.0,"""Gladiator"" - Music From The Motion Picture: Now We Are Free",16.0,0.17013 / 0.08054,0.44942 / 0.08423,1.0,1.0,не изменилось: оба угадали
+Pritam,indian,Shaayraana,0072MKNpMeJNx8aRfTNfQW,58.0,Abcd -Yaariyan,47.0,0.30543 / 0.36086,0.39329 / 0.40344,0.0,0.0,не изменилось: оба ошиблись
+Hardwell,progressive-house,F*CKING SOCIETY,00CsDW3I9XueUvaXnAvGMm,52.0,Badam,37.0,0.49191 / 0.59662,0.59015 / 0.77213,0.0,0.0,не изменилось: оба ошиблись
+Linkin Park,alternative,IN MY REMAINS,00KfIFi2TpAaQGPbRbFbKJ,63.0,The Catalyst,36.0,0.20785 / 0.20817,0.34197 / 0.44802,0.0,0.0,не изменилось: оба ошиблись

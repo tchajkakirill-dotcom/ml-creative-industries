@@ -1,6 +1,6 @@
 """Проверки эксперимента.  Запуск из папки задания:  python -m unittest discover -s tests -v
 Toy — на маленьких придуманных данных; OnValidation — на настоящих данных, только baseline;
-Reproducibility — два полных запуска эксперимента (несколько минут)."""
+Reproducibility — два полных запуска эксперимента (около полутора минут)."""
 import filecmp
 import os
 import sys
@@ -55,6 +55,13 @@ class Toy(unittest.TestCase):
         self.assertEqual(xc.shape[1], n_base + len(e.SETTINGS["interaction_features"]) * 3)
         np.testing.assert_array_equal(xc[:, :n_base], xb)
 
+    def test_cross_artist_pairs_by_hand(self):
+        # rock: A 50, A 30, B 10 -> пары разных исполнителей: A50–B10 (угадана), A30–B10 (нет); A50–A30 не считается
+        # jazz: C 40, D 35 -> разница 5 < 10, пары нет
+        df = pd.DataFrame({"track_genre": ["rock"] * 3 + ["jazz"] * 2, "primary_artist": ["A", "A", "B", "C", "D"],
+                           "popularity": [50, 30, 10, 40, 35]})
+        self.assertEqual(e.cross_artist_same_genre(df, [0.9, 0.1, 0.5, 0.3, 0.7]), (0.5, 2))
+
     def overall(self, gain=0.04, lo=0.01, pti_all=0.56, auc=0.79, prec=0.52):
         return pd.DataFrame([
             {"показатель": "ПТИ на парах одного жанра", e.CAND: 0.536 + gain, "разница": gain, "нижняя 2.5 %": lo},
@@ -65,6 +72,7 @@ class Toy(unittest.TestCase):
     def test_decision_rule(self):
         ok = {"сошлась": True}
         self.assertEqual(e.verdict(self.overall(), ok)[2], "включить")
+        self.assertEqual(e.verdict(self.overall(gain=0.03), ok)[2], "включить")  # граница: «не меньше 0,03»
         self.assertEqual(e.verdict(self.overall(gain=0.029), ok)[2], "не включать")
         self.assertEqual(e.verdict(self.overall(lo=0.0), ok)[2], "не включать")
         self.assertEqual(e.verdict(self.overall(auc=0.781), ok)[2], "не включать")
