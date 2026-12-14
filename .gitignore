@@ -3,3 +3,4 @@ split_assignment.csv
 .ipynb_checkpoints/
 __pycache__/
 zadanie-6-annotation/data/
+logs/

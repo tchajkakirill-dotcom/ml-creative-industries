@@ -1,0 +1,46 @@
+Проверка README в отдельном запуске: чистая копия репозитория без папки данных (zadanie-6-annotation/data), пустое окружение Python без пакетов. Команды из корня репозитория.
+PS> python -m venv --without-pip ..\clean-env
+PS> $env:PATH = "$(Resolve-Path ..\clean-env\Scripts);$env:PATH"
+PS> python --version
+Python 3.12.10
+PS> python -c "import importlib.util as u; print(u.find_spec('pandas'), u.find_spec('sklearn'))"
+None None
+PS> cd zadanie-11-module
+PS> python -m unittest discover -s tests -v   (показаны только две последние строки вывода)
+Ran 36 tests in 4.370s
+OK (skipped=2)
+PS> python run_cases.py
+случаев: 51, совпало с ожиданием: 51
+PS> python -m ranker.server --port 8765   (в отдельном окне)
+--- второе окно PowerShell, та же папка zadanie-11-module ---
+PS> $tracks = Import-Csv examples\tracks_example.csv
+PS> $body = @{features_source='in_dataset'; tracks=@($tracks)} | ConvertTo-Json -Depth 5
+PS> $bytes = [Text.Encoding]::UTF8.GetBytes($body)
+PS> $r = Invoke-RestMethod -Uri 'http://127.0.0.1:8765/rank' -Method Post -ContentType 'application/json; charset=utf-8' -Body $bytes
+PS> $r.status
+ok
+PS> $r.results | Format-Table row_id, track_genre, track_name, score, rank_in_genre, version_of_row
+
+row_id track_genre track_name                 score rank_in_genre version_of_row
+------ ----------- ----------                 ----- ------------- --------------
+     4 hardcore    Switchez                0,303961             1
+     3 hardcore    No More ?'s             0,303007             2
+     2 hardcore    It's On                 0,282517             3
+     5 hardcore    Eazy-Duz-It             0,261014             4
+     6 hardcore    Boyz-N-The-Hood          0,22752             5
+     1 hardcore    Boyz-N-The-Hood - Remix 0,270028               6
+     7 funk        Real Muthaphuckkin G's  0,132193
+(в таблице нет полей request_id, mode, config_version, model, counts, rejected, warnings, notice, human_decision_required и полей карточки artists, record_type, genre_known, potential_hit, genre_hit_rate, notes)
+PS> Invoke-RestMethod -Uri 'http://127.0.0.1:8765/rank' -Method Post -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes('{"features_source":"in_dataset","tracks":[]}'))
+HTTP 400: { "status": "invalid_request", "error": "empty_tracks", "message": "список tracks пустой" }
+PS> Get-Content logs\requests.jsonl   (журнал сервера после двух запросов)
+{"time": "2026-12-14T17:57:11+00:00", "http_status": 200, "status": "ok", "input_sha256": "6fc3b5aabdad504f9af618bfe409145ac6cc7aee75ad05e8ec57288ece667113", "request_id": "2bc4073bf0fe", "mode": "pilot", "model": {"name": "C3", "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)", "model_version": "1.0", "data_version": "1.1", "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"}, "counts": {"received": 7, "accepted": 7, "rejected": 0}, "rejected_reasons": {}, "features_source": "in_dataset"}
+{"time": "2026-12-14T17:57:11+00:00", "http_status": 400, "status": "invalid_request", "input_sha256": "cbda228ef647384f8cf4f16f8cb63d5cc8271c46c6808eb5b3238e14304e46b9", "error": "empty_tracks", "features_source": "in_dataset"}
+--- вывод сервера (после остановки) ---
+модель: ready
+слушаю http://127.0.0.1:8765  (POST /rank, POST /feedback, GET /health). Ctrl+C — стоп
+GET /health -> 200
+POST /rank -> 200
+POST /rank -> 400
+PS> python -m ranker.cli examples\tracks_example_excel.csv --source in_dataset --no-log   (из ответа показаны только status и score)
+status: ok; score: 0,303961; 0,303007; 0,282517; 0,261014; 0,22752; 0,270028; 0,132193

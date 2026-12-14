@@ -1,0 +1,8 @@
+{
+ "validation_tracks": 14049,
+ "max_abs_diff_vs_sklearn": 3.3306690738754696e-16,
+ "max_abs_diff_vs_task7_rounded_4": 0.0,
+ "threshold_exact": 0.3914823249647304,
+ "genres": 113,
+ "train_tracks": 61015
+}

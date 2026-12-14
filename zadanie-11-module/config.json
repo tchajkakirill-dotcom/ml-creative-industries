@@ -1,0 +1,14 @@
+{
+ "config_version": "1.0",
+ "host": "127.0.0.1",
+ "port": 8765,
+ "mode": "pilot",
+ "max_tracks": 500,
+ "max_body_bytes": 1000000,
+ "max_text_chars": 300,
+ "model_file": "model/model.json",
+ "fallback_file": "model/genre_rates.json",
+ "expected_model_version": "1.0",
+ "log_file": "logs/requests.jsonl",
+ "feedback_file": "logs/feedback.jsonl"
+}
