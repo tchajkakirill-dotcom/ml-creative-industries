@@ -1,0 +1,12 @@
+$ python -m alpha.client rank мои_треки.csv --source in_dataset
+request_id 2724f2c1b3ef
+  status ok, outcome ranked: порядок посчитан моделью C3
+  стр  трек                         жанр (источник)           score  хит  место   доля хитов жанра
+    4  Switchez                     hardcore (input)         0.3040  нет  1       0.2533
+    3  No More ?'s                  hardcore (input)         0.3030  нет  2       0.2533
+    2  It's On                      hardcore (input)         0.2825  нет  3       0.2533
+    5  Eazy-Duz-It                  hardcore (input)         0.2610  нет  4       0.2533
+    6  Boyz-N-The-Hood              hardcore (input)         0.2275  нет  5       0.2533
+    1  Boyz-N-The-Hood - Remix      hardcore (input)         0.2700  нет  верс.6  0.2533
+    7  Real Muthaphuckkin G's       funk (input)             0.1322  нет  —       0.1725
+  дальше: выберите трек и отправьте выбор через /feedback (action select)

@@ -1,0 +1,12 @@
+$ python -m alpha.client rank мои_треки.csv --source in_dataset
+request_id 4e644ac96a6b
+  status fallback, outcome fallback: модель недоступна, работает резерв: порядка нет, показана доля хитов жанра по train
+  стр  трек                         жанр (источник)           score  хит  место   доля хитов жанра
+    1  Boyz-N-The-Hood - Remix      hardcore (input)              —  —    —       0.2533
+    2  It's On                      hardcore (input)              —  —    —       0.2533
+    3  No More ?'s                  hardcore (input)              —  —    —       0.2533
+    4  Switchez                     hardcore (input)              —  —    —       0.2533
+    5  Eazy-Duz-It                  hardcore (input)              —  —    —       0.2533
+    6  Boyz-N-The-Hood              hardcore (input)              —  —    —       0.2533
+    7  Real Muthaphuckkin G's       funk (input)                  —  —    —       0.1725
+  дальше: трек всё равно можно выбрать через /feedback; порядок появится, когда модель снова загрузится

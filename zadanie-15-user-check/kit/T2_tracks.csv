@@ -1,0 +1,4 @@
+artists,track_name,album_name,track_genre,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms,time_signature,explicit
+Lund,Broken,Broken,chill,0.83,0.583,0,-2.052,1,0.0412,0.0563,0.0005,0.109,0.146,134.0,200672,4,True
+Linkin Park,IN MY REMAINS,LIVING THINGS,phonk,0.553,0.907,9,-5.623,0,0.0484,0.00401,0.0,0.266,0.451,100.967,200693,4,False
+White Noise for Babies,Soft White Noise,Thinned Phaser,sleep,0.205,0.005,6,-35.515,0,0.0944,0.988,0.941,0.128,0.0328,131.405,154010,4,False

@@ -2,9 +2,11 @@
 
 Документы относятся к alpha из [задания 13](../zadanie-13-alpha/): модель C3 1.0, словарь жанров 1.0, правило «тип записи» 1.2, резерв C1, пробный режим. Код alpha и модуля задания 12 здесь не менялся. В этой папке описание системы, проверка её ограничений и тесты мер.
 
+После пользовательской проверки в [задании 15](../zadanie-15-user-check/) паспорт, реестр рисков и `mitigations.md` дополнены (новый риск RK16, обновлены RK1, RK2, RK5, RK7). Проверки и тесты этой папки не менялись.
+
 | Что сдаётся | Где |
 |---|---|
-| Model Card v1 | [model_card.md](model_card.md) |
+| Model Card v1.1 (дополнена после задания 15) | [model_card.md](model_card.md) |
 | Реестр рисков | [risk_register.md](risk_register.md) |
 | Примеры ограничений | [failure_examples.md](failure_examples.md), результат проверки — [results/limitation_examples.json](results/limitation_examples.json) |
 | Принятые меры и открытые риски | [mitigations.md](mitigations.md) |
