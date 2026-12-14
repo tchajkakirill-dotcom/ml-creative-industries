@@ -1,0 +1,24 @@
+{
+ "before": {
+  "model/model.json": "77c6a224fd06cf6dda2d19a01155ed1de1bc3413be6d466b2f972b41c4310087",
+  "model/genre_rates.json": "9fd9d9d1d9adf4fb67ad1c21b2f6805dc6d8f4d4d73d80c9f0f1e55930bcb044",
+  "knowledge/genre_lexicon_1.0.json": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+  "zadanie-6-annotation/data/spotify_tracks_v1.1.csv": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50"
+ },
+ "after": {
+  "model/model.json": "77c6a224fd06cf6dda2d19a01155ed1de1bc3413be6d466b2f972b41c4310087",
+  "model/genre_rates.json": "9fd9d9d1d9adf4fb67ad1c21b2f6805dc6d8f4d4d73d80c9f0f1e55930bcb044",
+  "knowledge/genre_lexicon_1.0.json": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+  "zadanie-6-annotation/data/spotify_tracks_v1.1.csv": "64a3255fec0d7c2bc923358ffdafd1be6ed886c285e5359ed95d1437b0777e50"
+ },
+ "unchanged": true,
+ "events": 6,
+ "events_by_status": {
+  "recorded": 2,
+  "pending_review": 4
+ },
+ "decisions": 4,
+ "artist_names_in_journals": [],
+ "lexicon_1.1_sha256": "e87886d895c6da0fc46e1d50595740fc29b59eea30caf4a7333ffc4a9eab6fe3",
+ "model_updated_any": false
+}

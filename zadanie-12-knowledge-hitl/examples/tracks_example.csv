@@ -1,0 +1,8 @@
+track_id,artists,track_name,album_name,track_genre,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms,time_signature,explicit
+1zguY1porYAdgPeiLbslFZ,Eazy-E;Ice Cube;DJ Yella,Boyz-N-The-Hood - Remix,Eternal E,hardcore,0.86,0.496,9,-8.013,0,0.349,0.0266,0.0,0.1,0.756,87.807,383426,4,True
+2h8mtZXFfkxcDNO52gvsMY,Eazy-E,It's On,It's On (Dr. Dre) 187um Killa,hardcore,0.771,0.912,1,-5.06,1,0.141,0.0136,1.38e-06,0.0632,0.616,92.516,302200,4,True
+36GzoENVmN9pK1teHlyhKt,Eazy-E;Ice Cube,No More ?'s,Eternal E,hardcore,0.958,0.652,7,-8.978,1,0.243,0.0164,3.95e-06,0.328,0.559,105.663,235733,4,True
+3zZ2THLkGS76yPbOEHFKMR,Eazy-E,Switchez,Impact of A Legend,hardcore,0.895,0.874,4,-1.906,0,0.194,0.0172,5.83e-06,0.102,0.701,93.019,269453,4,True
+4u3PUsG9vWxbu2lkGfW4qb,Eazy-E;Dr. Dre;MC Ren,Eazy-Duz-It,Eternal E,hardcore,0.818,0.587,7,-7.527,1,0.315,0.0645,0.0,0.359,0.62,90.939,261200,4,True
+5RGXoZt1qxmAErdhbyKJKq,Eazy-E,Boyz-N-The-Hood,N.W.A. And The Posse,hardcore,0.785,0.479,3,-10.247,1,0.362,0.0417,3.5e-05,0.334,0.727,87.691,339893,4,True
+7q6lr1W6cmGWijl5kCv5RG,Eazy-E,Real Muthaphuckkin G's,It's On (Dr. Dre) 187um Killa,funk,0.735,0.797,11,-4.611,0,0.285,0.0174,0.0,0.62,0.731,170.444,332626,4,True

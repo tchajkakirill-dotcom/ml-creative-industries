@@ -4,3 +4,4 @@ split_assignment.csv
 __pycache__/
 zadanie-6-annotation/data/
 logs/
+runtime/

@@ -1,0 +1,48 @@
+{
+ "time": "2026-12-14T18:35:13+00:00",
+ "note": "очередь не применяется автоматически: правило пересматривается по инструкции задания 6, данные — новой версией набора с повторной проверкой split и метрик",
+ "rule": [
+  {
+   "decision_id": "69efd41252da",
+   "event_id": "5f047cb9eac4",
+   "change": {
+    "field": "record_type",
+    "from": "песня",
+    "to": "версия",
+    "rule_version": "1.2"
+   },
+   "reason": "по инструкции 1.2 Lofi-переработка известной темы — версия, так же разметил человек в контроле 2 (K011). Правило сразу не меняю: в задании 6 «Lofi -> версия» испортило бы больше, чем исправило, случай идёт в очередь к пересмотру правила",
+   "track": {
+    "track_name": "Pokémon Theme Lofi",
+    "album_name": "Sleep Anime Lofi Beats",
+    "genre_input": "anime",
+    "features_source": "in_dataset",
+    "genre_used": "anime",
+    "genre_source": "input",
+    "record_type": "песня",
+    "record_type_source": "rule",
+    "score": 0.561665,
+    "potential_hit": true,
+    "rank_in_genre": 1,
+    "features": {
+     "danceability": 0.489,
+     "energy": 0.0806,
+     "key": 9,
+     "loudness": -27.124,
+     "mode": 0,
+     "speechiness": 0.0286,
+     "acousticness": 0.927,
+     "instrumentalness": 0.881,
+     "liveness": 0.109,
+     "valence": 0.161,
+     "tempo": 94.01,
+     "duration_ms": 80570,
+     "time_signature": 4,
+     "explicit": false
+    }
+   }
+  }
+ ],
+ "data": [],
+ "check": []
+}

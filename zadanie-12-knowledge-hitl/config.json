@@ -1,0 +1,17 @@
+{
+ "config_version": "1.1",
+ "host": "127.0.0.1",
+ "port": 8765,
+ "mode": "pilot",
+ "max_tracks": 500,
+ "max_body_bytes": 1000000,
+ "max_text_chars": 300,
+ "model_file": "model/model.json",
+ "fallback_file": "model/genre_rates.json",
+ "expected_model_version": "1.0",
+ "lexicon_file": "knowledge/genre_lexicon_1.0.json",
+ "log_file": "runtime/requests.jsonl",
+ "events_file": "runtime/events.jsonl",
+ "decisions_file": "runtime/decisions.jsonl",
+ "request_memory": 50
+}

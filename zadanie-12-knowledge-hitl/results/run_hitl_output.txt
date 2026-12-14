@@ -1,0 +1,117 @@
+== Словарь 1.0, музыканты работают с выдачей
+[ 1] GET /health -> 200 (ok)  состояние сервиса
+      модель ready, словарь жанров 1.0
+[ 2] GET /knowledge -> 200 (ok)  какие знания использует модуль
+      жанров 113, синонимов 82, правило 1.2
+[ 3] POST /rank -> 200 (ok)  Кипелов с жанром «Heavy Metal» и Eazy-E с «hardcore»
+      1. Я свободен!                        жанр heavy-metal (lexicon) тип песня  (rule) score 0.055238  хит нет место 1
+      2. Я Свободен                         жанр heavy-metal (lexicon) тип песня  (rule) score 0.054076  хит нет место 2
+      4. It's On                            жанр hardcore    (input  ) тип песня  (rule) score 0.282517  хит нет место 1
+      3. Boyz-N-The-Hood - Remix            жанр hardcore    (input  ) тип версия (rule) score 0.270028  хит нет место 2
+[ 4] POST /feedback -> 200 (ok)  музыкант выбрал трек 1
+[ 5] POST /feedback -> 200 (ok)  музыкант не согласен с местом трека 4
+[ 6] POST /rank -> 200 (ok)  Drake, жанр написан «rap»
+      до исправления:
+      2. Jimmy Cooks (feat. 21 Savage)      жанр None        (none   ) тип песня  (rule) score 0.22488  хит —   место 1  предположений: 1
+      5. God's Plan                         жанр None        (none   ) тип песня  (rule) score 0.219757  хит —   место 2  предположений: 1
+      3. Fair Trade (with Travis Scott)     жанр None        (none   ) тип песня  (rule) score 0.216171  хит —   место 3  предположений: 1
+      1. One Dance                          жанр None        (none   ) тип песня  (rule) score 0.210929  хит —   место 4  предположений: 1
+      4. One Dance                          жанр None        (none   ) тип песня  (rule) score 0.206953  хит —   место 5  предположений: 1
+      подсказки: []
+[ 7] POST /feedback -> 200 (ok)  исправление: rap -> hip-hop для всех строк с «rap»
+      статус pending_review, model_updated False, knowledge_updated False
+      после исправления (updated_result):
+      2. Jimmy Cooks (feat. 21 Savage)      жанр hip-hop     (user   ) тип песня  (rule) score 0.7531  хит да  место 1  предположений: 1
+      5. God's Plan                         жанр hip-hop     (user   ) тип песня  (rule) score 0.747549  хит да  место 2  предположений: 1
+      3. Fair Trade (with Travis Scott)     жанр hip-hop     (user   ) тип песня  (rule) score 0.743558  хит да  место 3  предположений: 1
+      1. One Dance                          жанр hip-hop     (user   ) тип песня  (rule) score 0.737562  хит да  место 4  предположений: 1
+      4. One Dance                          жанр hip-hop     (user   ) тип песня  (rule) score 0.732878  хит да  место 5  предположений: 1
+[ 8] POST /rank -> 200 (ok)  DaBaby, жанр написан «хип-хоп»
+      до исправления:
+      1. ROCKSTAR                           жанр None        (none   ) тип песня  (rule) score 0.230991  хит —   место 1  предположений: 1
+      2. ROCKSTAR                           жанр None        (none   ) тип песня  (rule) score 0.230991  хит —   место 2  предположений: 1
+      4. Ball If I Want To                  жанр None        (none   ) тип песня  (rule) score 0.221033  хит —   место 3  предположений: 1
+      3. BOP                                жанр None        (none   ) тип песня  (rule) score 0.183017  хит —   место 4  предположений: 1
+[ 9] POST /feedback -> 200 (ok)  исправление: хип-хоп -> hip-hop
+      после исправления:
+      1. ROCKSTAR                           жанр hip-hop     (user   ) тип песня  (rule) score 0.7595  хит да  место 1  предположений: 1
+      2. ROCKSTAR                           жанр hip-hop     (user   ) тип песня  (rule) score 0.7595  хит да  место 2  предположений: 1
+      4. Ball If I Want To                  жанр hip-hop     (user   ) тип песня  (rule) score 0.748949  хит да  место 3  предположений: 1
+      3. BOP                                жанр hip-hop     (user   ) тип песня  (rule) score 0.701956  хит да  место 4  предположений: 1
+[10] POST /rank -> 200 (ok)  Kato: три трека про Pokémon
+      до исправления:
+      2. Pokémon Theme Lofi                 жанр anime       (input  ) тип песня  (rule) score 0.561665  хит да  место 1
+      3. Pokémon Theme                      жанр anime       (input  ) тип песня  (rule) score 0.551306  хит да  место 2
+      1. Pokémon Center - Lofi              жанр anime       (input  ) тип песня  (rule) score 0.53979  хит да  место 3
+[11] POST /feedback -> 200 (ok)  исправление: «Pokémon Theme Lofi» — версия песни «Pokémon Theme»
+      после исправления:
+      3. Pokémon Theme                      жанр anime       (input  ) тип песня  (rule) score 0.551306  хит да  место 1
+      2. Pokémon Theme Lofi                 жанр anime       (input  ) тип версия (user) score 0.561665  хит да  место версия 3  предположений: 1
+      1. Pokémon Center - Lofi              жанр anime       (input  ) тип песня  (rule) score 0.53979  хит да  место 2
+[12] POST /rank -> 200 (ok)  признаки из другой программы: Кипелов и «Soft White Noise»
+      1. Я свободен!                        жанр heavy-metal (input  ) тип песня  (rule) score 0.055238  хит нет место —  предположений: 1
+      2. не в выдаче: not_music (решило: rule)
+      отказ: похоже на запись без музыки (речь, шум, звуки природы) по правилу 1.2, такие записи не оцениваю. Если это ошибка, исправьте тип записи через /feedback
+[13] POST /feedback -> 200 (ok)  музыкант сомневается, что это не музыка, и отправляет на проверку
+== Отказы на действия
+[14] POST /feedback -> 400 (ok)  исправить жанр на «rap» нельзя: такого жанра нет
+      proposed_value: жанра «rap» нет ни среди жанров модели, ни в словаре (похожих нет). Список жанров — GET /knowledge. Если подходящего нет, отправьте трек на проверку: action escalate, reason genre_doubt
+[15] POST /feedback -> 403 (ok)  дата-инженер не действует через API музыканта
+[16] POST /feedback -> 400 (ok)  выбрать трек, которого нет в выдаче, нельзя
+[17] POST /feedback -> 400 (ok)  свободный текст не принимается
+[18] POST /feedback -> 404 (ok)  неизвестный request_id
+
+== Дата-инженер разбирает журнал
+      $ python -m ranker.review list
+        fbe083b27fe3  correct   One Dance                                 track_genre: (нет) -> hip-hop  [ждёт решения]
+        fe96f2035083  correct   ROCKSTAR                                  track_genre: (нет) -> hip-hop  [ждёт решения]
+        5f047cb9eac4  correct   Pokémon Theme Lofi                        record_type: песня -> версия  [ждёт решения]
+        349ef8ef33e4  escalate  Soft White Noise                          reason: record_type_doubt  [ждёт решения]
+      $ python -m ranker.review decide fe96f2035083 accept --role musician --reason "сам себе принимаю"
+        ошибка (код 3): принять или отклонить правку может только роль data_engineer
+      $ python -m ranker.review decide fe96f2035083 accept --role data_engineer --reason "«хип-хоп» — это hip-hop по-русски, другой жанр тут не подразумевается; русских названий в словаре 1.0 нет"
+        принято: синоним для следующей версии словаря жанров ({"alias": "хип-хоп", "genre": "hip-hop"})
+      $ python -m ranker.review decide fbe083b27fe3 decline --role data_engineer --reason "рэп — манера исполнения, а не жанр из 113: он бывает и в hip-hop, и в других жанрах, один синоним на всех был бы ошибкой. Исправление действует только в том запросе музыканта"
+        отклонено, в знания и данные не идёт
+      $ python -m ranker.review decide 5f047cb9eac4 accept --role data_engineer --reason "по инструкции 1.2 Lofi-переработка известной темы — версия, так же разметил человек в контроле 2 (K011). Правило сразу не меняю: в задании 6 «Lofi -> версия» испортило бы больше, чем исправило, случай идёт в очередь к пересмотру правила"
+        принято: случай для пересмотра правила «тип записи» ({"field": "record_type", "from": "песня", "to": "версия", "rule_version": "1.2"})
+      $ python -m ranker.review decide 349ef8ef33e4 decline --role data_engineer --reason "правило сработало верно: в названии white noise и жанр sleep, по инструкции 1.2 это «не музыка»; признаки это подтверждают: energy 0,005, instrumentalness 0,941"
+        отклонено, в знания и данные не идёт
+      $ python -m ranker.review decide fe96f2035083 decline --role data_engineer --reason "передумал, хочу отклонить"
+        ошибка (код 1): по событию fe96f2035083 уже есть решение 3089c1a047ea; чтобы пересмотреть, нужно новое событие
+      $ python -m ranker.review build-lexicon --overwrite
+        словарь 1.1: добавлено 1 (хип-хоп). Включается вручную: lexicon_file в config.json
+      $ python -m ranker.review queue --out results/review_queue.json
+        к правилу: 1, к данным: 0, проверить: 0
+
+== Словарь 1.1 включён явно (lexicon_file), те же запросы ещё раз
+[19] GET /health -> 200 (ok)  состояние сервиса со словарём 1.1
+      словарь жанров 1.1
+[20] POST /rank -> 200 (ok)  DaBaby, «хип-хоп», словарь 1.1
+      1. ROCKSTAR                           жанр hip-hop     (lexicon) тип песня  (rule) score 0.7595  хит да  место 1
+      2. ROCKSTAR                           жанр hip-hop     (lexicon) тип песня  (rule) score 0.7595  хит да  место 2
+      4. Ball If I Want To                  жанр hip-hop     (lexicon) тип песня  (rule) score 0.748949  хит да  место 3
+      3. BOP                                жанр hip-hop     (lexicon) тип песня  (rule) score 0.701956  хит да  место 4
+      источник жанра: словарь жанров 1.1: «хип-хоп» -> hip-hop
+[21] POST /rank -> 200 (ok)  Drake, «rap», словарь 1.1 (синоним отклонён)
+      2. Jimmy Cooks (feat. 21 Savage)      жанр None        (none   ) тип песня  (rule) score 0.22488  хит —   место 1  предположений: 1
+      5. God's Plan                         жанр None        (none   ) тип песня  (rule) score 0.219757  хит —   место 2  предположений: 1
+      3. Fair Trade (with Travis Scott)     жанр None        (none   ) тип песня  (rule) score 0.216171  хит —   место 3  предположений: 1
+      1. One Dance                          жанр None        (none   ) тип песня  (rule) score 0.210929  хит —   место 4  предположений: 1
+      4. One Dance                          жанр None        (none   ) тип песня  (rule) score 0.206953  хит —   место 5  предположений: 1
+== Музыканты смотрят, что стало с их действиями
+[22] GET /events/fbe083b27fe3 -> 200 (ok)  правка rap -> hip-hop
+      declined: отклонено, причина в decision.reason; в общие знания и данные не идёт | причина: рэп — манера исполнения, а не жанр из 113: он бывает и в hip-hop, и в других жанрах, один синоним на всех был бы ошибкой. Исправление действует только в том запросе музыканта
+[23] GET /events/fe96f2035083 -> 200 (ok)  правка хип-хоп -> hip-hop
+      accepted: принято: войдёт в следующую версию словаря жанров | причина: «хип-хоп» — это hip-hop по-русски, другой жанр тут не подразумевается; русских названий в словаре 1.0 нет
+[24] GET /events/349ef8ef33e4 -> 200 (ok)  проверка «Soft White Noise»
+      declined: отклонено, причина в decision.reason; в общие знания и данные не идёт | причина: правило сработало верно: в названии white noise и жанр sleep, по инструкции 1.2 это «не музыка»; признаки это подтверждают: energy 0,005, instrumentalness 0,941
+[25] GET /events/3aea77e7e1b8 -> 200 (ok)  выбор трека
+      recorded: записано, решения не требует
+[26] POST /rank -> 200 (ok)  тот же «Soft White Noise» после решения
+      rejected: not_music, решило: rule
+
+== Состояние данных
+      модель, резерв, словарь 1.0 и набор 1.1 не изменились: True
+      событий 6 ({'recorded': 2, 'pending_review': 4}), решений 4
+      имена исполнителей в журналах: нет

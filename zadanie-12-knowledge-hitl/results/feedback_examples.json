@@ -1,0 +1,3164 @@
+[
+ {
+  "step": 1,
+  "title": "состояние сервиса",
+  "request": {
+   "method": "GET",
+   "path": "/health",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "status": "ready",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "model_error": null,
+   "fallback_error": null,
+   "genre_lexicon": "1.0",
+   "lexicon_error": null
+  }
+ },
+ {
+  "step": 2,
+  "title": "какие знания использует модуль",
+  "request": {
+   "method": "GET",
+   "path": "/knowledge",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "genre_lexicon": {
+    "version": "1.0",
+    "file": "knowledge/genre_lexicon_1.0.json",
+    "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+    "genres": 113,
+    "entries": 195,
+    "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+   },
+   "record_type_rule": {
+    "name": "тип записи",
+    "version": "1.2",
+    "guideline": "zadanie-6-annotation/annotation_guideline.md",
+    "code": "ranker/rules.py"
+   },
+   "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "genres": [
+    "acoustic",
+    "afrobeat",
+    "alt-rock",
+    "alternative",
+    "ambient",
+    "anime",
+    "black-metal",
+    "bluegrass",
+    "blues",
+    "brazil",
+    "breakbeat",
+    "british",
+    "cantopop",
+    "chicago-house",
+    "children",
+    "chill",
+    "classical",
+    "club",
+    "comedy",
+    "country",
+    "dance",
+    "dancehall",
+    "death-metal",
+    "deep-house",
+    "detroit-techno",
+    "disco",
+    "disney",
+    "drum-and-bass",
+    "dub",
+    "dubstep",
+    "edm",
+    "electro",
+    "electronic",
+    "emo",
+    "folk",
+    "forro",
+    "french",
+    "funk",
+    "garage",
+    "german",
+    "gospel",
+    "goth",
+    "grindcore",
+    "groove",
+    "grunge",
+    "guitar",
+    "happy",
+    "hard-rock",
+    "hardcore",
+    "hardstyle",
+    "heavy-metal",
+    "hip-hop",
+    "honky-tonk",
+    "house",
+    "idm",
+    "indian",
+    "indie",
+    "indie-pop",
+    "industrial",
+    "iranian",
+    "j-dance",
+    "j-idol",
+    "j-pop",
+    "j-rock",
+    "jazz",
+    "k-pop",
+    "kids",
+    "latin",
+    "latino",
+    "malay",
+    "mandopop",
+    "metal",
+    "metalcore",
+    "minimal-techno",
+    "mpb",
+    "new-age",
+    "opera",
+    "pagode",
+    "party",
+    "piano",
+    "pop",
+    "pop-film",
+    "power-pop",
+    "progressive-house",
+    "psych-rock",
+    "punk",
+    "punk-rock",
+    "r-n-b",
+    "reggae",
+    "reggaeton",
+    "rock",
+    "rock-n-roll",
+    "rockabilly",
+    "romance",
+    "sad",
+    "salsa",
+    "samba",
+    "sertanejo",
+    "show-tunes",
+    "singer-songwriter",
+    "ska",
+    "sleep",
+    "soul",
+    "spanish",
+    "study",
+    "swedish",
+    "synth-pop",
+    "tango",
+    "techno",
+    "trance",
+    "trip-hop",
+    "turkish",
+    "world-music"
+   ],
+   "aliases": {
+    "alt rock": "alt-rock",
+    "altrock": "alt-rock",
+    "black metal": "black-metal",
+    "blackmetal": "black-metal",
+    "chicago house": "chicago-house",
+    "chicagohouse": "chicago-house",
+    "d&b": "drum-and-bass",
+    "d'n'b": "drum-and-bass",
+    "death metal": "death-metal",
+    "deathmetal": "death-metal",
+    "deep house": "deep-house",
+    "deephouse": "deep-house",
+    "detroit techno": "detroit-techno",
+    "detroittechno": "detroit-techno",
+    "dnb": "drum-and-bass",
+    "drum & bass": "drum-and-bass",
+    "drum 'n' bass": "drum-and-bass",
+    "drum and bass": "drum-and-bass",
+    "drum n bass": "drum-and-bass",
+    "drum&bass": "drum-and-bass",
+    "drum'n'bass": "drum-and-bass",
+    "drumandbass": "drum-and-bass",
+    "drumnbass": "drum-and-bass",
+    "hard rock": "hard-rock",
+    "hardrock": "hard-rock",
+    "heavy metal": "heavy-metal",
+    "heavymetal": "heavy-metal",
+    "hip hop": "hip-hop",
+    "hiphop": "hip-hop",
+    "honky tonk": "honky-tonk",
+    "honkytonk": "honky-tonk",
+    "indie pop": "indie-pop",
+    "indiepop": "indie-pop",
+    "j dance": "j-dance",
+    "j idol": "j-idol",
+    "j pop": "j-pop",
+    "j rock": "j-rock",
+    "jdance": "j-dance",
+    "jidol": "j-idol",
+    "jpop": "j-pop",
+    "jrock": "j-rock",
+    "k pop": "k-pop",
+    "kpop": "k-pop",
+    "minimal techno": "minimal-techno",
+    "minimaltechno": "minimal-techno",
+    "new age": "new-age",
+    "newage": "new-age",
+    "pop film": "pop-film",
+    "popfilm": "pop-film",
+    "power pop": "power-pop",
+    "powerpop": "power-pop",
+    "progressive house": "progressive-house",
+    "progressivehouse": "progressive-house",
+    "psych rock": "psych-rock",
+    "psychrock": "psych-rock",
+    "punk rock": "punk-rock",
+    "punkrock": "punk-rock",
+    "r & b": "r-n-b",
+    "r 'n' b": "r-n-b",
+    "r and b": "r-n-b",
+    "r n b": "r-n-b",
+    "r&b": "r-n-b",
+    "r'n'b": "r-n-b",
+    "rnb": "r-n-b",
+    "rock & roll": "rock-n-roll",
+    "rock 'n' roll": "rock-n-roll",
+    "rock and roll": "rock-n-roll",
+    "rock n roll": "rock-n-roll",
+    "rock&roll": "rock-n-roll",
+    "rock'n'roll": "rock-n-roll",
+    "rocknroll": "rock-n-roll",
+    "show tunes": "show-tunes",
+    "showtunes": "show-tunes",
+    "singer songwriter": "singer-songwriter",
+    "singersongwriter": "singer-songwriter",
+    "songwriter": "singer-songwriter",
+    "synth pop": "synth-pop",
+    "synthpop": "synth-pop",
+    "trip hop": "trip-hop",
+    "triphop": "trip-hop",
+    "world music": "world-music",
+    "worldmusic": "world-music"
+   },
+   "manual_aliases": {
+    "songwriter": {
+     "genre": "singer-songwriter",
+     "reason": "в исходном файле набора все 1000 треков жанра songwriter — это те же 1000 треков, что в singer-songwriter (проверено по track_id); в наборе 1.1 повторы объединены, и жанр songwriter исчез (задание 6)"
+    },
+    "dnb": {
+     "genre": "drum-and-bass",
+     "reason": "общепринятое сокращение drum and bass"
+    },
+    "d&b": {
+     "genre": "drum-and-bass",
+     "reason": "общепринятое сокращение drum and bass"
+    },
+    "d'n'b": {
+     "genre": "drum-and-bass",
+     "reason": "общепринятое сокращение drum and bass"
+    }
+   },
+   "lexicon_changes": [],
+   "feature_ranges_values": {
+    "danceability": {
+     "min": 0.0562,
+     "max": 0.985,
+     "integer": false
+    },
+    "energy": {
+     "min": 2.02e-05,
+     "max": 1.0,
+     "integer": false
+    },
+    "key": {
+     "min": 0.0,
+     "max": 11.0,
+     "integer": true
+    },
+    "loudness": {
+     "min": -43.504,
+     "max": 3.156,
+     "integer": false
+    },
+    "mode": {
+     "min": 0.0,
+     "max": 1.0,
+     "integer": true
+    },
+    "speechiness": {
+     "min": 0.0221,
+     "max": 0.939,
+     "integer": false
+    },
+    "acousticness": {
+     "min": 0.0,
+     "max": 0.996,
+     "integer": false
+    },
+    "instrumentalness": {
+     "min": 0.0,
+     "max": 1.0,
+     "integer": false
+    },
+    "liveness": {
+     "min": 0.00925,
+     "max": 1.0,
+     "integer": false
+    },
+    "valence": {
+     "min": 0.0,
+     "max": 0.995,
+     "integer": false
+    },
+    "tempo": {
+     "min": 30.322,
+     "max": 243.372,
+     "integer": false
+    },
+    "duration_ms": {
+     "min": 15800.0,
+     "max": 5237295.0,
+     "integer": false
+    },
+    "time_signature": {
+     "min": 1.0,
+     "max": 5.0,
+     "integer": true
+    }
+   },
+   "record_types": [
+    "песня",
+    "версия",
+    "не музыка"
+   ]
+  }
+ },
+ {
+  "step": 3,
+  "title": "Кипелов с жанром «Heavy Metal» и Eazy-E с «hardcore»",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Кипелов",
+      "track_name": "Я свободен!",
+      "album_name": "Вавилон",
+      "track_genre": "Heavy Metal",
+      "danceability": 0.357,
+      "energy": 0.654,
+      "key": 11,
+      "loudness": -6.144,
+      "mode": 0,
+      "speechiness": 0.0423,
+      "acousticness": 0.0841,
+      "instrumentalness": 0.000576,
+      "liveness": 0.121,
+      "valence": 0.178,
+      "tempo": 143.956,
+      "duration_ms": 433093,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Кипелов",
+      "track_name": "Я Свободен",
+      "album_name": "Путь Наверх",
+      "track_genre": "Heavy Metal",
+      "danceability": 0.324,
+      "energy": 0.694,
+      "key": 9,
+      "loudness": -9.012,
+      "mode": 1,
+      "speechiness": 0.0745,
+      "acousticness": 0.00269,
+      "instrumentalness": 0.0,
+      "liveness": 0.0963,
+      "valence": 0.0636,
+      "tempo": 144.284,
+      "duration_ms": 429866,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.86",
+      "energy": "0.496",
+      "key": "9",
+      "loudness": "-8.013",
+      "mode": "0",
+      "speechiness": "0.349",
+      "acousticness": "0.0266",
+      "instrumentalness": "0.0",
+      "liveness": "0.1",
+      "valence": "0.756",
+      "tempo": "87.807",
+      "duration_ms": "383426",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "It's On",
+      "album_name": "It's On (Dr. Dre) 187um Killa",
+      "track_genre": "hardcore",
+      "danceability": "0.771",
+      "energy": "0.912",
+      "key": "1",
+      "loudness": "-5.06",
+      "mode": "1",
+      "speechiness": "0.141",
+      "acousticness": "0.0136",
+      "instrumentalness": "1.38e-06",
+      "liveness": "0.0632",
+      "valence": "0.616",
+      "tempo": "92.516",
+      "duration_ms": "302200",
+      "time_signature": "4",
+      "explicit": "True"
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "9ff50e055558",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.0",
+     "file": "knowledge/genre_lexicon_1.0.json",
+     "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+     "genres": 113,
+     "entries": 195,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "based_on_assumptions": 0
+   },
+   "results": [
+    {
+     "row_id": 1,
+     "track_name": "Я свободен!",
+     "artists": "Кипелов",
+     "genre_input": "Heavy Metal",
+     "genre_used": "heavy-metal",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.055238,
+     "potential_hit": false,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.0498,
+     "sources": {
+      "genre": "словарь жанров 1.0: «heavy metal» -> heavy-metal",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 2,
+     "track_name": "Я Свободен",
+     "artists": "Кипелов",
+     "genre_input": "Heavy Metal",
+     "genre_used": "heavy-metal",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.054076,
+     "potential_hit": false,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.0498,
+     "sources": {
+      "genre": "словарь жанров 1.0: «heavy metal» -> heavy-metal",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 4,
+     "track_name": "It's On",
+     "artists": "Eazy-E",
+     "genre_input": "hardcore",
+     "genre_used": "hardcore",
+     "genre_source": "input",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.282517,
+     "potential_hit": false,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2533,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "Boyz-N-The-Hood - Remix",
+     "artists": "Eazy-E;Ice Cube;DJ Yella",
+     "genre_input": "hardcore",
+     "genre_used": "hardcore",
+     "genre_source": "input",
+     "record_type": "версия",
+     "record_type_source": "rule",
+     "score": 0.270028,
+     "potential_hit": false,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2533,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 4,
+  "title": "музыкант выбрал трек 1",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "9ff50e055558",
+    "row_id": 1,
+    "actor": "musician",
+    "action": "select"
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "recorded",
+   "event_id": "3aea77e7e1b8",
+   "request_id": "9ff50e055558",
+   "row_id": 1,
+   "action": "select",
+   "field": null,
+   "value_before": null,
+   "proposed_value": null,
+   "rows_affected": [
+    1
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "выбор записан, выдача не меняется",
+   "next_step": "после выхода трека можно сообщить его популярность, это пойдёт в проверку модели",
+   "updated_result": null
+  }
+ },
+ {
+  "step": 5,
+  "title": "музыкант не согласен с местом трека 4",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "9ff50e055558",
+    "row_id": 4,
+    "actor": "musician",
+    "action": "reject"
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "recorded",
+   "event_id": "278d9fb18825",
+   "request_id": "9ff50e055558",
+   "row_id": 4,
+   "action": "reject",
+   "field": null,
+   "value_before": null,
+   "proposed_value": null,
+   "rows_affected": [
+    4
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "несогласие записано, выдача не меняется, модель на нём не переобучается",
+   "next_step": "дата-инженер увидит несогласие в журнале при разборе ошибок модели",
+   "updated_result": null
+  }
+ },
+ {
+  "step": 6,
+  "title": "Drake, жанр написан «rap»",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Drake;Wizkid;Kyla",
+      "track_name": "One Dance",
+      "album_name": "Views",
+      "track_genre": "rap",
+      "danceability": 0.792,
+      "energy": 0.625,
+      "key": 1,
+      "loudness": -5.609,
+      "mode": 1,
+      "speechiness": 0.0536,
+      "acousticness": 0.00776,
+      "instrumentalness": 0.0018,
+      "liveness": 0.329,
+      "valence": 0.37,
+      "tempo": 103.967,
+      "duration_ms": 173986,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Drake;21 Savage",
+      "track_name": "Jimmy Cooks (feat. 21 Savage)",
+      "album_name": "Honestly, Nevermind",
+      "track_genre": "rap",
+      "danceability": 0.529,
+      "energy": 0.673,
+      "key": 0,
+      "loudness": -4.711,
+      "mode": 1,
+      "speechiness": 0.175,
+      "acousticness": 0.000307,
+      "instrumentalness": 2.41e-06,
+      "liveness": 0.093,
+      "valence": 0.366,
+      "tempo": 165.921,
+      "duration_ms": 218364,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "Drake;Travis Scott",
+      "track_name": "Fair Trade (with Travis Scott)",
+      "album_name": "Certified Lover Boy",
+      "track_genre": "rap",
+      "danceability": 0.666,
+      "energy": 0.465,
+      "key": 1,
+      "loudness": -8.545,
+      "mode": 1,
+      "speechiness": 0.26,
+      "acousticness": 0.0503,
+      "instrumentalness": 0.0,
+      "liveness": 0.215,
+      "valence": 0.292,
+      "tempo": 167.937,
+      "duration_ms": 291175,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "Drake;Wizkid;Kyla",
+      "track_name": "One Dance",
+      "album_name": "Views",
+      "track_genre": "rap",
+      "danceability": 0.788,
+      "energy": 0.605,
+      "key": 1,
+      "loudness": -5.586,
+      "mode": 1,
+      "speechiness": 0.0578,
+      "acousticness": 0.00899,
+      "instrumentalness": 0.00275,
+      "liveness": 0.318,
+      "valence": 0.427,
+      "tempo": 103.94,
+      "duration_ms": 173973,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Drake",
+      "track_name": "God's Plan",
+      "album_name": "Scorpion",
+      "track_genre": "rap",
+      "danceability": 0.754,
+      "energy": 0.449,
+      "key": 7,
+      "loudness": -9.211,
+      "mode": 1,
+      "speechiness": 0.109,
+      "acousticness": 0.0332,
+      "instrumentalness": 8.29e-05,
+      "liveness": 0.552,
+      "valence": 0.357,
+      "tempo": 77.169,
+      "duration_ms": 198973,
+      "time_signature": 4,
+      "explicit": true
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "72e1dbbf5559",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.0",
+     "file": "knowledge/genre_lexicon_1.0.json",
+     "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+     "genres": 113,
+     "entries": 195,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "based_on_assumptions": 5
+   },
+   "results": [
+    {
+     "row_id": 2,
+     "track_name": "Jimmy Cooks (feat. 21 Savage)",
+     "artists": "Drake;21 Savage",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.22488,
+     "potential_hit": null,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 5,
+     "track_name": "God's Plan",
+     "artists": "Drake",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.219757,
+     "potential_hit": null,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "Fair Trade (with Travis Scott)",
+     "artists": "Drake;Travis Scott",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.216171,
+     "potential_hit": null,
+     "rank_in_genre": 3,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 1,
+     "track_name": "One Dance",
+     "artists": "Drake;Wizkid;Kyla",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.210929,
+     "potential_hit": null,
+     "rank_in_genre": 4,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 4,
+     "track_name": "One Dance",
+     "artists": "Drake;Wizkid;Kyla",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.206953,
+     "potential_hit": null,
+     "rank_in_genre": 5,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [
+    {
+     "code": "unknown_genre",
+     "rows": [
+      2,
+      5,
+      3,
+      1,
+      4
+     ],
+     "message": "жанр не найден ни среди жанров модели, ни в словаре: для этих треков нет жанровой части оценки и метки «потенциальный хит». Выберите жанр из подсказок или из GET /knowledge и исправьте его через /feedback"
+    }
+   ],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 7,
+  "title": "исправление: rap -> hip-hop для всех строк с «rap»",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "72e1dbbf5559",
+    "row_id": 1,
+    "actor": "musician",
+    "action": "correct",
+    "field": "track_genre",
+    "proposed_value": "hip-hop",
+    "scope": "same_genre_input"
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "pending_review",
+   "event_id": "fbe083b27fe3",
+   "request_id": "72e1dbbf5559",
+   "row_id": 1,
+   "action": "correct",
+   "field": "track_genre",
+   "value_before": null,
+   "proposed_value": "hip-hop",
+   "rows_affected": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "выдача этого запроса пересчитана с вашей правкой (updated_result, источник user); словарь, правило, данные и модель не изменены",
+   "next_step": "дата-инженер примет или отклонит правку с причиной (review.py); принятая правка попадёт в следующую версию словаря или в очередь к правилу и данным",
+   "updated_result": {
+    "request_id": "72e1dbbf5559",
+    "revision": 1,
+    "status": "ok",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 5,
+     "accepted": 5,
+     "rejected": 0,
+     "based_on_assumptions": 5
+    },
+    "results": [
+     {
+      "row_id": 2,
+      "track_name": "Jimmy Cooks (feat. 21 Savage)",
+      "artists": "Drake;21 Savage",
+      "genre_input": "rap",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.7531,
+      "potential_hit": true,
+      "rank_in_genre": 1,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     },
+     {
+      "row_id": 5,
+      "track_name": "God's Plan",
+      "artists": "Drake",
+      "genre_input": "rap",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.747549,
+      "potential_hit": true,
+      "rank_in_genre": 2,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     },
+     {
+      "row_id": 3,
+      "track_name": "Fair Trade (with Travis Scott)",
+      "artists": "Drake;Travis Scott",
+      "genre_input": "rap",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.743558,
+      "potential_hit": true,
+      "rank_in_genre": 3,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     },
+     {
+      "row_id": 1,
+      "track_name": "One Dance",
+      "artists": "Drake;Wizkid;Kyla",
+      "genre_input": "rap",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.737562,
+      "potential_hit": true,
+      "rank_in_genre": 4,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     },
+     {
+      "row_id": 4,
+      "track_name": "One Dance",
+      "artists": "Drake;Wizkid;Kyla",
+      "genre_input": "rap",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.732878,
+      "potential_hit": true,
+      "rank_in_genre": 5,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [
+     {
+      "row_id": 1,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 2,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 3,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 4,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 5,
+      "track_genre": "hip-hop"
+     }
+    ],
+    "warnings": [
+     {
+      "code": "user_corrections",
+      "rows": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "message": "в выдаче есть исправления пользователя: они действуют только в этом запросе и в общие знания не входят, пока их не примет дата-инженер (статус правки — GET /events/<event_id>)"
+     }
+    ],
+    "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+    "human_decision_required": true
+   }
+  }
+ },
+ {
+  "step": 8,
+  "title": "DaBaby, жанр написан «хип-хоп»",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "DaBaby;Roddy Ricch",
+      "track_name": "ROCKSTAR",
+      "album_name": "Drippy Drippy",
+      "track_genre": "хип-хоп",
+      "danceability": 0.746,
+      "energy": 0.69,
+      "key": 11,
+      "loudness": -7.956,
+      "mode": 1,
+      "speechiness": 0.164,
+      "acousticness": 0.247,
+      "instrumentalness": 0.0,
+      "liveness": 0.101,
+      "valence": 0.497,
+      "tempo": 89.979,
+      "duration_ms": 181733,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby;Roddy Ricch",
+      "track_name": "ROCKSTAR",
+      "album_name": "pov: it's 2020",
+      "track_genre": "хип-хоп",
+      "danceability": 0.746,
+      "energy": 0.69,
+      "key": 11,
+      "loudness": -7.956,
+      "mode": 1,
+      "speechiness": 0.164,
+      "acousticness": 0.247,
+      "instrumentalness": 0.0,
+      "liveness": 0.101,
+      "valence": 0.497,
+      "tempo": 89.979,
+      "duration_ms": 181733,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby",
+      "track_name": "BOP",
+      "album_name": "pov: it's 2019",
+      "track_genre": "хип-хоп",
+      "danceability": 0.77,
+      "energy": 0.786,
+      "key": 11,
+      "loudness": -3.909,
+      "mode": 1,
+      "speechiness": 0.368,
+      "acousticness": 0.189,
+      "instrumentalness": 0.0,
+      "liveness": 0.129,
+      "valence": 0.837,
+      "tempo": 126.764,
+      "duration_ms": 159714,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby",
+      "track_name": "Ball If I Want To",
+      "album_name": "Drippy Drippy",
+      "track_genre": "хип-хоп",
+      "danceability": 0.902,
+      "energy": 0.669,
+      "key": 1,
+      "loudness": -5.049,
+      "mode": 1,
+      "speechiness": 0.457,
+      "acousticness": 0.161,
+      "instrumentalness": 0.0,
+      "liveness": 0.0728,
+      "valence": 0.628,
+      "tempo": 139.949,
+      "duration_ms": 112546,
+      "time_signature": 4,
+      "explicit": true
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "caa1d1a83d26",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.0",
+     "file": "knowledge/genre_lexicon_1.0.json",
+     "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+     "genres": 113,
+     "entries": 195,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "based_on_assumptions": 4
+   },
+   "results": [
+    {
+     "row_id": 1,
+     "track_name": "ROCKSTAR",
+     "artists": "DaBaby;Roddy Ricch",
+     "genre_input": "хип-хоп",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.230991,
+     "potential_hit": null,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train",
+      "оценка совпадает со строкой 2, место решил номер строки"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 2,
+     "track_name": "ROCKSTAR",
+     "artists": "DaBaby;Roddy Ricch",
+     "genre_input": "хип-хоп",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.230991,
+     "potential_hit": null,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train",
+      "оценка совпадает со строкой 1, место решил номер строки"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 4,
+     "track_name": "Ball If I Want To",
+     "artists": "DaBaby",
+     "genre_input": "хип-хоп",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.221033,
+     "potential_hit": null,
+     "rank_in_genre": 3,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "BOP",
+     "artists": "DaBaby",
+     "genre_input": "хип-хоп",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.183017,
+     "potential_hit": null,
+     "rank_in_genre": 4,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [
+    {
+     "code": "unknown_genre",
+     "rows": [
+      1,
+      2,
+      4,
+      3
+     ],
+     "message": "жанр не найден ни среди жанров модели, ни в словаре: для этих треков нет жанровой части оценки и метки «потенциальный хит». Выберите жанр из подсказок или из GET /knowledge и исправьте его через /feedback"
+    }
+   ],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 9,
+  "title": "исправление: хип-хоп -> hip-hop",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "caa1d1a83d26",
+    "row_id": 1,
+    "actor": "musician",
+    "action": "correct",
+    "field": "track_genre",
+    "proposed_value": "hip-hop",
+    "scope": "same_genre_input"
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "pending_review",
+   "event_id": "fe96f2035083",
+   "request_id": "caa1d1a83d26",
+   "row_id": 1,
+   "action": "correct",
+   "field": "track_genre",
+   "value_before": null,
+   "proposed_value": "hip-hop",
+   "rows_affected": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "выдача этого запроса пересчитана с вашей правкой (updated_result, источник user); словарь, правило, данные и модель не изменены",
+   "next_step": "дата-инженер примет или отклонит правку с причиной (review.py); принятая правка попадёт в следующую версию словаря или в очередь к правилу и данным",
+   "updated_result": {
+    "request_id": "caa1d1a83d26",
+    "revision": 1,
+    "status": "ok",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 4,
+     "accepted": 4,
+     "rejected": 0,
+     "based_on_assumptions": 4
+    },
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "ROCKSTAR",
+      "artists": "DaBaby;Roddy Ricch",
+      "genre_input": "хип-хоп",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.7595,
+      "potential_hit": true,
+      "rank_in_genre": 1,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": [
+       "оценка совпадает со строкой 2, место решил номер строки"
+      ]
+     },
+     {
+      "row_id": 2,
+      "track_name": "ROCKSTAR",
+      "artists": "DaBaby;Roddy Ricch",
+      "genre_input": "хип-хоп",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.7595,
+      "potential_hit": true,
+      "rank_in_genre": 2,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": [
+       "оценка совпадает со строкой 1, место решил номер строки"
+      ]
+     },
+     {
+      "row_id": 4,
+      "track_name": "Ball If I Want To",
+      "artists": "DaBaby",
+      "genre_input": "хип-хоп",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.748949,
+      "potential_hit": true,
+      "rank_in_genre": 3,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     },
+     {
+      "row_id": 3,
+      "track_name": "BOP",
+      "artists": "DaBaby",
+      "genre_input": "хип-хоп",
+      "genre_used": "hip-hop",
+      "genre_source": "user",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.701956,
+      "potential_hit": true,
+      "rank_in_genre": 4,
+      "version_of_row": null,
+      "genre_hit_rate": 0.7105,
+      "sources": {
+       "genre": "исправление пользователя",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "жанр hip-hop указал пользователь, дата-инженер его не проверял"
+      ],
+      "notes": []
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [
+     {
+      "row_id": 1,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 2,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 3,
+      "track_genre": "hip-hop"
+     },
+     {
+      "row_id": 4,
+      "track_genre": "hip-hop"
+     }
+    ],
+    "warnings": [
+     {
+      "code": "user_corrections",
+      "rows": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "message": "в выдаче есть исправления пользователя: они действуют только в этом запросе и в общие знания не входят, пока их не примет дата-инженер (статус правки — GET /events/<event_id>)"
+     }
+    ],
+    "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+    "human_decision_required": true
+   }
+  }
+ },
+ {
+  "step": 10,
+  "title": "Kato: три трека про Pokémon",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Kato",
+      "track_name": "Pokémon Center - Lofi",
+      "album_name": "Pokémon Vibes",
+      "track_genre": "anime",
+      "danceability": 0.55,
+      "energy": 0.172,
+      "key": 2,
+      "loudness": -20.754,
+      "mode": 1,
+      "speechiness": 0.0444,
+      "acousticness": 0.813,
+      "instrumentalness": 0.678,
+      "liveness": 0.0886,
+      "valence": 0.392,
+      "tempo": 88.022,
+      "duration_ms": 59999,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Kato",
+      "track_name": "Pokémon Theme Lofi",
+      "album_name": "Sleep Anime Lofi Beats",
+      "track_genre": "anime",
+      "danceability": 0.489,
+      "energy": 0.0806,
+      "key": 9,
+      "loudness": -27.124,
+      "mode": 0,
+      "speechiness": 0.0286,
+      "acousticness": 0.927,
+      "instrumentalness": 0.881,
+      "liveness": 0.109,
+      "valence": 0.161,
+      "tempo": 94.01,
+      "duration_ms": 80570,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Kato",
+      "track_name": "Pokémon Theme",
+      "album_name": "Anime & Chill 2",
+      "track_genre": "anime",
+      "danceability": 0.658,
+      "energy": 0.489,
+      "key": 7,
+      "loudness": -13.587,
+      "mode": 0,
+      "speechiness": 0.0302,
+      "acousticness": 0.403,
+      "instrumentalness": 0.893,
+      "liveness": 0.139,
+      "valence": 0.48,
+      "tempo": 130.048,
+      "duration_ms": 99077,
+      "time_signature": 4,
+      "explicit": false
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "4e2dd864f406",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.0",
+     "file": "knowledge/genre_lexicon_1.0.json",
+     "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+     "genres": 113,
+     "entries": 195,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 3,
+    "accepted": 3,
+    "rejected": 0,
+    "based_on_assumptions": 0
+   },
+   "results": [
+    {
+     "row_id": 2,
+     "track_name": "Pokémon Theme Lofi",
+     "artists": "Kato",
+     "genre_input": "anime",
+     "genre_used": "anime",
+     "genre_source": "input",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.561665,
+     "potential_hit": true,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.5026,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "Pokémon Theme",
+     "artists": "Kato",
+     "genre_input": "anime",
+     "genre_used": "anime",
+     "genre_source": "input",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.551306,
+     "potential_hit": true,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.5026,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 1,
+     "track_name": "Pokémon Center - Lofi",
+     "artists": "Kato",
+     "genre_input": "anime",
+     "genre_used": "anime",
+     "genre_source": "input",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.53979,
+     "potential_hit": true,
+     "rank_in_genre": 3,
+     "version_of_row": null,
+     "genre_hit_rate": 0.5026,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 11,
+  "title": "исправление: «Pokémon Theme Lofi» — версия песни «Pokémon Theme»",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "4e2dd864f406",
+    "row_id": 2,
+    "actor": "musician",
+    "action": "correct",
+    "field": "record_type",
+    "proposed_value": "версия",
+    "version_of_row": 3
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "pending_review",
+   "event_id": "5f047cb9eac4",
+   "request_id": "4e2dd864f406",
+   "row_id": 2,
+   "action": "correct",
+   "field": "record_type",
+   "value_before": "песня",
+   "proposed_value": "версия",
+   "rows_affected": [
+    2
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "выдача этого запроса пересчитана с вашей правкой (updated_result, источник user); словарь, правило, данные и модель не изменены",
+   "next_step": "дата-инженер примет или отклонит правку с причиной (review.py); принятая правка попадёт в следующую версию словаря или в очередь к правилу и данным",
+   "updated_result": {
+    "request_id": "4e2dd864f406",
+    "revision": 1,
+    "status": "ok",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 3,
+     "accepted": 3,
+     "rejected": 0,
+     "based_on_assumptions": 1
+    },
+    "results": [
+     {
+      "row_id": 3,
+      "track_name": "Pokémon Theme",
+      "artists": "Kato",
+      "genre_input": "anime",
+      "genre_used": "anime",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.551306,
+      "potential_hit": true,
+      "rank_in_genre": 1,
+      "version_of_row": null,
+      "genre_hit_rate": 0.5026,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 2,
+      "track_name": "Pokémon Theme Lofi",
+      "artists": "Kato",
+      "genre_input": "anime",
+      "genre_used": "anime",
+      "genre_source": "input",
+      "record_type": "версия",
+      "record_type_source": "user",
+      "score": 0.561665,
+      "potential_hit": true,
+      "rank_in_genre": null,
+      "version_of_row": 3,
+      "genre_hit_rate": 0.5026,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "исправление пользователя (правило 1.2 дало «песня»)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [
+       "тип записи «версия» указал пользователь, правило дало «песня»"
+      ],
+      "notes": [
+       "версия песни из строки 3, с ней не сравнивается"
+      ]
+     },
+     {
+      "row_id": 1,
+      "track_name": "Pokémon Center - Lofi",
+      "artists": "Kato",
+      "genre_input": "anime",
+      "genre_used": "anime",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.53979,
+      "potential_hit": true,
+      "rank_in_genre": 2,
+      "version_of_row": null,
+      "genre_hit_rate": 0.5026,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [
+     {
+      "row_id": 2,
+      "record_type": "версия",
+      "version_of_row": 3
+     }
+    ],
+    "warnings": [
+     {
+      "code": "user_corrections",
+      "rows": [
+       2
+      ],
+      "message": "в выдаче есть исправления пользователя: они действуют только в этом запросе и в общие знания не входят, пока их не примет дата-инженер (статус правки — GET /events/<event_id>)"
+     }
+    ],
+    "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+    "human_decision_required": true
+   }
+  }
+ },
+ {
+  "step": 12,
+  "title": "признаки из другой программы: Кипелов и «Soft White Noise»",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "other_tool",
+    "tracks": [
+     {
+      "artists": "Кипелов",
+      "track_name": "Я свободен!",
+      "album_name": "Вавилон",
+      "track_genre": "heavy-metal",
+      "danceability": 0.357,
+      "energy": 0.654,
+      "key": 11,
+      "loudness": -6.144,
+      "mode": 0,
+      "speechiness": 0.0423,
+      "acousticness": 0.0841,
+      "instrumentalness": 0.000576,
+      "liveness": 0.121,
+      "valence": 0.178,
+      "tempo": 143.956,
+      "duration_ms": 433093,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "White Noise for Babies",
+      "track_name": "Soft White Noise",
+      "album_name": "Thinned Phaser",
+      "track_genre": "sleep",
+      "danceability": 0.205,
+      "energy": 0.005,
+      "key": 6,
+      "loudness": -35.515,
+      "mode": 0,
+      "speechiness": 0.0944,
+      "acousticness": 0.988,
+      "instrumentalness": 0.941,
+      "liveness": 0.128,
+      "valence": 0.0328,
+      "tempo": 131.405,
+      "duration_ms": 154010,
+      "time_signature": 4,
+      "explicit": false
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "e77bb1b3e99f",
+   "revision": 0,
+   "status": "partial",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "other_tool",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.0",
+     "file": "knowledge/genre_lexicon_1.0.json",
+     "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+     "genres": 113,
+     "entries": 195,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "based_on_assumptions": 1
+   },
+   "results": [
+    {
+     "row_id": 1,
+     "track_name": "Я свободен!",
+     "artists": "Кипелов",
+     "genre_input": "heavy-metal",
+     "genre_used": "heavy-metal",
+     "genre_source": "input",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.055238,
+     "potential_hit": false,
+     "rank_in_genre": null,
+     "version_of_row": null,
+     "genre_hit_rate": 0.0498,
+     "sources": {
+      "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "признаки считаются в шкалах Spotify, но это не проверено"
+     ],
+     "notes": [
+      "в жанре один трек, сравнивать не с чем"
+     ]
+    }
+   ],
+   "rejected": [
+    {
+     "row_id": 2,
+     "reason": "not_music",
+     "decided_by": "rule",
+     "genre_used": "sleep",
+     "message": "похоже на запись без музыки (речь, шум, звуки природы) по правилу 1.2, такие записи не оцениваю. Если это ошибка, исправьте тип записи через /feedback"
+    }
+   ],
+   "corrections_applied": [],
+   "warnings": [
+    {
+     "code": "features_scale_unknown",
+     "message": "признаки могут быть не в шкалах Spotify, тогда оценки неверны: модель училась только на признаках из Spotify"
+    }
+   ],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 13,
+  "title": "музыкант сомневается, что это не музыка, и отправляет на проверку",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "e77bb1b3e99f",
+    "row_id": 2,
+    "actor": "musician",
+    "action": "escalate",
+    "reason": "record_type_doubt"
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "status": "pending_review",
+   "event_id": "349ef8ef33e4",
+   "request_id": "e77bb1b3e99f",
+   "row_id": 2,
+   "action": "escalate",
+   "field": null,
+   "value_before": null,
+   "proposed_value": null,
+   "rows_affected": [
+    2
+   ],
+   "model_updated": false,
+   "knowledge_updated": false,
+   "what_changed": "трек передан на проверку, выдача не меняется до решения дата-инженера",
+   "next_step": "дата-инженер откроет запись, сверится с инструкцией и ответит решением с причиной (review.py)",
+   "updated_result": null
+  }
+ },
+ {
+  "step": 14,
+  "title": "исправить жанр на «rap» нельзя: такого жанра нет",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "72e1dbbf5559",
+    "row_id": 2,
+    "actor": "musician",
+    "action": "correct",
+    "field": "track_genre",
+    "proposed_value": "rap"
+   }
+  },
+  "http_status": 400,
+  "response": {
+   "status": "invalid_request",
+   "error": "invalid_correction",
+   "message": "proposed_value: жанра «rap» нет ни среди жанров модели, ни в словаре (похожих нет). Список жанров — GET /knowledge. Если подходящего нет, отправьте трек на проверку: action escalate, reason genre_doubt",
+   "suggestions": []
+  }
+ },
+ {
+  "step": 15,
+  "title": "дата-инженер не действует через API музыканта",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "9ff50e055558",
+    "row_id": 1,
+    "actor": "data_engineer",
+    "action": "select"
+   }
+  },
+  "http_status": 403,
+  "response": {
+   "status": "invalid_request",
+   "error": "role_not_allowed",
+   "message": "через /feedback действует только музыкант. Дата-инженер принимает или отклоняет правки командой review.py"
+  }
+ },
+ {
+  "step": 16,
+  "title": "выбрать трек, которого нет в выдаче, нельзя",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "e77bb1b3e99f",
+    "row_id": 2,
+    "actor": "musician",
+    "action": "select"
+   }
+  },
+  "http_status": 400,
+  "response": {
+   "status": "invalid_request",
+   "error": "row_not_ranked",
+   "message": "строка 2 не попала в выдачу (not_music), выбирать нечего"
+  }
+ },
+ {
+  "step": 17,
+  "title": "свободный текст не принимается",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "9ff50e055558",
+    "row_id": 1,
+    "actor": "musician",
+    "action": "reject",
+    "comment": "мне не нравится"
+   }
+  },
+  "http_status": 400,
+  "response": {
+   "status": "invalid_request",
+   "error": "unknown_field",
+   "message": "лишние поля: comment. Свободный текст не принимается, чтобы в журнал не попали личные данные"
+  }
+ },
+ {
+  "step": 18,
+  "title": "неизвестный request_id",
+  "request": {
+   "method": "POST",
+   "path": "/feedback",
+   "body": {
+    "request_id": "0000000000",
+    "row_id": 1,
+    "actor": "musician",
+    "action": "select"
+   }
+  },
+  "http_status": 404,
+  "response": {
+   "status": "invalid_request",
+   "error": "unknown_request",
+   "message": "запрос 0000000000 не найден: сервер помнит последние 50 запросов и забывает их после перезапуска, отправьте /rank заново"
+  }
+ },
+ {
+  "step": 19,
+  "title": "состояние сервиса со словарём 1.1",
+  "request": {
+   "method": "GET",
+   "path": "/health",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "status": "ready",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "model_error": null,
+   "fallback_error": null,
+   "genre_lexicon": "1.1",
+   "lexicon_error": null
+  }
+ },
+ {
+  "step": 20,
+  "title": "DaBaby, «хип-хоп», словарь 1.1",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "DaBaby;Roddy Ricch",
+      "track_name": "ROCKSTAR",
+      "album_name": "Drippy Drippy",
+      "track_genre": "хип-хоп",
+      "danceability": 0.746,
+      "energy": 0.69,
+      "key": 11,
+      "loudness": -7.956,
+      "mode": 1,
+      "speechiness": 0.164,
+      "acousticness": 0.247,
+      "instrumentalness": 0.0,
+      "liveness": 0.101,
+      "valence": 0.497,
+      "tempo": 89.979,
+      "duration_ms": 181733,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby;Roddy Ricch",
+      "track_name": "ROCKSTAR",
+      "album_name": "pov: it's 2020",
+      "track_genre": "хип-хоп",
+      "danceability": 0.746,
+      "energy": 0.69,
+      "key": 11,
+      "loudness": -7.956,
+      "mode": 1,
+      "speechiness": 0.164,
+      "acousticness": 0.247,
+      "instrumentalness": 0.0,
+      "liveness": 0.101,
+      "valence": 0.497,
+      "tempo": 89.979,
+      "duration_ms": 181733,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby",
+      "track_name": "BOP",
+      "album_name": "pov: it's 2019",
+      "track_genre": "хип-хоп",
+      "danceability": 0.77,
+      "energy": 0.786,
+      "key": 11,
+      "loudness": -3.909,
+      "mode": 1,
+      "speechiness": 0.368,
+      "acousticness": 0.189,
+      "instrumentalness": 0.0,
+      "liveness": 0.129,
+      "valence": 0.837,
+      "tempo": 126.764,
+      "duration_ms": 159714,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "DaBaby",
+      "track_name": "Ball If I Want To",
+      "album_name": "Drippy Drippy",
+      "track_genre": "хип-хоп",
+      "danceability": 0.902,
+      "energy": 0.669,
+      "key": 1,
+      "loudness": -5.049,
+      "mode": 1,
+      "speechiness": 0.457,
+      "acousticness": 0.161,
+      "instrumentalness": 0.0,
+      "liveness": 0.0728,
+      "valence": 0.628,
+      "tempo": 139.949,
+      "duration_ms": 112546,
+      "time_signature": 4,
+      "explicit": true
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "ac12924fd3e6",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.1",
+     "file": "knowledge/genre_lexicon_1.1.json",
+     "sha256": "e87886d895c6da0fc46e1d50595740fc29b59eea30caf4a7333ffc4a9eab6fe3",
+     "genres": 113,
+     "entries": 196,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 4,
+    "accepted": 4,
+    "rejected": 0,
+    "based_on_assumptions": 0
+   },
+   "results": [
+    {
+     "row_id": 1,
+     "track_name": "ROCKSTAR",
+     "artists": "DaBaby;Roddy Ricch",
+     "genre_input": "хип-хоп",
+     "genre_used": "hip-hop",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.7595,
+     "potential_hit": true,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.7105,
+     "sources": {
+      "genre": "словарь жанров 1.1: «хип-хоп» -> hip-hop",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": [
+      "оценка совпадает со строкой 2, место решил номер строки"
+     ]
+    },
+    {
+     "row_id": 2,
+     "track_name": "ROCKSTAR",
+     "artists": "DaBaby;Roddy Ricch",
+     "genre_input": "хип-хоп",
+     "genre_used": "hip-hop",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.7595,
+     "potential_hit": true,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.7105,
+     "sources": {
+      "genre": "словарь жанров 1.1: «хип-хоп» -> hip-hop",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": [
+      "оценка совпадает со строкой 1, место решил номер строки"
+     ]
+    },
+    {
+     "row_id": 4,
+     "track_name": "Ball If I Want To",
+     "artists": "DaBaby",
+     "genre_input": "хип-хоп",
+     "genre_used": "hip-hop",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.748949,
+     "potential_hit": true,
+     "rank_in_genre": 3,
+     "version_of_row": null,
+     "genre_hit_rate": 0.7105,
+     "sources": {
+      "genre": "словарь жанров 1.1: «хип-хоп» -> hip-hop",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "BOP",
+     "artists": "DaBaby",
+     "genre_input": "хип-хоп",
+     "genre_used": "hip-hop",
+     "genre_source": "lexicon",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.701956,
+     "potential_hit": true,
+     "rank_in_genre": 4,
+     "version_of_row": null,
+     "genre_hit_rate": 0.7105,
+     "sources": {
+      "genre": "словарь жанров 1.1: «хип-хоп» -> hip-hop",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [],
+     "notes": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 21,
+  "title": "Drake, «rap», словарь 1.1 (синоним отклонён)",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Drake;Wizkid;Kyla",
+      "track_name": "One Dance",
+      "album_name": "Views",
+      "track_genre": "rap",
+      "danceability": 0.792,
+      "energy": 0.625,
+      "key": 1,
+      "loudness": -5.609,
+      "mode": 1,
+      "speechiness": 0.0536,
+      "acousticness": 0.00776,
+      "instrumentalness": 0.0018,
+      "liveness": 0.329,
+      "valence": 0.37,
+      "tempo": 103.967,
+      "duration_ms": 173986,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Drake;21 Savage",
+      "track_name": "Jimmy Cooks (feat. 21 Savage)",
+      "album_name": "Honestly, Nevermind",
+      "track_genre": "rap",
+      "danceability": 0.529,
+      "energy": 0.673,
+      "key": 0,
+      "loudness": -4.711,
+      "mode": 1,
+      "speechiness": 0.175,
+      "acousticness": 0.000307,
+      "instrumentalness": 2.41e-06,
+      "liveness": 0.093,
+      "valence": 0.366,
+      "tempo": 165.921,
+      "duration_ms": 218364,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "Drake;Travis Scott",
+      "track_name": "Fair Trade (with Travis Scott)",
+      "album_name": "Certified Lover Boy",
+      "track_genre": "rap",
+      "danceability": 0.666,
+      "energy": 0.465,
+      "key": 1,
+      "loudness": -8.545,
+      "mode": 1,
+      "speechiness": 0.26,
+      "acousticness": 0.0503,
+      "instrumentalness": 0.0,
+      "liveness": 0.215,
+      "valence": 0.292,
+      "tempo": 167.937,
+      "duration_ms": 291175,
+      "time_signature": 4,
+      "explicit": true
+     },
+     {
+      "artists": "Drake;Wizkid;Kyla",
+      "track_name": "One Dance",
+      "album_name": "Views",
+      "track_genre": "rap",
+      "danceability": 0.788,
+      "energy": 0.605,
+      "key": 1,
+      "loudness": -5.586,
+      "mode": 1,
+      "speechiness": 0.0578,
+      "acousticness": 0.00899,
+      "instrumentalness": 0.00275,
+      "liveness": 0.318,
+      "valence": 0.427,
+      "tempo": 103.94,
+      "duration_ms": 173973,
+      "time_signature": 4,
+      "explicit": false
+     },
+     {
+      "artists": "Drake",
+      "track_name": "God's Plan",
+      "album_name": "Scorpion",
+      "track_genre": "rap",
+      "danceability": 0.754,
+      "energy": 0.449,
+      "key": 7,
+      "loudness": -9.211,
+      "mode": 1,
+      "speechiness": 0.109,
+      "acousticness": 0.0332,
+      "instrumentalness": 8.29e-05,
+      "liveness": 0.552,
+      "valence": 0.357,
+      "tempo": 77.169,
+      "duration_ms": 198973,
+      "time_signature": 4,
+      "explicit": true
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "6cd08ab29982",
+   "revision": 0,
+   "status": "ok",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "in_dataset",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.1",
+     "file": "knowledge/genre_lexicon_1.1.json",
+     "sha256": "e87886d895c6da0fc46e1d50595740fc29b59eea30caf4a7333ffc4a9eab6fe3",
+     "genres": 113,
+     "entries": 196,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "based_on_assumptions": 5
+   },
+   "results": [
+    {
+     "row_id": 2,
+     "track_name": "Jimmy Cooks (feat. 21 Savage)",
+     "artists": "Drake;21 Savage",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.22488,
+     "potential_hit": null,
+     "rank_in_genre": 1,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 5,
+     "track_name": "God's Plan",
+     "artists": "Drake",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.219757,
+     "potential_hit": null,
+     "rank_in_genre": 2,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 3,
+     "track_name": "Fair Trade (with Travis Scott)",
+     "artists": "Drake;Travis Scott",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.216171,
+     "potential_hit": null,
+     "rank_in_genre": 3,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 1,
+     "track_name": "One Dance",
+     "artists": "Drake;Wizkid;Kyla",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.210929,
+     "potential_hit": null,
+     "rank_in_genre": 4,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    },
+    {
+     "row_id": 4,
+     "track_name": "One Dance",
+     "artists": "Drake;Wizkid;Kyla",
+     "genre_input": "rap",
+     "genre_used": null,
+     "genre_source": "none",
+     "record_type": "песня",
+     "record_type_source": "rule",
+     "score": 0.206953,
+     "potential_hit": null,
+     "rank_in_genre": 5,
+     "version_of_row": null,
+     "genre_hit_rate": 0.2355,
+     "sources": {
+      "genre": "жанр не найден ни среди жанров модели, ни в словаре",
+      "record_type": "правило «тип записи» 1.2 (задание 6)",
+      "score": "модель C3 1.0, данные 1.1, без жанровой поправки: с оценками треков известных жанров это число сравнивать нельзя",
+      "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+     },
+     "assumptions": [
+      "жанр не распознан: оценка посчитана без жанровой поправки, метки «потенциальный хит» нет, сравнение только с треками, где жанр написан так же"
+     ],
+     "notes": [
+      "доли хитов для этого жанра нет, показана общая по train"
+     ],
+     "suggestions": []
+    }
+   ],
+   "rejected": [],
+   "corrections_applied": [],
+   "warnings": [
+    {
+     "code": "unknown_genre",
+     "rows": [
+      2,
+      5,
+      3,
+      1,
+      4
+     ],
+     "message": "жанр не найден ни среди жанров модели, ни в словаре: для этих треков нет жанровой части оценки и метки «потенциальный хит». Выберите жанр из подсказок или из GET /knowledge и исправьте его через /feedback"
+    }
+   ],
+   "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+   "human_decision_required": true
+  }
+ },
+ {
+  "step": 22,
+  "title": "правка rap -> hip-hop",
+  "request": {
+   "method": "GET",
+   "path": "/events/fbe083b27fe3",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "event_id": "fbe083b27fe3",
+   "time": "2026-12-14T18:35:13+00:00",
+   "request_id": "72e1dbbf5559",
+   "row_id": 1,
+   "action": "correct",
+   "field": "track_genre",
+   "value_before": null,
+   "proposed_value": "hip-hop",
+   "reason": null,
+   "status": "declined",
+   "decision": {
+    "decision": "decline",
+    "reason": "рэп — манера исполнения, а не жанр из 113: он бывает и в hip-hop, и в других жанрах, один синоним на всех был бы ошибкой. Исправление действует только в том запросе музыканта",
+    "goes_to": null,
+    "time": "2026-12-14T18:35:13+00:00"
+   },
+   "meaning": "отклонено, причина в decision.reason; в общие знания и данные не идёт"
+  }
+ },
+ {
+  "step": 23,
+  "title": "правка хип-хоп -> hip-hop",
+  "request": {
+   "method": "GET",
+   "path": "/events/fe96f2035083",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "event_id": "fe96f2035083",
+   "time": "2026-12-14T18:35:13+00:00",
+   "request_id": "caa1d1a83d26",
+   "row_id": 1,
+   "action": "correct",
+   "field": "track_genre",
+   "value_before": null,
+   "proposed_value": "hip-hop",
+   "reason": null,
+   "status": "accepted",
+   "decision": {
+    "decision": "accept",
+    "reason": "«хип-хоп» — это hip-hop по-русски, другой жанр тут не подразумевается; русских названий в словаре 1.0 нет",
+    "goes_to": "lexicon",
+    "time": "2026-12-14T18:35:13+00:00"
+   },
+   "meaning": "принято: войдёт в следующую версию словаря жанров"
+  }
+ },
+ {
+  "step": 24,
+  "title": "проверка «Soft White Noise»",
+  "request": {
+   "method": "GET",
+   "path": "/events/349ef8ef33e4",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "event_id": "349ef8ef33e4",
+   "time": "2026-12-14T18:35:13+00:00",
+   "request_id": "e77bb1b3e99f",
+   "row_id": 2,
+   "action": "escalate",
+   "field": null,
+   "value_before": null,
+   "proposed_value": null,
+   "reason": "record_type_doubt",
+   "status": "declined",
+   "decision": {
+    "decision": "decline",
+    "reason": "правило сработало верно: в названии white noise и жанр sleep, по инструкции 1.2 это «не музыка»; признаки это подтверждают: energy 0,005, instrumentalness 0,941",
+    "goes_to": null,
+    "time": "2026-12-14T18:35:13+00:00"
+   },
+   "meaning": "отклонено, причина в decision.reason; в общие знания и данные не идёт"
+  }
+ },
+ {
+  "step": 25,
+  "title": "выбор трека",
+  "request": {
+   "method": "GET",
+   "path": "/events/3aea77e7e1b8",
+   "body": null
+  },
+  "http_status": 200,
+  "response": {
+   "event_id": "3aea77e7e1b8",
+   "time": "2026-12-14T18:35:13+00:00",
+   "request_id": "9ff50e055558",
+   "row_id": 1,
+   "action": "select",
+   "field": null,
+   "value_before": null,
+   "proposed_value": null,
+   "reason": null,
+   "status": "recorded",
+   "decision": null,
+   "meaning": "записано, решения не требует"
+  }
+ },
+ {
+  "step": 26,
+  "title": "тот же «Soft White Noise» после решения",
+  "request": {
+   "method": "POST",
+   "path": "/rank",
+   "body": {
+    "features_source": "other_tool",
+    "tracks": [
+     {
+      "artists": "White Noise for Babies",
+      "track_name": "Soft White Noise",
+      "album_name": "Thinned Phaser",
+      "track_genre": "sleep",
+      "danceability": 0.205,
+      "energy": 0.005,
+      "key": 6,
+      "loudness": -35.515,
+      "mode": 0,
+      "speechiness": 0.0944,
+      "acousticness": 0.988,
+      "instrumentalness": 0.941,
+      "liveness": 0.128,
+      "valence": 0.0328,
+      "tempo": 131.405,
+      "duration_ms": 154010,
+      "time_signature": 4,
+      "explicit": false
+     }
+    ]
+   }
+  },
+  "http_status": 200,
+  "response": {
+   "request_id": "2d9b4b61c6a3",
+   "revision": 0,
+   "status": "rejected",
+   "mode": "pilot",
+   "config_version": "1.1",
+   "features_source": "other_tool",
+   "knowledge": {
+    "genre_lexicon": {
+     "version": "1.1",
+     "file": "knowledge/genre_lexicon_1.1.json",
+     "sha256": "e87886d895c6da0fc46e1d50595740fc29b59eea30caf4a7333ffc4a9eab6fe3",
+     "genres": 113,
+     "entries": 196,
+     "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+    },
+    "record_type_rule": {
+     "name": "тип записи",
+     "version": "1.2",
+     "guideline": "zadanie-6-annotation/annotation_guideline.md",
+     "code": "ranker/rules.py"
+    },
+    "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    }
+   },
+   "model": {
+    "name": "C3",
+    "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+    "model_version": "1.0",
+    "data_version": "1.1",
+    "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+   },
+   "counts": {
+    "received": 1,
+    "accepted": 0,
+    "rejected": 1,
+    "based_on_assumptions": 0
+   },
+   "results": [],
+   "rejected": [
+    {
+     "row_id": 1,
+     "reason": "not_music",
+     "decided_by": "rule",
+     "genre_used": "sleep",
+     "message": "похоже на запись без музыки (речь, шум, звуки природы) по правилу 1.2, такие записи не оцениваю. Если это ошибка, исправьте тип записи через /feedback"
+    }
+   ],
+   "corrections_applied": [],
+   "warnings": [
+    {
+     "code": "features_scale_unknown",
+     "message": "признаки могут быть не в шкалах Spotify, тогда оценки неверны: модель училась только на признаках из Spotify"
+    }
+   ],
+   "notice": "Ни одна строка не прошла проверку, причины в списке rejected.",
+   "human_decision_required": true
+  }
+ }
+]
