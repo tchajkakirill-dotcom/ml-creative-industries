@@ -1,0 +1,1287 @@
+{
+ "protocol": [
+  {
+   "step": "Готовность",
+   "path": "GET /health",
+   "http_status": 200,
+   "fact": "ready"
+  },
+  {
+   "step": "Оценка треков",
+   "path": "POST /rank",
+   "http_status": 200,
+   "fact": "ranked: 1-е место в жанре — Switchez"
+  },
+  {
+   "step": "Выбор трека",
+   "path": "POST /feedback",
+   "http_status": 200,
+   "fact": "recorded: выбор сохранён"
+  },
+  {
+   "step": "Подтверждение",
+   "path": "GET /events/<id>",
+   "http_status": 200,
+   "fact": "recorded"
+  },
+  {
+   "step": "Пустой ввод",
+   "path": "POST /rank",
+   "http_status": 400,
+   "fact": "error: empty_tracks"
+  },
+  {
+   "step": "Ошибка в полях",
+   "path": "POST /rank",
+   "http_status": 200,
+   "fact": "invalid_input: out_of_range, must_be_number"
+  },
+  {
+   "step": "Нет подходящих",
+   "path": "POST /rank",
+   "http_status": 200,
+   "fact": "no_matches: not_music"
+  },
+  {
+   "step": "Один трек в жанре",
+   "path": "POST /rank",
+   "http_status": 200,
+   "fact": "no_ranking: оценка есть, места нет"
+  },
+  {
+   "step": "Резервный режим",
+   "path": "POST /rank",
+   "http_status": 200,
+   "fact": "fallback: 7 карточек без порядка"
+  },
+  {
+   "step": "Выбор без модели",
+   "path": "POST /feedback",
+   "http_status": 200,
+   "fact": "recorded: выбор сохранён"
+  }
+ ],
+ "calls": [
+  {
+   "n": 1,
+   "note": "health",
+   "method": "GET",
+   "path": "/health",
+   "request": null,
+   "http_status": 200,
+   "ms": 32,
+   "response": {
+    "status": "ready",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "model_error": null,
+    "fallback_error": null,
+    "genre_lexicon": "1.0",
+    "lexicon_error": null,
+    "alpha": {
+     "simulate_failure": false,
+     "module": "zadanie-12-knowledge-hitl/ranker",
+     "model_files_sha256": {
+      "model/model.json": "77c6a224fd06cf6dda2d19a01155ed1de1bc3413be6d466b2f972b41c4310087",
+      "model/genre_rates.json": "9fd9d9d1d9adf4fb67ad1c21b2f6805dc6d8f4d4d73d80c9f0f1e55930bcb044"
+     }
+    }
+   }
+  },
+  {
+   "n": 2,
+   "note": "нормальная выдача",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.86",
+      "energy": "0.496",
+      "key": "9",
+      "loudness": "-8.013",
+      "mode": "0",
+      "speechiness": "0.349",
+      "acousticness": "0.0266",
+      "instrumentalness": "0.0",
+      "liveness": "0.1",
+      "valence": "0.756",
+      "tempo": "87.807",
+      "duration_ms": "383426",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "It's On",
+      "album_name": "It's On (Dr. Dre) 187um Killa",
+      "track_genre": "hardcore",
+      "danceability": "0.771",
+      "energy": "0.912",
+      "key": "1",
+      "loudness": "-5.06",
+      "mode": "1",
+      "speechiness": "0.141",
+      "acousticness": "0.0136",
+      "instrumentalness": "1.38e-06",
+      "liveness": "0.0632",
+      "valence": "0.616",
+      "tempo": "92.516",
+      "duration_ms": "302200",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E;Ice Cube",
+      "track_name": "No More ?'s",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.958",
+      "energy": "0.652",
+      "key": "7",
+      "loudness": "-8.978",
+      "mode": "1",
+      "speechiness": "0.243",
+      "acousticness": "0.0164",
+      "instrumentalness": "3.95e-06",
+      "liveness": "0.328",
+      "valence": "0.559",
+      "tempo": "105.663",
+      "duration_ms": "235733",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Switchez",
+      "album_name": "Impact of A Legend",
+      "track_genre": "hardcore",
+      "danceability": "0.895",
+      "energy": "0.874",
+      "key": "4",
+      "loudness": "-1.906",
+      "mode": "0",
+      "speechiness": "0.194",
+      "acousticness": "0.0172",
+      "instrumentalness": "5.83e-06",
+      "liveness": "0.102",
+      "valence": "0.701",
+      "tempo": "93.019",
+      "duration_ms": "269453",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E;Dr. Dre;MC Ren",
+      "track_name": "Eazy-Duz-It",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.818",
+      "energy": "0.587",
+      "key": "7",
+      "loudness": "-7.527",
+      "mode": "1",
+      "speechiness": "0.315",
+      "acousticness": "0.0645",
+      "instrumentalness": "0.0",
+      "liveness": "0.359",
+      "valence": "0.62",
+      "tempo": "90.939",
+      "duration_ms": "261200",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Boyz-N-The-Hood",
+      "album_name": "N.W.A. And The Posse",
+      "track_genre": "hardcore",
+      "danceability": "0.785",
+      "energy": "0.479",
+      "key": "3",
+      "loudness": "-10.247",
+      "mode": "1",
+      "speechiness": "0.362",
+      "acousticness": "0.0417",
+      "instrumentalness": "3.5e-05",
+      "liveness": "0.334",
+      "valence": "0.727",
+      "tempo": "87.691",
+      "duration_ms": "339893",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Real Muthaphuckkin G's",
+      "album_name": "It's On (Dr. Dre) 187um Killa",
+      "track_genre": "funk",
+      "danceability": "0.735",
+      "energy": "0.797",
+      "key": "11",
+      "loudness": "-4.611",
+      "mode": "0",
+      "speechiness": "0.285",
+      "acousticness": "0.0174",
+      "instrumentalness": "0.0",
+      "liveness": "0.62",
+      "valence": "0.731",
+      "tempo": "170.444",
+      "duration_ms": "332626",
+      "time_signature": "4",
+      "explicit": "True"
+     }
+    ]
+   },
+   "http_status": 200,
+   "ms": 31,
+   "response": {
+    "request_id": "7b81cfb93e4b",
+    "revision": 0,
+    "status": "ok",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 7,
+     "accepted": 7,
+     "rejected": 0,
+     "based_on_assumptions": 0
+    },
+    "results": [
+     {
+      "row_id": 4,
+      "track_name": "Switchez",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.303961,
+      "potential_hit": false,
+      "rank_in_genre": 1,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 3,
+      "track_name": "No More ?'s",
+      "artists": "Eazy-E;Ice Cube",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.303007,
+      "potential_hit": false,
+      "rank_in_genre": 2,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 2,
+      "track_name": "It's On",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.282517,
+      "potential_hit": false,
+      "rank_in_genre": 3,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 5,
+      "track_name": "Eazy-Duz-It",
+      "artists": "Eazy-E;Dr. Dre;MC Ren",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.261014,
+      "potential_hit": false,
+      "rank_in_genre": 4,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 6,
+      "track_name": "Boyz-N-The-Hood",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.22752,
+      "potential_hit": false,
+      "rank_in_genre": 5,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 1,
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "версия",
+      "record_type_source": "rule",
+      "score": 0.270028,
+      "potential_hit": false,
+      "rank_in_genre": null,
+      "version_of_row": 6,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": [
+       "версия песни из строки 6, с ней не сравнивается"
+      ]
+     },
+     {
+      "row_id": 7,
+      "track_name": "Real Muthaphuckkin G's",
+      "artists": "Eazy-E",
+      "genre_input": "funk",
+      "genre_used": "funk",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.132193,
+      "potential_hit": false,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.1725,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": [
+       "в жанре один трек, сравнивать не с чем"
+      ]
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [],
+    "warnings": [],
+    "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+    "human_decision_required": true,
+    "outcome": "ranked",
+    "outcome_message": "порядок посчитан моделью C3",
+    "what_you_can_do": "выберите трек и отправьте выбор через /feedback (action select)"
+   }
+  },
+  {
+   "n": 3,
+   "note": "выбор",
+   "method": "POST",
+   "path": "/feedback",
+   "request": {
+    "request_id": "7b81cfb93e4b",
+    "row_id": 4,
+    "actor": "musician",
+    "action": "select"
+   },
+   "http_status": 200,
+   "ms": 15,
+   "response": {
+    "status": "recorded",
+    "event_id": "a5cf1cf6a1d7",
+    "request_id": "7b81cfb93e4b",
+    "row_id": 4,
+    "action": "select",
+    "field": null,
+    "value_before": null,
+    "proposed_value": null,
+    "rows_affected": [
+     4
+    ],
+    "model_updated": false,
+    "knowledge_updated": false,
+    "what_changed": "выбор записан, выдача не меняется",
+    "next_step": "после выхода трека можно сообщить его популярность, это пойдёт в проверку модели",
+    "updated_result": null
+   }
+  },
+  {
+   "n": 4,
+   "note": "подтверждение выбора",
+   "method": "GET",
+   "path": "/events/a5cf1cf6a1d7",
+   "request": null,
+   "http_status": 200,
+   "ms": 32,
+   "response": {
+    "event_id": "a5cf1cf6a1d7",
+    "time": "2026-12-14T19:00:36+00:00",
+    "request_id": "7b81cfb93e4b",
+    "row_id": 4,
+    "action": "select",
+    "field": null,
+    "value_before": null,
+    "proposed_value": null,
+    "reason": null,
+    "status": "recorded",
+    "decision": null,
+    "meaning": "записано, решения не требует"
+   }
+  },
+  {
+   "n": 5,
+   "note": "ошибка ввода",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": []
+   },
+   "http_status": 400,
+   "ms": 31,
+   "response": {
+    "status": "invalid_request",
+    "error": "empty_tracks",
+    "message": "список tracks пустой"
+   }
+  },
+  {
+   "n": 6,
+   "note": "ошибка в полях строки",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.86",
+      "energy": "0.496",
+      "key": "9",
+      "loudness": 5,
+      "mode": "0",
+      "speechiness": "0.349",
+      "acousticness": "0.0266",
+      "instrumentalness": "0.0",
+      "liveness": "0.1",
+      "valence": "0.756",
+      "tempo": "быстро",
+      "duration_ms": "383426",
+      "time_signature": "4",
+      "explicit": "True"
+     }
+    ]
+   },
+   "http_status": 200,
+   "ms": 16,
+   "response": {
+    "request_id": "0ff0ef81822d",
+    "revision": 0,
+    "status": "rejected",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 1,
+     "accepted": 0,
+     "rejected": 1,
+     "based_on_assumptions": 0
+    },
+    "results": [],
+    "rejected": [
+     {
+      "row_id": 1,
+      "reason": "invalid_fields",
+      "errors": [
+       {
+        "field": "loudness",
+        "code": "out_of_range",
+        "message": "loudness = 5 вне диапазона train [-43.504; 3.156], такие значения модель не видела"
+       },
+       {
+        "field": "tempo",
+        "code": "must_be_number",
+        "message": "tempo: нужно число, получено 'быстро'"
+       }
+      ]
+     }
+    ],
+    "corrections_applied": [],
+    "warnings": [],
+    "notice": "Ни одна строка не прошла проверку, причины в списке rejected.",
+    "human_decision_required": true,
+    "outcome": "invalid_input",
+    "outcome_message": "ни одна строка не прошла проверку полей, оценивать нечего; ошибки по каждой строке в rejected",
+    "what_you_can_do": "исправьте значения в таблице и отправьте /rank заново"
+   }
+  },
+  {
+   "n": 7,
+   "note": "no_matches",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "White Noise for Babies",
+      "track_name": "Soft White Noise",
+      "album_name": "Thinned Phaser",
+      "track_genre": "sleep",
+      "danceability": 0.205,
+      "energy": 0.005,
+      "key": 6,
+      "loudness": -35.515,
+      "mode": 0,
+      "speechiness": 0.0944,
+      "acousticness": 0.988,
+      "instrumentalness": 0.941,
+      "liveness": 0.128,
+      "valence": 0.0328,
+      "tempo": 131.405,
+      "duration_ms": 154010,
+      "time_signature": 4,
+      "explicit": false
+     }
+    ]
+   },
+   "http_status": 200,
+   "ms": 15,
+   "response": {
+    "request_id": "eb0cc367e530",
+    "revision": 0,
+    "status": "rejected",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 1,
+     "accepted": 0,
+     "rejected": 1,
+     "based_on_assumptions": 0
+    },
+    "results": [],
+    "rejected": [
+     {
+      "row_id": 1,
+      "reason": "not_music",
+      "decided_by": "rule",
+      "genre_used": "sleep",
+      "message": "похоже на запись без музыки (речь, шум, звуки природы) по правилу 1.2, такие записи не оцениваю. Если это ошибка, исправьте тип записи через /feedback"
+     }
+    ],
+    "corrections_applied": [],
+    "warnings": [],
+    "notice": "Ни одна строка не прошла проверку, причины в списке rejected.",
+    "human_decision_required": true,
+    "outcome": "no_matches",
+    "outcome_message": "данные в порядке, но ни один трек не подошёл для оценки (например, запись без музыки), причины в rejected",
+    "what_you_can_do": "если правило ошиблось, оспорьте его через /feedback (correct или escalate)"
+   }
+  },
+  {
+   "n": 8,
+   "note": "no_ranking",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Кипелов",
+      "track_name": "Я свободен!",
+      "album_name": "Вавилон",
+      "track_genre": "heavy-metal",
+      "danceability": 0.357,
+      "energy": 0.654,
+      "key": 11,
+      "loudness": -6.144,
+      "mode": 0,
+      "speechiness": 0.0423,
+      "acousticness": 0.0841,
+      "instrumentalness": 0.000576,
+      "liveness": 0.121,
+      "valence": 0.178,
+      "tempo": 143.956,
+      "duration_ms": 433093,
+      "time_signature": 4,
+      "explicit": false
+     }
+    ]
+   },
+   "http_status": 200,
+   "ms": 0,
+   "response": {
+    "request_id": "0e75c36854ed",
+    "revision": 0,
+    "status": "ok",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C3",
+      "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+      "model_version": "1.0",
+      "data_version": "1.1",
+      "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+     }
+    },
+    "model": {
+     "name": "C3",
+     "description": "логистическая регрессия: 14 аудиопризнаков + жанр (задание 7)",
+     "model_version": "1.0",
+     "data_version": "1.1",
+     "weights_sha256": "c2883778370a4f03b9ad9483628b12a25a5dfcb3274a14cc1ac2fa9b116e675d"
+    },
+    "counts": {
+     "received": 1,
+     "accepted": 1,
+     "rejected": 0,
+     "based_on_assumptions": 0
+    },
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Я свободен!",
+      "artists": "Кипелов",
+      "genre_input": "heavy-metal",
+      "genre_used": "heavy-metal",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": 0.055238,
+      "potential_hit": false,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.0498,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель C3 1.0, данные 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": [
+       "в жанре один трек, сравнивать не с чем"
+      ]
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [],
+    "warnings": [],
+    "notice": "Экспериментально. В проверке модель в среднем угадывала порядок в 53,6 % пар треков одного исполнителя и одного жанра (пары с разницей популярности от 10 пунктов), случайный выбор дал бы 50 %. Из треков с меткой «потенциальный хит» хитами оказалась примерно половина (precision 0,518). score — это оценка модели от 0 до 1 для сравнения треков внутри жанра, а не вероятность успеха. Известность исполнителя, продвижение и плейлисты модель не учитывает. Откуда взяты жанр и тип записи, написано в sources каждой карточки, а предположения — в assumptions.",
+    "human_decision_required": true,
+    "outcome": "no_ranking",
+    "outcome_message": "треки проверены и оценены, но сравнить не с чем: в каждом жанре по одному треку или жанр не распознан",
+    "what_you_can_do": "добавьте другие треки того же жанра или исправьте жанр (/feedback, action correct)"
+   }
+  },
+  {
+   "n": 9,
+   "note": "health в резервном режиме",
+   "method": "GET",
+   "path": "/health",
+   "request": null,
+   "http_status": 200,
+   "ms": 16,
+   "response": {
+    "status": "fallback",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "model": {
+     "name": "C1",
+     "description": "доля хитов в жанре по train (задание 7), резервный путь",
+     "data_version": "1.1",
+     "reason": "основной путь отключён флагом --simulate-failure (модель C3 считается недоступной)"
+    },
+    "model_error": "основной путь отключён флагом --simulate-failure (модель C3 считается недоступной)",
+    "fallback_error": null,
+    "genre_lexicon": "1.0",
+    "lexicon_error": null,
+    "alpha": {
+     "simulate_failure": true,
+     "module": "zadanie-12-knowledge-hitl/ranker",
+     "model_files_sha256": {
+      "model/model.json": "77c6a224fd06cf6dda2d19a01155ed1de1bc3413be6d466b2f972b41c4310087",
+      "model/genre_rates.json": "9fd9d9d1d9adf4fb67ad1c21b2f6805dc6d8f4d4d73d80c9f0f1e55930bcb044"
+     }
+    }
+   }
+  },
+  {
+   "n": 10,
+   "note": "fallback",
+   "method": "POST",
+   "path": "/rank",
+   "request": {
+    "features_source": "in_dataset",
+    "tracks": [
+     {
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.86",
+      "energy": "0.496",
+      "key": "9",
+      "loudness": "-8.013",
+      "mode": "0",
+      "speechiness": "0.349",
+      "acousticness": "0.0266",
+      "instrumentalness": "0.0",
+      "liveness": "0.1",
+      "valence": "0.756",
+      "tempo": "87.807",
+      "duration_ms": "383426",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "It's On",
+      "album_name": "It's On (Dr. Dre) 187um Killa",
+      "track_genre": "hardcore",
+      "danceability": "0.771",
+      "energy": "0.912",
+      "key": "1",
+      "loudness": "-5.06",
+      "mode": "1",
+      "speechiness": "0.141",
+      "acousticness": "0.0136",
+      "instrumentalness": "1.38e-06",
+      "liveness": "0.0632",
+      "valence": "0.616",
+      "tempo": "92.516",
+      "duration_ms": "302200",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E;Ice Cube",
+      "track_name": "No More ?'s",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.958",
+      "energy": "0.652",
+      "key": "7",
+      "loudness": "-8.978",
+      "mode": "1",
+      "speechiness": "0.243",
+      "acousticness": "0.0164",
+      "instrumentalness": "3.95e-06",
+      "liveness": "0.328",
+      "valence": "0.559",
+      "tempo": "105.663",
+      "duration_ms": "235733",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Switchez",
+      "album_name": "Impact of A Legend",
+      "track_genre": "hardcore",
+      "danceability": "0.895",
+      "energy": "0.874",
+      "key": "4",
+      "loudness": "-1.906",
+      "mode": "0",
+      "speechiness": "0.194",
+      "acousticness": "0.0172",
+      "instrumentalness": "5.83e-06",
+      "liveness": "0.102",
+      "valence": "0.701",
+      "tempo": "93.019",
+      "duration_ms": "269453",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E;Dr. Dre;MC Ren",
+      "track_name": "Eazy-Duz-It",
+      "album_name": "Eternal E",
+      "track_genre": "hardcore",
+      "danceability": "0.818",
+      "energy": "0.587",
+      "key": "7",
+      "loudness": "-7.527",
+      "mode": "1",
+      "speechiness": "0.315",
+      "acousticness": "0.0645",
+      "instrumentalness": "0.0",
+      "liveness": "0.359",
+      "valence": "0.62",
+      "tempo": "90.939",
+      "duration_ms": "261200",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Boyz-N-The-Hood",
+      "album_name": "N.W.A. And The Posse",
+      "track_genre": "hardcore",
+      "danceability": "0.785",
+      "energy": "0.479",
+      "key": "3",
+      "loudness": "-10.247",
+      "mode": "1",
+      "speechiness": "0.362",
+      "acousticness": "0.0417",
+      "instrumentalness": "3.5e-05",
+      "liveness": "0.334",
+      "valence": "0.727",
+      "tempo": "87.691",
+      "duration_ms": "339893",
+      "time_signature": "4",
+      "explicit": "True"
+     },
+     {
+      "artists": "Eazy-E",
+      "track_name": "Real Muthaphuckkin G's",
+      "album_name": "It's On (Dr. Dre) 187um Killa",
+      "track_genre": "funk",
+      "danceability": "0.735",
+      "energy": "0.797",
+      "key": "11",
+      "loudness": "-4.611",
+      "mode": "0",
+      "speechiness": "0.285",
+      "acousticness": "0.0174",
+      "instrumentalness": "0.0",
+      "liveness": "0.62",
+      "valence": "0.731",
+      "tempo": "170.444",
+      "duration_ms": "332626",
+      "time_signature": "4",
+      "explicit": "True"
+     }
+    ]
+   },
+   "http_status": 200,
+   "ms": 15,
+   "response": {
+    "request_id": "6f4a7f9318d5",
+    "revision": 0,
+    "status": "fallback",
+    "mode": "pilot",
+    "config_version": "1.1",
+    "features_source": "in_dataset",
+    "knowledge": {
+     "genre_lexicon": {
+      "version": "1.0",
+      "file": "knowledge/genre_lexicon_1.0.json",
+      "sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786",
+      "genres": 113,
+      "entries": 195,
+      "canonical_source": "113 жанров train набора 1.1 (model/model.json), таксономия жанров Spotify Tracks Dataset"
+     },
+     "record_type_rule": {
+      "name": "тип записи",
+      "version": "1.2",
+      "guideline": "zadanie-6-annotation/annotation_guideline.md",
+      "code": "ranker/rules.py"
+     },
+     "feature_ranges": "минимум и максимум каждого признака на train набора 1.1",
+     "model": {
+      "name": "C1",
+      "description": "доля хитов в жанре по train (задание 7), резервный путь",
+      "data_version": "1.1",
+      "reason": "основной путь отключён флагом --simulate-failure (модель C3 считается недоступной)"
+     }
+    },
+    "model": {
+     "name": "C1",
+     "description": "доля хитов в жанре по train (задание 7), резервный путь",
+     "data_version": "1.1",
+     "reason": "основной путь отключён флагом --simulate-failure (модель C3 считается недоступной)"
+    },
+    "counts": {
+     "received": 7,
+     "accepted": 7,
+     "rejected": 0,
+     "based_on_assumptions": 0
+    },
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Boyz-N-The-Hood - Remix",
+      "artists": "Eazy-E;Ice Cube;DJ Yella",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "версия",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 2,
+      "track_name": "It's On",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 3,
+      "track_name": "No More ?'s",
+      "artists": "Eazy-E;Ice Cube",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 4,
+      "track_name": "Switchez",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 5,
+      "track_name": "Eazy-Duz-It",
+      "artists": "Eazy-E;Dr. Dre;MC Ren",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 6,
+      "track_name": "Boyz-N-The-Hood",
+      "artists": "Eazy-E",
+      "genre_input": "hardcore",
+      "genre_used": "hardcore",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.2533,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     },
+     {
+      "row_id": 7,
+      "track_name": "Real Muthaphuckkin G's",
+      "artists": "Eazy-E",
+      "genre_input": "funk",
+      "genre_used": "funk",
+      "genre_source": "input",
+      "record_type": "песня",
+      "record_type_source": "rule",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null,
+      "genre_hit_rate": 0.1725,
+      "sources": {
+       "genre": "название совпало с жанром модели (жанры train набора 1.1)",
+       "record_type": "правило «тип записи» 1.2 (задание 6)",
+       "score": "модель недоступна, доля хитов жанра по train 1.1",
+       "feature_ranges": "минимум и максимум каждого признака на train набора 1.1"
+      },
+      "assumptions": [],
+      "notes": []
+     }
+    ],
+    "rejected": [],
+    "corrections_applied": [],
+    "warnings": [],
+    "notice": "Модель недоступна, порядок не рассчитан. Показана только доля хитов жанра по обучающей выборке (у всех треков одного жанра она одинаковая, поэтому это не прогноз).",
+    "human_decision_required": true,
+    "outcome": "fallback",
+    "outcome_message": "модель недоступна, работает резерв: порядка нет, показана доля хитов жанра по train",
+    "what_you_can_do": "трек всё равно можно выбрать через /feedback; порядок появится, когда модель снова загрузится"
+   }
+  },
+  {
+   "n": 11,
+   "note": "выбор в резервном режиме",
+   "method": "POST",
+   "path": "/feedback",
+   "request": {
+    "request_id": "6f4a7f9318d5",
+    "row_id": 4,
+    "actor": "musician",
+    "action": "select"
+   },
+   "http_status": 200,
+   "ms": 16,
+   "response": {
+    "status": "recorded",
+    "event_id": "61a32bb20082",
+    "request_id": "6f4a7f9318d5",
+    "row_id": 4,
+    "action": "select",
+    "field": null,
+    "value_before": null,
+    "proposed_value": null,
+    "rows_affected": [
+     4
+    ],
+    "model_updated": false,
+    "knowledge_updated": false,
+    "what_changed": "выбор записан, выдача не меняется",
+    "next_step": "после выхода трека можно сообщить его популярность, это пойдёт в проверку модели",
+    "updated_result": null
+   }
+  }
+ ]
+}
