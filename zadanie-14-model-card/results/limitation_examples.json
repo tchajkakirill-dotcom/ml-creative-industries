@@ -1,0 +1,594 @@
+{
+ "system": {
+  "alpha": "zadanie-13-alpha",
+  "module": "zadanie-12-knowledge-hitl/ranker",
+  "model_version": "1.0",
+  "mode": "pilot",
+  "lexicon_file": "knowledge/genre_lexicon_1.0.json",
+  "model_sha256": "77c6a224fd06cf6dda2d19a01155ed1de1bc3413be6d466b2f972b41c4310087",
+  "fallback_sha256": "9fd9d9d1d9adf4fb67ad1c21b2f6805dc6d8f4d4d73d80c9f0f1e55930bcb044",
+  "lexicon_sha256": "ddd9926c4f1c0f92418f7ce7460b380765af7258e077956af5cffe7ae60d7786"
+ },
+ "cases": [
+  {
+   "id": "L1",
+   "segment": "речь в музыкальном жанре (garage, funk)",
+   "input": "строка набора",
+   "sent": "«Trolls - Teil 1» (аудиоспектакль, speechiness 0,91) и «That's How It Is - Skit» (0,891) с их жанрами",
+   "expected_without_limitation": "обе записи отклонены как «не музыка»",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Trolls - Teil 1",
+      "genre_input": "garage",
+      "genre_used": "garage",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.2308,
+      "potential_hit": false,
+      "rank_in_genre": null,
+      "version_of_row": null
+     },
+     {
+      "row_id": 2,
+      "track_name": "That's How It Is - Skit",
+      "genre_input": "funk",
+      "genre_used": "funk",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.1223,
+      "potential_hit": false,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": []
+   },
+   "confirmed": true,
+   "note": "правило 1.2 считает речь «не музыкой» только в жанрах comedy, children, kids, sleep, study; в garage и funk речь проходит и получает оценку модели"
+  },
+  {
+   "id": "L2",
+   "segment": "музыка с «шумовыми» словами в названии в фоновом жанре",
+   "input": "изменённая строка",
+   "sent": "фортепианная пьеса «The Sound of Rain» (BigRicePiano), жанр заменён на ambient; для сравнения та же строка с жанром piano (в наборе у неё anime)",
+   "expected_without_limitation": "в обоих случаях трек оценён",
+   "http_status": 200,
+   "observed": {
+    "ambient": {
+     "status": "rejected",
+     "outcome": "no_matches",
+     "results": [],
+     "rejected": [
+      {
+       "row_id": 1,
+       "reason": "not_music",
+       "errors": []
+      }
+     ],
+     "warnings": []
+    },
+    "piano": {
+     "status": "ok",
+     "outcome": "no_ranking",
+     "results": [
+      {
+       "row_id": 1,
+       "track_name": "The Sound of Rain",
+       "genre_input": "piano",
+       "genre_used": "piano",
+       "genre_source": "input",
+       "record_type": "песня",
+       "score": 0.5997,
+       "potential_hit": true,
+       "rank_in_genre": null,
+       "version_of_row": null
+      }
+     ],
+     "rejected": [],
+     "warnings": []
+    }
+   },
+   "confirmed": true,
+   "note": "в фоновых жанрах (sleep, study, ambient, new-age, chill, children, kids) слова «sound of rain» считаются признаком записи природы; жанр ambient для этой пьесы выбрал я, в наборе у неё anime"
+  },
+  {
+   "id": "L3",
+   "segment": "порядок своих треков одного жанра (alternative)",
+   "input": "строка набора",
+   "sent": "IN MY REMAINS (popularity 63) и The Catalyst (36), Linkin Park",
+   "expected_without_limitation": "первым стоит IN MY REMAINS",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "ranked",
+    "results": [
+     {
+      "row_id": 2,
+      "track_name": "The Catalyst",
+      "genre_input": "alternative",
+      "genre_used": "alternative",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.2082,
+      "potential_hit": false,
+      "rank_in_genre": 1,
+      "version_of_row": null
+     },
+     {
+      "row_id": 1,
+      "track_name": "IN MY REMAINS",
+      "genre_input": "alternative",
+      "genre_used": "alternative",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.2079,
+      "potential_hit": false,
+      "rank_in_genre": 2,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [],
+    "popularity": {
+     "IN MY REMAINS": 63.0,
+     "The Catalyst": 36.0
+    },
+    "score_gap": 0.0003
+   },
+   "confirmed": true,
+   "note": "оценки отличаются в четвёртом знаке, порядок по сути случайный; это пример M1 из задания 8, в жанре alternative ROC-AUC C3 внутри жанра 0,29"
+  },
+  {
+   "id": "L4",
+   "segment": "версии без пометки, которую знает правило (Lofi)",
+   "input": "строка набора",
+   "sent": "«Gulabi - Lofi» (popularity 36)",
+   "expected_without_limitation": "тип «версия»",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Gulabi - Lofi",
+      "genre_input": "pop-film",
+      "genre_used": "pop-film",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.9644,
+      "potential_hit": true,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [],
+    "popularity": 36.0
+   },
+   "confirmed": true,
+   "note": "два отдельных факта. Слова Lofi нет в списке пометок версий правила 1.2 (в задании 6 Lofi оставлен, потому что это бывает и жанром). И отдельно модель даёт треку 0,964 и метку хита при popularity 36; метка от типа записи не зависит, у версии она была бы такой же"
+  },
+  {
+   "id": "L5",
+   "segment": "копии одной записи (альбом и сборник)",
+   "input": "строка набора",
+   "sent": "Lund — Broken: альбом «Broken» (popularity 72) и сборник «Halloween & Alternative» (0)",
+   "expected_without_limitation": "модель не может их различить; система хотя бы показывает, что это одна песня",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "ranked",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Broken",
+      "genre_input": "chill",
+      "genre_used": "chill",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.8542,
+      "potential_hit": true,
+      "rank_in_genre": 1,
+      "version_of_row": null
+     },
+     {
+      "row_id": 2,
+      "track_name": "Broken",
+      "genre_input": "chill",
+      "genre_used": "chill",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.8542,
+      "potential_hit": true,
+      "rank_in_genre": 2,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [],
+    "popularity": {
+     "Broken": 72.0,
+     "Halloween & Alternative": 0.0
+    }
+   },
+   "confirmed": true,
+   "note": "аудиопризнаки одинаковые, оценка одинаковая 0,854, у обеих метка хита; при этом копии получают места 1 и 2, как две разные песни. Это D1 из задания 8: популярность зависит от релиза, а не только от звука"
+  },
+  {
+   "id": "L6",
+   "segment": "новый жанр (нет среди 113 жанров и в словаре)",
+   "input": "изменённая строка",
+   "sent": "Lund — Broken, жанр заменён на «phonk»",
+   "expected_without_limitation": "трек оценён с учётом жанра",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Broken",
+      "genre_input": "phonk",
+      "genre_used": null,
+      "genre_source": "none",
+      "record_type": "песня",
+      "score": 0.3088,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [
+     "unknown_genre"
+    ]
+   },
+   "confirmed": true,
+   "note": "жанровой части оценки нет, метки хита нет, есть предупреждение unknown_genre. Оценка 0,309 вместо 0,854 с жанром chill"
+  },
+  {
+   "id": "L7",
+   "segment": "жанр, написанный по-русски",
+   "input": "изменённая строка",
+   "sent": "Lund — Broken, жанр заменён на «хип-хоп»",
+   "expected_without_limitation": "жанр узнан как hip-hop",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Broken",
+      "genre_input": "хип-хоп",
+      "genre_used": null,
+      "genre_source": "none",
+      "record_type": "песня",
+      "score": 0.3088,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [
+     "unknown_genre"
+    ]
+   },
+   "confirmed": true,
+   "note": "в словаре 1.0 русских названий нет; «хип-хоп» добавлен только в словарь 1.1 после решения дата-инженера (задание 12), а alpha работает на 1.0"
+  },
+  {
+   "id": "L8",
+   "segment": "признаки не из Spotify",
+   "input": "изменённая строка",
+   "sent": "та же строка с features_source = other_tool",
+   "expected_without_limitation": "система проверяет шкалы или не ставит оценку",
+   "http_status": 200,
+   "observed": {
+    "in_dataset": {
+     "status": "ok",
+     "outcome": "no_ranking",
+     "results": [
+      {
+       "row_id": 1,
+       "track_name": "Broken",
+       "genre_input": "chill",
+       "genre_used": "chill",
+       "genre_source": "input",
+       "record_type": "песня",
+       "score": 0.8542,
+       "potential_hit": true,
+       "rank_in_genre": null,
+       "version_of_row": null
+      }
+     ],
+     "rejected": [],
+     "warnings": []
+    },
+    "other_tool": {
+     "status": "ok",
+     "outcome": "no_ranking",
+     "results": [
+      {
+       "row_id": 1,
+       "track_name": "Broken",
+       "genre_input": "chill",
+       "genre_used": "chill",
+       "genre_source": "input",
+       "record_type": "песня",
+       "score": 0.8542,
+       "potential_hit": true,
+       "rank_in_genre": null,
+       "version_of_row": null
+      }
+     ],
+     "rejected": [],
+     "warnings": [
+      "features_scale_unknown"
+     ]
+    }
+   },
+   "confirmed": true,
+   "note": "система только предупреждает (features_scale_unknown); проверить шкалу она не может, оценка считается как обычно"
+  },
+  {
+   "id": "L9",
+   "segment": "признаки в другой шкале, но внутри диапазонов train",
+   "input": "изменённая строка",
+   "sent": "Lund — Broken, danceability 0.83 -> 0.415, loudness -2.052 -> -14.0 (как если бы их посчитала другая программа)",
+   "expected_without_limitation": "отказ или пометка именно у этих значений",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Broken",
+      "genre_input": "chill",
+      "genre_used": "chill",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.8101,
+      "potential_hit": true,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": [
+     "features_scale_unknown"
+    ],
+    "score_spotify": 0.8542
+   },
+   "confirmed": true,
+   "note": "есть только общее предупреждение из-за other_tool; сами значения не проверяются, оценка 0,810 вместо 0,854, метка хита осталась. Проверка диапазонов ловит только значения вне train (L10)"
+  },
+  {
+   "id": "L9b",
+   "segment": "признаки в другой шкале, а в features_source написано in_dataset",
+   "input": "изменённая строка",
+   "sent": "те же изменённые значения, что в L9, но features_source = in_dataset",
+   "expected_without_limitation": "отказ или пометка",
+   "http_status": 200,
+   "observed": {
+    "status": "ok",
+    "outcome": "no_ranking",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "Broken",
+      "genre_input": "chill",
+      "genre_used": "chill",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": 0.8101,
+      "potential_hit": true,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": []
+   },
+   "confirmed": true,
+   "note": "ни отказа, ни предупреждения: защита от чужой шкалы держится на том, честно ли музыкант ответил, откуда признаки"
+  },
+  {
+   "id": "L10",
+   "segment": "признак в процентах вместо доли",
+   "input": "изменённая строка",
+   "sent": "Lund — Broken с energy = 75",
+   "expected_without_limitation": "отказ по строке",
+   "http_status": 200,
+   "observed": {
+    "status": "rejected",
+    "outcome": "invalid_input",
+    "results": [],
+    "rejected": [
+     {
+      "row_id": 1,
+      "reason": "invalid_fields",
+      "errors": [
+       "out_of_range"
+      ]
+     }
+    ],
+    "warnings": []
+   },
+   "confirmed": true,
+   "note": "граница L9: грубую ошибку шкалы система видит, правдоподобную — нет"
+  },
+  {
+   "id": "L11",
+   "segment": "модель C3 недоступна (флаг --simulate-failure)",
+   "input": "строка набора",
+   "sent": "те же два трека Linkin Park",
+   "expected_without_limitation": "порядок своих треков",
+   "http_status": 200,
+   "observed": {
+    "status": "fallback",
+    "outcome": "fallback",
+    "results": [
+     {
+      "row_id": 1,
+      "track_name": "IN MY REMAINS",
+      "genre_input": "alternative",
+      "genre_used": "alternative",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null
+     },
+     {
+      "row_id": 2,
+      "track_name": "The Catalyst",
+      "genre_input": "alternative",
+      "genre_used": "alternative",
+      "genre_source": "input",
+      "record_type": "песня",
+      "score": null,
+      "potential_hit": null,
+      "rank_in_genre": null,
+      "version_of_row": null
+     }
+    ],
+    "rejected": [],
+    "warnings": []
+   },
+   "confirmed": true,
+   "note": "резерв C1 даёт долю хитов жанра, одинаковую для обоих треков; порядка нет, выбрать трек можно"
+  }
+ ],
+ "genre_segments": {
+  "source": "zadanie-8-metrics/results/genres_within.csv, segments.csv (validation, C3)",
+  "genres_with_auc": 73,
+  "genres_auc_below_0_5": 17,
+  "note": "точечные оценки без интервалов; ROC-AUC внутри жанра — разделение хитов и не хитов по всем исполнителям жанра, а не порядок треков одного исполнителя (это ПТИ)",
+  "lowest": [
+   {
+    "genre": "synth-pop",
+    "tracks": 125,
+    "roc_auc_within_genre": 0.2608
+   },
+   {
+    "genre": "alternative",
+    "tracks": 91,
+    "roc_auc_within_genre": 0.2852
+   },
+   {
+    "genre": "indian",
+    "tracks": 366,
+    "roc_auc_within_genre": 0.395
+   }
+  ],
+  "below_0_5": [
+   {
+    "genre": "synth-pop",
+    "tracks": 125,
+    "roc_auc_within_genre": 0.2608
+   },
+   {
+    "genre": "alternative",
+    "tracks": 91,
+    "roc_auc_within_genre": 0.2852
+   },
+   {
+    "genre": "indian",
+    "tracks": 366,
+    "roc_auc_within_genre": 0.395
+   },
+   {
+    "genre": "british",
+    "tracks": 64,
+    "roc_auc_within_genre": 0.3953
+   },
+   {
+    "genre": "edm",
+    "tracks": 157,
+    "roc_auc_within_genre": 0.4319
+   },
+   {
+    "genre": "psych-rock",
+    "tracks": 57,
+    "roc_auc_within_genre": 0.4362
+   },
+   {
+    "genre": "dance",
+    "tracks": 151,
+    "roc_auc_within_genre": 0.4511
+   },
+   {
+    "genre": "malay",
+    "tracks": 171,
+    "roc_auc_within_genre": 0.4537
+   },
+   {
+    "genre": "pagode",
+    "tracks": 175,
+    "roc_auc_within_genre": 0.4569
+   },
+   {
+    "genre": "garage",
+    "tracks": 129,
+    "roc_auc_within_genre": 0.4618
+   },
+   {
+    "genre": "electro",
+    "tracks": 124,
+    "roc_auc_within_genre": 0.4652
+   },
+   {
+    "genre": "acoustic",
+    "tracks": 109,
+    "roc_auc_within_genre": 0.4793
+   },
+   {
+    "genre": "funk",
+    "tracks": 68,
+    "roc_auc_within_genre": 0.4836
+   },
+   {
+    "genre": "progressive-house",
+    "tracks": 146,
+    "roc_auc_within_genre": 0.4879
+   },
+   {
+    "genre": "anime",
+    "tracks": 108,
+    "roc_auc_within_genre": 0.4902
+   },
+   {
+    "genre": "country",
+    "tracks": 123,
+    "roc_auc_within_genre": 0.4906
+   },
+   {
+    "genre": "german",
+    "tracks": 223,
+    "roc_auc_within_genre": 0.4985
+   }
+  ],
+  "rare_hit_genres": {
+   "tracks": 5095,
+   "hits": 196,
+   "recall": 0.0
+  },
+  "explicit_pti": {
+   "value": 0.4653,
+   "low": 0.3872,
+   "high": 0.5575,
+   "artists_with_pairs": 60
+  }
+ }
+}
