@@ -12,7 +12,7 @@
 | Репетиция и план на следующий семестр | [rehearsal.md](rehearsal.md) |
 | Проверка, что всё открывается и запускается | [check_portfolio.py](check_portfolio.py), вывод — [results/check_output.txt](results/check_output.txt) и [results/clean_clone_check.txt](results/clean_clone_check.txt) |
 
-Задания 1 и 2 сдавались документами Word. Для портфолио я положил их в репозиторий без изменений текста: [zadanie-1-plan](../zadanie-1-plan/), [zadanie-2-roles](../zadanie-2-roles/).
+Задания 1 и 2 сдавались документами Word. Для портфолио я положил их в репозиторий: [zadanie-1-plan](../zadanie-1-plan/), [zadanie-2-roles](../zadanie-2-roles/). Задание 1 потом доработал по замечаниям: в план добавлены recall, целевой уровень и объяснение сроков, рядом — минимальное приложение на Streamlit с README.
 
 ## Запуск
 

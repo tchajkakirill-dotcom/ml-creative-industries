@@ -10,7 +10,7 @@
 
 | № | Что подтверждает | Главный файл | Статус | Коммит |
 |---|---|---|---|---|
-| 1 | Проблема, цель, задачи, постановка ML-задачи | [project_plan.docx](../zadanie-1-plan/project_plan.docx) | исторический: в плане был прогноз popularity для всех треков и Streamlit, потом задача сузилась до порядка своих треков (задание 8), а интерфейс стал API (задание 11) | добавлен в репозиторий в задании 16 |
+| 1 | Проблема, цель, задачи, постановка ML-задачи | [project_plan.docx](../zadanie-1-plan/project_plan.docx), [README](../zadanie-1-plan/README.md), [app.py](../zadanie-1-plan/app.py) | исторический: в плане был прогноз popularity для всех треков и Streamlit, потом задача сузилась до порядка своих треков (задание 8), а интерфейс стал API (задание 11) | добавлен в репозиторий в задании 16 |
 | 2 | Роли в продукте, индивидуальный план; проект делаю один, роли совмещаю | [teams_and_roles.docx](../zadanie-2-roles/teams_and_roles.docx) | текущий по ролям (на них ссылаются владельцы рисков в задании 14), исторический по срокам | добавлен в репозиторий в задании 16 |
 | 3 | CRISP-DM целиком на учебном наборе Wine Quality | [wine_crispdm.ipynb](../zadanie-3-crispdm-wine/wine_crispdm.ipynb) | отдельная тренировка метода, в цепочку проекта не входит | c3c6e64 |
 | 4 | Источник и права на данные, Data Card, схема, split по исполнителю, план B | [sources.md](../zadanie-4-data-card/sources.md), [data_card.md](../zadanie-4-data-card/data_card.md), [split_and_plan.md](../zadanie-4-data-card/split_and_plan.md) | текущий по источникам и правам; Data Card v1 и числа split исторические — split пересобран в задании 6 | a95b038, 030f42e |

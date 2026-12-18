@@ -1,0 +1,220 @@
+{
+ "features": [
+  "danceability",
+  "energy",
+  "loudness",
+  "speechiness",
+  "acousticness",
+  "instrumentalness",
+  "liveness",
+  "valence",
+  "tempo",
+  "duration_ms",
+  "explicit",
+  "track_genre"
+ ],
+ "defaults": {
+  "danceability": 0.575,
+  "energy": 0.678,
+  "loudness": -7.175,
+  "speechiness": 0.0487,
+  "acousticness": 0.192,
+  "instrumentalness": 5.65e-05,
+  "liveness": 0.132,
+  "valence": 0.458,
+  "tempo": 122.023,
+  "duration_ms": 213975.0,
+  "explicit": 0
+ },
+ "ranges": {
+  "danceability": [
+   0.133,
+   0.902
+  ],
+  "energy": [
+   0.0301,
+   0.994
+  ],
+  "loudness": [
+   -28.20279,
+   -1.6112100000000065
+  ],
+  "speechiness": [
+   0.0256,
+   0.598
+  ],
+  "acousticness": [
+   6.334200000000001e-06,
+   0.992
+  ],
+  "instrumentalness": [
+   0.0,
+   0.957
+  ],
+  "liveness": [
+   0.0405,
+   0.95
+  ],
+  "valence": [
+   0.0345,
+   0.965
+  ],
+  "tempo": [
+   66.28447,
+   193.14678999999998
+  ],
+  "duration_ms": [
+   62230.520000000004,
+   547779.1999999969
+  ]
+ },
+ "genres": [
+  "acoustic",
+  "afrobeat",
+  "alt-rock",
+  "alternative",
+  "ambient",
+  "anime",
+  "black-metal",
+  "bluegrass",
+  "blues",
+  "brazil",
+  "breakbeat",
+  "british",
+  "cantopop",
+  "chicago-house",
+  "children",
+  "chill",
+  "classical",
+  "club",
+  "comedy",
+  "country",
+  "dance",
+  "dancehall",
+  "death-metal",
+  "deep-house",
+  "detroit-techno",
+  "disco",
+  "disney",
+  "drum-and-bass",
+  "dub",
+  "dubstep",
+  "edm",
+  "electro",
+  "electronic",
+  "emo",
+  "folk",
+  "forro",
+  "french",
+  "funk",
+  "garage",
+  "german",
+  "gospel",
+  "goth",
+  "grindcore",
+  "groove",
+  "grunge",
+  "guitar",
+  "happy",
+  "hard-rock",
+  "hardcore",
+  "hardstyle",
+  "heavy-metal",
+  "hip-hop",
+  "honky-tonk",
+  "house",
+  "idm",
+  "indian",
+  "indie",
+  "indie-pop",
+  "industrial",
+  "iranian",
+  "j-dance",
+  "j-idol",
+  "j-pop",
+  "j-rock",
+  "jazz",
+  "k-pop",
+  "kids",
+  "latin",
+  "latino",
+  "malay",
+  "mandopop",
+  "metal",
+  "metalcore",
+  "minimal-techno",
+  "mpb",
+  "new-age",
+  "opera",
+  "pagode",
+  "party",
+  "piano",
+  "pop",
+  "pop-film",
+  "power-pop",
+  "progressive-house",
+  "psych-rock",
+  "punk",
+  "punk-rock",
+  "r-n-b",
+  "reggae",
+  "reggaeton",
+  "rock",
+  "rock-n-roll",
+  "rockabilly",
+  "romance",
+  "sad",
+  "salsa",
+  "samba",
+  "sertanejo",
+  "show-tunes",
+  "singer-songwriter",
+  "ska",
+  "sleep",
+  "soul",
+  "spanish",
+  "study",
+  "swedish",
+  "synth-pop",
+  "tango",
+  "techno",
+  "trance",
+  "trip-hop",
+  "turkish",
+  "world-music"
+ ],
+ "baseline": 33.0,
+ "results": [
+  {
+   "name": "базовый прогноз (медиана)",
+   "mae": 17.87,
+   "r2": -0.003
+  },
+  {
+   "name": "только danceability и energy",
+   "mae": 17.35,
+   "r2": 0.012
+  },
+  {
+   "name": "danceability, energy и жанр",
+   "mae": 11.85,
+   "r2": 0.219
+  },
+  {
+   "name": "все аудиохарактеристики + жанр (в приложении)",
+   "mae": 11.47,
+   "r2": 0.28
+  }
+ ],
+ "share_popularity_ge_50": 0.236,
+ "share_popularity_0": 0.105,
+ "gain_vs_baseline": 0.358,
+ "rows": {
+  "clean": 89578,
+  "train": 71622,
+  "test": 17956
+ },
+ "sklearn_version": "1.9.1",
+ "seed": 42,
+ "data_url": "https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv"
+}
