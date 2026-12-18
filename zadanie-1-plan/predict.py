@@ -5,8 +5,10 @@
     python zadanie-1-plan/predict.py --danceability 0.7 --energy 0.8 --genre hip-hop
 """
 import argparse
+import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import popularity
 
 OPTIONAL = ["loudness", "speechiness", "acousticness", "instrumentalness",

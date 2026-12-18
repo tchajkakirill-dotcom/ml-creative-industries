@@ -2,8 +2,12 @@
 
 Запуск из корня репозитория:  streamlit run zadanie-1-plan/app.py
 """
+import os
+import sys
+
 import streamlit as st
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import popularity
 
 st.set_page_config(page_title="Прогноз популярности трека", page_icon="🎵")
