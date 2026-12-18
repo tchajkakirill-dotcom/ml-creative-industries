@@ -21,6 +21,8 @@ jupyter nbconvert --to notebook --execute eda_spotify.ipynb
 
 Ноутбук сам скачивает данные, если их нет локально, и пересоздаёт графики, таблицу проверок и журнал исключений.
 
+Открыть и запустить в Google Colab (ноутбук берётся прямо из этого репозитория): https://colab.research.google.com/github/tchajkakirill-dotcom/ml-creative-industries/blob/main/zadanie-5-eda/eda_spotify.ipynb
+
 ## Критерии приёмки
 
 | Критерий | Где показано |
